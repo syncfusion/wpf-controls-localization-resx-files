@@ -1,0 +1,4087 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Accounting" xml:space="preserve">
+    <value>Accounting</value>
+  </data>
+  <data name="Alignment" xml:space="preserve">
+    <value>Alignment</value>
+  </data>
+  <data name="AllBorder" xml:space="preserve">
+    <value>All Borders</value>
+  </data>
+  <data name="Border" xml:space="preserve">
+    <value>Border</value>
+  </data>
+  <data name="BottomBorder" xml:space="preserve">
+    <value>Bottom Border</value>
+  </data>
+  <data name="Caption" xml:space="preserve">
+    <value>Message</value>
+  </data>
+  <data name="Clipboard" xml:space="preserve">
+    <value>Clipboard</value>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="Currency" xml:space="preserve">
+    <value>Currency</value>
+  </data>
+  <data name="Cut" xml:space="preserve">
+    <value>Cut</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="ExistingName" xml:space="preserve">
+    <value>Cannot rename a sheet to the same name as other sheet</value>
+  </data>
+  <data name="Font" xml:space="preserve">
+    <value>Font</value>
+  </data>
+  <data name="General" xml:space="preserve">
+    <value>General</value>
+  </data>
+  <data name="Hide" xml:space="preserve">
+    <value>Hide</value>
+  </data>
+  <data name="ValidationMessage_FileOpen" xml:space="preserve">
+    <value>Cannot open the specified file.</value>
+  </data>
+  <data name="HLink_BrowseFilter" xml:space="preserve">
+    <value>Office Files</value>
+  </data>
+  <data name="HLink_Change" xml:space="preserve">
+    <value>Change...</value>
+  </data>
+  <data name="HLink_DefaultCell" xml:space="preserve">
+    <value>A1</value>
+  </data>
+  <data name="HLink_Document" xml:space="preserve">
+    <value>Create New Document</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>HOME</value>
+  </data>
+  <data name="Incorrect" xml:space="preserve">
+    <value>You typed invalid name for a sheet. Make sure that:
+
+1. The name that you type does not exceed 31 characters.
+2. The name does not contain any of following characters:  : \ / ? * [ or ]
+3. You did not leave the name blank.</value>
+  </data>
+  <data name="Insert" xml:space="preserve">
+    <value>Insert</value>
+  </data>
+  <data name="LeftBorder" xml:space="preserve">
+    <value>Left Border</value>
+  </data>
+  <data name="LongDate" xml:space="preserve">
+    <value>Long Date</value>
+  </data>
+  <data name="MergeAcross" xml:space="preserve">
+    <value>Merge Across</value>
+  </data>
+  <data name="MergeAndCenter" xml:space="preserve">
+    <value>Merge &amp; Center</value>
+  </data>
+  <data name="MergeCells" xml:space="preserve">
+    <value>Merge Cells</value>
+  </data>
+  <data name="NoBorder" xml:space="preserve">
+    <value>No Border</value>
+  </data>
+  <data name="Number" xml:space="preserve">
+    <value>Number</value>
+  </data>
+  <data name="OutSideBorder" xml:space="preserve">
+    <value>Outside Borders</value>
+  </data>
+  <data name="Paste" xml:space="preserve">
+    <value>Paste</value>
+  </data>
+  <data name="Percentage" xml:space="preserve">
+    <value>Percentage</value>
+  </data>
+  <data name="Protect" xml:space="preserve">
+    <value>Protect Sheet...</value>
+  </data>
+  <data name="ProtectSheetDesc" xml:space="preserve">
+    <value>Protect worksheet and contents of locked cells</value>
+  </data>
+  <data name="ProtectSheetDescription" xml:space="preserve">
+    <value>Password to unprotect sheet:</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="RightBorder" xml:space="preserve">
+    <value>Right Border</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>(Select All)</value>
+  </data>
+  <data name="SheetProtected" xml:space="preserve">
+    <value>The Cell that you are trying to change is Protected and therefore read only</value>
+  </data>
+  <data name="ShortDate" xml:space="preserve">
+    <value>Short Date</value>
+  </data>
+  <data name="ThickBoxBorder" xml:space="preserve">
+    <value>Thick Box Border</value>
+  </data>
+  <data name="ThickBottomBorder" xml:space="preserve">
+    <value>Thick Bottom Border</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="TopAndBottomBorder" xml:space="preserve">
+    <value>Top And Bottom Border</value>
+  </data>
+  <data name="TopandThickBottomBorder" xml:space="preserve">
+    <value>Top and Thick Bottom Border</value>
+  </data>
+  <data name="TopBorder" xml:space="preserve">
+    <value>Top Border</value>
+  </data>
+  <data name="UnHide" xml:space="preserve">
+    <value>UnHide...</value>
+  </data>
+  <data name="UnHideDescription" xml:space="preserve">
+    <value>Select the Sheet to be hided</value>
+  </data>
+  <data name="UnMergeCells" xml:space="preserve">
+    <value>Unmerge Cells</value>
+  </data>
+  <data name="UnProtect" xml:space="preserve">
+    <value>UnProtect Sheet...</value>
+  </data>
+  <data name="UnProtectSheetDesc" xml:space="preserve">
+    <value>Enter Password to UnProtect the Sheet</value>
+  </data>
+  <data name="WrapText" xml:space="preserve">
+    <value>Wrap Text</value>
+  </data>
+  <data name="WrongPassword" xml:space="preserve">
+    <value>The Password you supplied is not correct. Verify that CAPSLOCK is off and try again</value>
+  </data>
+  <data name="ConditionalFormatting" xml:space="preserve">
+    <value>Conditional Formatting</value>
+  </data>
+  <data name="EncryptWithPassword" xml:space="preserve">
+    <value>Encrypt with Password</value>
+  </data>
+  <data name="Info" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="Information" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="Permissions" xml:space="preserve">
+    <value>Permissions</value>
+  </data>
+  <data name="PermissionsDescription" xml:space="preserve">
+    <value>PermissionsDescription</value>
+  </data>
+  <data name="ProtectCurrentSheet" xml:space="preserve">
+    <value>Protect Current Sheet</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="SaveAs" xml:space="preserve">
+    <value>Save As</value>
+  </data>
+  <data name="Styles" xml:space="preserve">
+    <value>Styles</value>
+  </data>
+  <data name="Between" xml:space="preserve">
+    <value>Between...</value>
+  </data>
+  <data name="BottomAlign" xml:space="preserve">
+    <value>BottomAlign</value>
+  </data>
+  <data name="CenterAlign" xml:space="preserve">
+    <value>CenterAlign</value>
+  </data>
+  <data name="ClearRules" xml:space="preserve">
+    <value>Clear Rules</value>
+  </data>
+  <data name="ClearRules_FromEntireSheet" xml:space="preserve">
+    <value>Clear Rules from Entire Sheet</value>
+  </data>
+  <data name="ClearRules_FromSelectedCells" xml:space="preserve">
+    <value>Clear Rules from Selected Cells</value>
+  </data>
+  <data name="ColumnWidth" xml:space="preserve">
+    <value>Column Width...</value>
+  </data>
+  <data name="CommaStyle" xml:space="preserve">
+    <value>CommaStyle</value>
+  </data>
+  <data name="DecreaseIndent" xml:space="preserve">
+    <value>DecreaseIndent</value>
+  </data>
+  <data name="DeleteColumn" xml:space="preserve">
+    <value>Delete Sheet Columns</value>
+  </data>
+  <data name="DeleteRow" xml:space="preserve">
+    <value>Delete Sheet Rows</value>
+  </data>
+  <data name="DeleteSheet" xml:space="preserve">
+    <value>Delete Sheet</value>
+  </data>
+  <data name="EqualTo" xml:space="preserve">
+    <value>Equal To...</value>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="GreaterThan" xml:space="preserve">
+    <value>Greater Than...</value>
+  </data>
+  <data name="HideAndUnhide" xml:space="preserve">
+    <value>Hide &amp; Unhide</value>
+  </data>
+  <data name="HighlightCellRules" xml:space="preserve">
+    <value>Highlight Cells Rules</value>
+  </data>
+  <data name="IncreaseIndent" xml:space="preserve">
+    <value>IncreaseIndent</value>
+  </data>
+  <data name="AngleCounterclockwise" xml:space="preserve">
+    <value>Angle Counterclockwise</value>
+  </data>
+  <data name="AngleClockwise" xml:space="preserve">
+    <value>Angle Clockwise</value>
+  </data>
+  <data name="RotateTextUp" xml:space="preserve">
+    <value>Rotate Text Up</value>
+  </data>
+  <data name="RotateTextDown" xml:space="preserve">
+    <value>Rotate Text Down</value>
+  </data>
+  <data name="FormatCellAlignment" xml:space="preserve">
+    <value>Format Cell Alignment</value>
+  </data>
+  <data name="InsertColumn" xml:space="preserve">
+    <value>Insert Sheet Columns</value>
+  </data>
+  <data name="InsertRow" xml:space="preserve">
+    <value>Insert Sheet Rows</value>
+  </data>
+  <data name="InsertSheet" xml:space="preserve">
+    <value>Insert Sheet</value>
+  </data>
+  <data name="LeftAlign" xml:space="preserve">
+    <value>LeftAlign</value>
+  </data>
+  <data name="LessThan" xml:space="preserve">
+    <value>Less Than...</value>
+  </data>
+  <data name="MiddleAlign" xml:space="preserve">
+    <value>MiddleAlign</value>
+  </data>
+  <data name="RightAlign" xml:space="preserve">
+    <value>RightAlign</value>
+  </data>
+  <data name="RowHeight" xml:space="preserve">
+    <value>Row Height...</value>
+  </data>
+  <data name="TopAlign" xml:space="preserve">
+    <value>TopAlign</value>
+  </data>
+  <data name="HideColumns" xml:space="preserve">
+    <value>Hide Columns</value>
+  </data>
+  <data name="HideRows" xml:space="preserve">
+    <value>Hide Rows</value>
+  </data>
+  <data name="HideSheet" xml:space="preserve">
+    <value>Hide Sheet</value>
+  </data>
+  <data name="UnHideColumns" xml:space="preserve">
+    <value>Unhide Columns</value>
+  </data>
+  <data name="UnHideRows" xml:space="preserve">
+    <value>Unhide Rows</value>
+  </data>
+  <data name="UnHideSheet" xml:space="preserve">
+    <value>Unhide Sheet...</value>
+  </data>
+  <data name="Cells" xml:space="preserve">
+    <value>Cells</value>
+  </data>
+  <data name="DateOccuring" xml:space="preserve">
+    <value>A Date Occurring...</value>
+  </data>
+  <data name="FormatAsTable" xml:space="preserve">
+    <value>Format as Table</value>
+  </data>
+  <data name="TextContains" xml:space="preserve">
+    <value>Text that Contains...</value>
+  </data>
+  <data name="AvailableTemplate" xml:space="preserve">
+    <value>Available Template</value>
+  </data>
+  <data name="BlankWorkbook" xml:space="preserve">
+    <value>Blank workbook</value>
+  </data>
+  <data name="BlankWorkbookDescription" xml:space="preserve">
+    <value>Creates an Empty Workbook</value>
+  </data>
+  <data name="CellStyles" xml:space="preserve">
+    <value>Cell Styles</value>
+  </data>
+	<data name="FillSeries" xml:space="preserve">
+    <value>Fill</value>
+  </data>
+	<data name="Fill_Left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+	<data name="Fill_Right" xml:space="preserve">
+    <value>Right</value>
+  </data>
+	<data name="Fill_Up" xml:space="preserve">
+    <value>Up</value>
+  </data>
+	<data name="Fill_Down" xml:space="preserve">
+    <value>Down</value>
+  </data>
+  <data name="DocumentProperties" xml:space="preserve">
+    <value>Properties</value>
+  </data>
+  <data name="DocumentProperty_AppName" xml:space="preserve">
+    <value>AppName</value>
+  </data>
+  <data name="DocumentProperty_Author" xml:space="preserve">
+    <value>Author</value>
+  </data>
+  <data name="DocumentProperty_Category" xml:space="preserve">
+    <value>Categories</value>
+  </data>
+  <data name="DocumentProperty_Comments" xml:space="preserve">
+    <value>Comments</value>
+  </data>
+  <data name="DocumentProperty_Company" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="DocumentProperty_Manager" xml:space="preserve">
+    <value>Manager</value>
+  </data>
+  <data name="DocumentProperty_RelatedPeople" xml:space="preserve">
+    <value>Related People</value>
+  </data>
+  <data name="DocumentProperty_Subject" xml:space="preserve">
+    <value>Subject</value>
+  </data>
+  <data name="DocumentProperty_Tag" xml:space="preserve">
+    <value>Tags</value>
+  </data>
+  <data name="DocumentProperty_Title" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="New" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="ShowAllProperties" xml:space="preserve">
+    <value>Show All Properties</value>
+  </data>
+  <data name="DataValidation" xml:space="preserve">
+    <value>Data Validation</value>
+  </data>
+  <data name="DeleteComment" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="EditComment" xml:space="preserve">
+    <value>Edit Comment</value>
+  </data>
+  <data name="Freeze" xml:space="preserve">
+    <value>Freeze</value>
+  </data>
+  <data name="FreezeFirstColumn" xml:space="preserve">
+    <value>Freeze First Column</value>
+  </data>
+  <data name="FreezePanes" xml:space="preserve">
+    <value>Freeze Panes</value>
+  </data>
+  <data name="FreezeTopRow" xml:space="preserve">
+    <value>Freeze Top Row</value>
+  </data>
+  <data name="Hyperlink" xml:space="preserve">
+    <value>Hyperlink</value>
+  </data>
+  <data name="Illustrations" xml:space="preserve">
+    <value>Illustrations</value>
+  </data>
+  <data name="NewComment" xml:space="preserve">
+    <value>New Comment</value>
+  </data>
+  <data name="Others" xml:space="preserve">
+    <value>Others</value>
+  </data>
+  <data name="Picture" xml:space="preserve">
+    <value>Picture</value>
+  </data>
+  <data name="AutoFitColumnWidth" xml:space="preserve">
+    <value>AutoFit Column Width</value>
+  </data>
+  <data name="AutoFitRowHeight" xml:space="preserve">
+    <value>AutoFit Row Height</value>
+  </data>
+  <data name="And" xml:space="preserve">
+    <value>and</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="ValidNameRange" xml:space="preserve">
+    <value>You must enter a Valid reference you want to go to, or type a valid name for selection</value>
+  </data>
+  <data name="With" xml:space="preserve">
+    <value>with</value>
+  </data>
+  <data name="BetweenWindowDescription" xml:space="preserve">
+    <value>Format cells that are BETWEEN:</value>
+  </data>
+  <data name="BetweenWindowTitle" xml:space="preserve">
+    <value>Between</value>
+  </data>
+  <data name="EqualToWindowDescription" xml:space="preserve">
+    <value>Format cells that are EQUAL TO:</value>
+  </data>
+  <data name="EqualToWindowTitle" xml:space="preserve">
+    <value>Equal To</value>
+  </data>
+  <data name="SortAndFilter" xml:space="preserve">
+    <value>Sort &amp; Filter</value>
+  </data>
+  <data name="FilterErrorMessage" xml:space="preserve">
+    <value>This can't be applied to the selected range. Select a single cell in a range and try again.</value>
+  </data>
+  <data name="Filter_NoMatches" xml:space="preserve">
+    <value>No Matches</value>
+  </data>
+  <data name="Filter_Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="SortAscending" xml:space="preserve">
+    <value>Sort Ascending</value>
+  </data>
+  <data name="SortDescending" xml:space="preserve">
+    <value>Sort Descending</value>
+  </data>
+  <data name="Blanks" xml:space="preserve">
+    <value>(Blanks)</value>
+  </data>
+  <data name="GreaterThanWindowDescription" xml:space="preserve">
+    <value>Format cells that are GREATER THAN: </value>
+  </data>
+  <data name="GreaterThanWindowTitle" xml:space="preserve">
+    <value>Greater Than</value>
+  </data>
+  <data name="GreenFillWithDarkGreenText" xml:space="preserve">
+    <value>Green Fill with Dark Green Text</value>
+  </data>
+  <data name="LessThanWindowDescription" xml:space="preserve">
+    <value>Format cells that are LESS THAN:</value>
+  </data>
+  <data name="LessThanWindowTitle" xml:space="preserve">
+    <value>Less Than</value>
+  </data>
+  <data name="LightRedFill" xml:space="preserve">
+    <value>Light Red Fill</value>
+  </data>
+  <data name="LightRedFillWithDarkRedText" xml:space="preserve">
+    <value>Light Red Fill with Dark Red Text</value>
+  </data>
+  <data name="NotBetweenWindowDescription" xml:space="preserve">
+    <value>Format cells that are NOT BETWEEN:</value>
+  </data>
+  <data name="NotBetweenWindowTitle" xml:space="preserve">
+    <value>Not Between</value>
+  </data>
+  <data name="RedBorder" xml:space="preserve">
+    <value>Red Border</value>
+  </data>
+  <data name="RedText" xml:space="preserve">
+    <value>Red Text</value>
+  </data>
+  <data name="ValidationMessage_EnteredInvalidData" xml:space="preserve">
+    <value>The value you entered is not a valid number, date, time or string </value>
+  </data>
+  <data name="YellowFillWithDarkYellowText" xml:space="preserve">
+    <value>Yellow Fill with Dark Yellow Text</value>
+  </data>
+  <data name="ContainsTextDescription" xml:space="preserve">
+    <value>Format cells that contain the text:</value>
+  </data>
+  <data name="ContainsTextTitle" xml:space="preserve">
+    <value>Text That Contains</value>
+  </data>
+  <data name="DateOccuringDescription" xml:space="preserve">
+    <value>Format cells that contain a date occurring:</value>
+  </data>
+  <data name="DateOccuringTitle" xml:space="preserve">
+    <value>A Date Occurring</value>
+  </data>
+  <data name="Inthelast7days" xml:space="preserve">
+    <value>In the last 7 days</value>
+  </data>
+  <data name="LastMonth" xml:space="preserve">
+    <value>Last Month</value>
+  </data>
+  <data name="LastWeek" xml:space="preserve">
+    <value>Last Week</value>
+  </data>
+  <data name="NextMonth" xml:space="preserve">
+    <value>Next Month</value>
+  </data>
+  <data name="NextWeek" xml:space="preserve">
+    <value>Next Week</value>
+  </data>
+  <data name="ThisMonth" xml:space="preserve">
+    <value>This Month</value>
+  </data>
+  <data name="ThisWeek" xml:space="preserve">
+    <value>This Week</value>
+  </data>
+  <data name="Today" xml:space="preserve">
+    <value>Today</value>
+  </data>
+  <data name="Tomorrow" xml:space="preserve">
+    <value>Tomorrow</value>
+  </data>
+  <data name="ValidationMessage_DeleteSheet" xml:space="preserve">
+    <value>You can't undo deleting sheets, and you might be removing some data. If you don't need it, click OK.</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="Yesterday" xml:space="preserve">
+    <value>Yesterday</value>
+  </data>
+  <data name="ErrorMessage_DeleteSheet" xml:space="preserve">
+    <value>A workbook must contain atleast one visible sheet.                                  To hide, delete or move the selected sheet(s), you must first insert a new sheet or unhide a sheet which is already hidden.</value>
+  </data>
+  <data name="ColumnWidthDescription" xml:space="preserve">
+    <value>Column width:</value>
+  </data>
+  <data name="RowHeightDescription" xml:space="preserve">
+    <value>Row height:</value>
+  </data>
+  <data name="ExceedColumnWidthWarning" xml:space="preserve">
+    <value>Column width must be between 0 and 255 characters.</value>
+  </data>
+  <data name="ExceedRowHeightWarning" xml:space="preserve">
+    <value>Row height must be between 0 and 409</value>
+  </data>
+  <data name="FormatAsTableDescription" xml:space="preserve">
+    <value>Where is the data for your table?</value>
+  </data>
+  <data name="FormatAsTableWindowTitle" xml:space="preserve">
+    <value>Format As Table</value>
+  </data>
+  <data name="ValidationMessage_EnterValidRange" xml:space="preserve">
+    <value>Enter a valid Range</value>
+  </data>
+  <data name="CellSize" xml:space="preserve">
+    <value>Cell Size</value>
+  </data>
+  <data name="OrganizeSheets" xml:space="preserve">
+    <value>Organize Sheets</value>
+  </data>
+  <data name="ProtectSheet" xml:space="preserve">
+    <value>Protect Sheet</value>
+  </data>
+  <data name="RenameSheet" xml:space="preserve">
+    <value>Rename Sheet</value>
+  </data>
+  <data name="Visibility" xml:space="preserve">
+   <value>Visibility</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Custom</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Password (optional):</value>
+  </data>
+  <data name="Data" xml:space="preserve">
+    <value>DATA</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Group</value>
+  </data>
+  <data name="Hyperlinks" xml:space="preserve">
+    <value>Hyperlinks</value>
+  </data>
+  <data name="Links" xml:space="preserve">
+    <value>Links</value>
+  </data>
+  <data name="Outline" xml:space="preserve">
+    <value>Outline</value>
+  </data>
+  <data name="Ungroup" xml:space="preserve">
+    <value>Ungroup</value>
+  </data>
+  <data name="Allow" xml:space="preserve">
+    <value>Allow :</value>
+  </data>
+  <data name="AnyValue" xml:space="preserve">
+    <value>Any value</value>
+  </data>
+  <data name="Between_Lower" xml:space="preserve">
+    <value>between</value>
+  </data>
+  <data name="ClearAll" xml:space="preserve">
+    <value>Clear All</value>
+  </data>
+  <data name="Comments" xml:space="preserve">
+    <value>Comments</value>
+  </data>
+  <data name="Datatitle" xml:space="preserve">
+    <value>Data :</value>
+  </data>
+  <data name="Datatools" xml:space="preserve">
+    <value>Data Tools</value>
+  </data>
+  <data name="DateAndTime" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Decimal" xml:space="preserve">
+    <value>Decimal</value>
+  </data>
+  <data name="Equalto_Lower" xml:space="preserve">
+    <value>equal to</value>
+  </data>
+  <data name="ErrorAlert" xml:space="preserve">
+    <value>Error Alert</value>
+  </data>
+  <data name="ErrorAlertDescription" xml:space="preserve">
+    <value>When user enters invalid data, show this error alert:</value>
+  </data>
+  <data name="ErrorMessage" xml:space="preserve">
+    <value>Error message:</value>
+  </data>
+  <data name="FormulaBar" xml:space="preserve">
+    <value>Formula Bar</value>
+  </data>
+  <data name="FormulaTextBox" xml:space="preserve">
+    <value>Formula Text Box</value>
+  </data>
+  <data name="NameBox" xml:space="preserve">
+    <value>Name Box</value>
+  </data>
+  <data name="EndEditButton" xml:space="preserve">
+    <value>End Edit Button</value>
+  </data>
+  <data name="CancelEditButton" xml:space="preserve">
+    <value>Cancel Edit Button</value>
+  </data>
+  <data name="GreaterThanOrEqualTo_Lower" xml:space="preserve">
+    <value>greater than or equal to</value>
+  </data>
+  <data name="GreaterThan_Lower" xml:space="preserve">
+    <value>greater than</value>
+  </data>
+  <data name="Gridlines" xml:space="preserve">
+    <value>Gridlines</value>
+  </data>
+  <data name="Headings" xml:space="preserve">
+    <value>Headings</value>
+  </data>
+  <data name="InputMessage" xml:space="preserve">
+    <value>Input Message</value>
+  </data>
+  <data name="Inputmessagedesc" xml:space="preserve">
+    <value>Input message:</value>
+  </data>
+  <data name="InputmessageDescription" xml:space="preserve">
+    <value>When cell is selected, show this input message:</value>
+  </data>
+  <data name="LessThanOrEqualTo_Lower" xml:space="preserve">
+    <value>less than or equal to</value>
+  </data>
+  <data name="Lessthan_Lower" xml:space="preserve">
+    <value>less than</value>
+  </data>
+  <data name="List" xml:space="preserve">
+    <value>List</value>
+  </data>
+  <data name="NotBetween" xml:space="preserve">
+    <value>Not Between</value>
+  </data>
+  <data name="Notbetween_Lower" xml:space="preserve">
+    <value>not between</value>
+  </data>
+  <data name="NotEqualTo_Lower" xml:space="preserve">
+    <value>not equal to</value>
+  </data>
+  <data name="ProtectSheetLarge" xml:space="preserve">
+    <value>Protect Sheet</value>
+  </data>
+  <data name="ProtectWorkbook" xml:space="preserve">
+    <value>Protect Workbook</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Sheet" xml:space="preserve">
+    <value>Sheet</value>
+  </data>
+  <data name="Show" xml:space="preserve">
+    <value>Show</value>
+  </data>
+  <data name="TextLength" xml:space="preserve">
+    <value>Text Length</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Title:</value>
+  </data>
+  <data name="ValidationCriteria" xml:space="preserve">
+    <value>Validation criteria</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>VIEW</value>
+  </data>
+  <data name="WholeNumber" xml:space="preserve">
+    <value>Whole number</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Date :</value>
+  </data>
+  <data name="EndDate" xml:space="preserve">
+    <value>End date :</value>
+  </data>
+  <data name="Maximum" xml:space="preserve">
+    <value>Maximum :</value>
+  </data>
+  <data name="Minimum" xml:space="preserve">
+    <value>Minimum :</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Source :</value>
+  </data>
+  <data name="StartDate" xml:space="preserve">
+    <value>Start date :</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Value:</value>
+  </data>
+  <data name="ProtectWorkbookDescription" xml:space="preserve">
+    <value>Protect workbook for</value>
+  </data>
+  <data name="ProtectWorkbookDescriptionText" xml:space="preserve">
+    <value>Password:</value>
+  </data>
+  <data name="ProtectWorkbookTitle" xml:space="preserve">
+    <value>Protect Structure and Windows</value>
+  </data>
+  <data name="Structure" xml:space="preserve">
+    <value>Structure</value>
+  </data>
+  <data name="UnprotectWorkbookTitle" xml:space="preserve">
+    <value>Unprotect Workbook</value>
+  </data>
+  <data name="ValidationMessage_Error" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="ValidationMessage_InCorrectPassword" xml:space="preserve">
+    <value>The password you supplied is not correct. Verify that the CAPS LOCK key is off and be sure to use correct capitalization.</value>
+  </data>
+  <data name="Windows" xml:space="preserve">
+    <value>Windows</value>
+  </data>
+  <data name="Columns" xml:space="preserve">
+    <value>Columns</value>
+  </data>
+  <data name="Rows" xml:space="preserve">
+    <value>Rows</value>
+  </data>
+  <data name="UnfreezePanes" xml:space="preserve">
+    <value>Unfreeze Panes</value>
+  </data>
+  <data name="ShowErrorMessage" xml:space="preserve">
+    <value>Show error alert after invalid data is entered</value>
+  </data>
+  <data name="ShowInputMessage" xml:space="preserve">
+    <value>Show input message when cell is selected</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Comment:</value>
+  </data>
+  <data name="IgnoreBlank" xml:space="preserve">
+    <value>Ignore blank</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="Style" xml:space="preserve">
+    <value>Style:</value>
+  </data>
+  <data name="DocumentMask_AppName" xml:space="preserve">
+    <value>Add an application name</value>
+  </data>
+  <data name="DocumentMask_Author" xml:space="preserve">
+    <value>Add an author</value>
+  </data>
+  <data name="DocumentMask_Category" xml:space="preserve">
+    <value>Add a category</value>
+  </data>
+  <data name="DocumentMask_Company" xml:space="preserve">
+    <value>Specify the company</value>
+  </data>
+  <data name="DocumentMask_Manager" xml:space="preserve">
+    <value>Specify the manager</value>
+  </data>
+  <data name="DocumentMask_Subject" xml:space="preserve">
+    <value>Specify the subject</value>
+  </data>
+  <data name="DocumentMask_Title" xml:space="preserve">
+    <value>Add a title</value>
+  </data>
+  <data name="NewNameRange" xml:space="preserve">
+    <value>New Name</value>
+  </data>
+  <data name="DocumentMask_Comments" xml:space="preserve">
+    <value>Add comments</value>
+  </data>
+  <data name="DocumentMask_Tag" xml:space="preserve">
+    <value>Add a tag</value>
+  </data>
+  <data name="NameManager" xml:space="preserve">
+    <value>Name Manager</value>
+  </data>
+  <data name="DeleteNameRange" xml:space="preserve">
+    <value>Are you sure you want to delete the name </value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name:</value>
+  </data>
+  <data name="Refers_To" xml:space="preserve">
+    <value>Refers to:</value>
+  </data>
+  <data name="Scope" xml:space="preserve">
+    <value>Scope:</value>
+  </data>
+  <data name="Validation_Edit_NameRanges" xml:space="preserve">
+    <value>The name you entered is invalid. Reasons for this can include :                  1.The name does not begin with a letter or underscore.                              2.The name contains white spaces or special characters.                          3.The name conflicts with an Excel built-in name or the name of another object in the workbook.</value>
+  </data>
+  <data name="Validation_Edit_NameRanges_Refers_To" xml:space="preserve">
+    <value>The Formula you typed contains an error.</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="ClearFilter" xml:space="preserve">
+    <value>Clear Filter</value>
+  </data>
+  <data name="DefinedNames" xml:space="preserve">
+    <value>Defined Names</value>
+  </data>
+  <data name="EditName" xml:space="preserve">
+    <value>Edit Name</value>
+  </data>
+  <data name="NamesScopedtoWorkbook" xml:space="preserve">
+    <value>Names Scoped to Workbook</value>
+  </data>
+  <data name="NamesScopedtoWorksheet" xml:space="preserve">
+    <value>Names Scoped to Worksheet</value>
+  </data>
+  <data name="NameswithErrors" xml:space="preserve">
+    <value>Names with Errors</value>
+  </data>
+  <data name="NameswithoutErrors" xml:space="preserve">
+    <value>Names without Errors</value>
+  </data>
+  <data name="TableNames" xml:space="preserve">
+    <value>Table Names</value>
+  </data>
+  <data name="Document" xml:space="preserve">
+    <value>Create New Document</value>
+  </data>
+  <data name="LinkTo" xml:space="preserve">
+    <value>LinkTo:</value>
+  </data>
+  <data name="Mail" xml:space="preserve">
+    <value>E-Mail Address</value>
+  </data>
+  <data name="Reference" xml:space="preserve">
+    <value>Place in This Document</value>
+  </data>
+  <data name="Web" xml:space="preserve">
+    <value>Existing File or Web Page</value>
+  </data>
+  <data name="Change" xml:space="preserve">
+    <value>Change...</value>
+  </data>
+  <data name="EditLater" xml:space="preserve">
+    <value>Edit the new document later</value>
+  </data>
+  <data name="EditNow" xml:space="preserve">
+    <value>Edit the new document now</value>
+  </data>
+  <data name="EmailAddress" xml:space="preserve">
+    <value>E-mail address:</value>
+  </data>
+  <data name="FullPath" xml:space="preserve">
+    <value>FullPath:</value>
+  </data>
+  <data name="HyperlinkAddress" xml:space="preserve">
+    <value>Address:</value>
+  </data>
+  <data name="HyperlinkCancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="HyperlinkOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Nameofnewdocument" xml:space="preserve">
+    <value>Name of new document:</value>
+  </data>
+  <data name="RemoveLink" xml:space="preserve">
+    <value>RemoveLink</value>
+  </data>
+  <data name="ScreenTip" xml:space="preserve">
+    <value>ScreenTip:</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Subject</value>
+  </data>
+  <data name="TexttoDisplay" xml:space="preserve">
+    <value>Text to Display:</value>
+  </data>
+  <data name="Typethecellreference" xml:space="preserve">
+    <value>Type the cell reference:</value>
+  </data>
+  <data name="Whentoedit" xml:space="preserve">
+    <value>When to edit:</value>
+  </data>
+  <data name="H_Workbook" xml:space="preserve">
+    <value>Workbook</value>
+  </data>
+  <data name="H_www" xml:space="preserve">
+    <value>www.</value>
+  </data>
+  <data name="H_Xlsx" xml:space="preserve">
+    <value>.xlsx</value>
+  </data>
+  <data name="H_Xlsx2" xml:space="preserve">
+    <value>(xlsx)</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>Do you want to save changes you made to the name reference?</value>
+  </data>
+  <data name="EndDateErrorText" xml:space="preserve">
+    <value>You must enter a End Date.</value>
+  </data>
+  <data name="EndDateStartDateErrorText" xml:space="preserve">
+    <value>You must enter both a End Date and a Start Date</value>
+  </data>
+  <data name="Formula" xml:space="preserve">
+    <value>Formula</value>
+  </data>
+  <data name="MaximumErrorText" xml:space="preserve">
+    <value>You must enter a Maximum.</value>
+  </data>
+  <data name="MinimumErrorText" xml:space="preserve">
+    <value>You must enter a Minimum.</value>
+  </data>
+  <data name="MinimumMaximumErrorText" xml:space="preserve">
+    <value>You must enter both a Maximum and a Minimum.</value>
+  </data>
+  <data name="SourceErrorText" xml:space="preserve">
+    <value>You must enter the Source.</value>
+  </data>
+  <data name="StartDateErrorText" xml:space="preserve">
+    <value>You must enter a Start Date.</value>
+  </data>
+  <data name="ValueErrorText" xml:space="preserve">
+    <value>You must enter a Value.</value>
+  </data>
+  <data name="EnterMinMaxValue" xml:space="preserve">
+    <value>You must enter both a Maximum and a Minimum. </value>
+  </data>
+  <data name="EnterValue" xml:space="preserve">
+    <value>You must enter a Value.</value>
+  </data>
+  <data name="EndTime" xml:space="preserve">
+    <value>End time:</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>FILE</value>
+  </data>
+  <data name="StartTime" xml:space="preserve">
+    <value>Start time:</value>
+  </data>
+  <data name="EnterDate" xml:space="preserve">
+    <value>You must enter a Date.</value>
+  </data>
+  <data name="EnterStartEndDate" xml:space="preserve">
+    <value>You must enter both an End Date and a Start Date.</value>
+  </data>
+  <data name="EnterStartEndTime" xml:space="preserve">
+    <value>You must enter both an End Time and a Start Time.</value>
+  </data>
+  <data name="EnterTime" xml:space="preserve">
+    <value>You must enter a Time.</value>
+  </data>
+  <data name="InCellDropDown" xml:space="preserve">
+    <value>In-cell Dropdown</value>
+  </data>
+  <data name="PasswordtoUnProtect" xml:space="preserve">
+    <value>Password:</value>
+  </data>
+  <data name="DeleteCells" xml:space="preserve">
+    <value>Delete Cells...</value>
+  </data>
+  <data name="EntireColumn" xml:space="preserve">
+    <value>Entire Column</value>
+  </data>
+  <data name="EntireRow" xml:space="preserve">
+    <value>Entire Row</value>
+  </data>
+  <data name="InsertCells" xml:space="preserve">
+    <value>Insert Cells...</value>
+  </data>
+  <data name="MinMaxError" xml:space="preserve">
+    <value>The Maximum must be greater than or equal to the Minimum.</value>
+  </data>
+  <data name="MinMaxDateError" xml:space="preserve">
+    <value>The End Date must be greater than or equal to the Start Date.</value>
+  </data>
+  <data name="DateError" xml:space="preserve">
+    <value>The date you entered for the Date is invalid.</value>
+  </data>
+  <data name="EndDateError" xml:space="preserve">
+    <value>The date you entered for the End Date is invalid.</value>
+  </data>
+  <data name="EndTimeError" xml:space="preserve">
+    <value>The time you entered for the End Time is invalid.</value>
+  </data>
+  <data name="MinMaxTimeError" xml:space="preserve">
+    <value>The End Time must be greater than or equal to Start Time.</value>
+  </data>
+  <data name="NameRangeError" xml:space="preserve">
+    <value>A named range you specified cannot be found.</value>
+  </data>
+  <data name="NumericValueError" xml:space="preserve">
+    <value>The Value must be a numeric value, numeric expression, or refer to a cell containing a numeric value.</value>
+  </data>
+  <data name="ReferenceError" xml:space="preserve">
+    <value>This type of reference cannot be used in a Data Validation formula.  Change the reference to a single cell, or use a reference with worksheet function, such as =SUM(A1:E5).</value>
+  </data>
+  <data name="StartDateError" xml:space="preserve">
+    <value>The date you entered for the Start Date is invalid.</value>
+  </data>
+  <data name="StartTimeError" xml:space="preserve">
+    <value>The time you entered for the Start Time is invalid.</value>
+  </data>
+  <data name="TimeError" xml:space="preserve">
+    <value>The time you entered for the Time is invalid.</value>
+  </data>
+  <data name="WholeNumberError" xml:space="preserve">
+    <value>Decimal values cannot be used for Whole Number conditions.</value>
+  </data>
+  <data name="FormulaError" xml:space="preserve">
+    <value>The formula you typed contains an error.</value>
+  </data>
+  <data name="MaxNumericValueError" xml:space="preserve">
+    <value>The Maximum must be a numeric value, numeric expression, or refer to a cell containing a numeric value.</value>
+  </data>
+  <data name="MinNumericValueError" xml:space="preserve">
+    <value>The Minimum must be a numeric value, numeric expression, or refer to a cell containing a numeric value.</value>
+  </data>
+  <data name="UnProtectSheet" xml:space="preserve">
+    <value>Unprotect Sheet</value>
+  </data>
+  <data name="EnterSource" xml:space="preserve">
+    <value>You must enter a Source.</value>
+  </data>
+  <data name="EnterFormula" xml:space="preserve">
+    <value>You must enter a Formula.</value>
+  </data>
+  <data name="ProtectWorkbookText" xml:space="preserve">
+    <value>Control what type of changes people can make to this workbook</value>
+  </data>
+  <data name="InsertDeleteCellsError" xml:space="preserve">
+    <value>Unable to perform this action on multiple ranges. Select a single range and try again.</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="Caution" xml:space="preserve">
+    <value>Caution: If you lose or forget the password, it cannot be recovered. It is advisable to keep a list of passwords and their corresponding document names in a safe place.(Remember that passwords are case sensitive.)</value>
+  </data>
+  <data name="EncryptDescription" xml:space="preserve">
+    <value>Encrypt the contents of this file</value>
+  </data>
+  <data name="EncryptDocument" xml:space="preserve">
+    <value>Encrypt Document</value>
+  </data>
+  <data name="CellStyles_GoodBadNeutral" xml:space="preserve">
+    <value>Good, Bad and Neutral</value>
+  </data>
+  <data name="CellStyles_NumberFormat" xml:space="preserve">
+    <value>Number Format</value>
+  </data>
+  <data name="CellStyles_ThemedCellStyles" xml:space="preserve">
+    <value>Themed Cell Styles</value>
+  </data>
+  <data name="CellStyles_TitlesAndHeadings" xml:space="preserve">
+    <value>Titles and Headings</value>
+  </data>
+  <data name="Protection" xml:space="preserve">
+    <value>Protection</value>
+  </data>
+  <data name="DoubleValueError" xml:space="preserve">
+    <value>Your entry cannot be used. An integer or decimal number may be required.</value>
+  </data>
+  <data name="ProtectWorkbookStructure" xml:space="preserve">
+    <value>Protect Workbook Structure</value>
+  </data>
+  <data name="EncryptWithPasswordDesc" xml:space="preserve">
+    <value>Require a password to open this workbook.</value>
+  </data>
+  <data name="ProtectCurrentSheetDesc" xml:space="preserve">
+    <value>Control what types of changes people can make to the current sheet.</value>
+  </data>
+  <data name="ProtectWorkbookStructureDesc" xml:space="preserve">
+    <value>Prevent unwanted changes to the structure of the workbook, such as adding sheets.</value>
+  </data>
+  <data name="DocumentProperty_Created" xml:space="preserve">
+    <value>Created</value>
+  </data>
+  <data name="DocumentProperty_LastModified" xml:space="preserve">
+    <value>Last Modified</value>
+  </data>
+  <data name="DocumentProperty_LastModifiedBy" xml:space="preserve">
+    <value>Last Modified By</value>
+  </data>
+  <data name="DocumentProperty_LastPrinted" xml:space="preserve">
+    <value>Last Printed</value>
+  </data>
+  <data name="DocumentProperty_RelatedDates" xml:space="preserve">
+    <value>Related Dates</value>
+  </data>
+  <data name="NotSavedYet" xml:space="preserve">
+    <value>Not saved yet</value>
+  </data>
+  <data name="ConditionValueError" xml:space="preserve">
+    <value>Please enter only numeric values, cannot apply condition value as string value.</value>
+  </data>
+  <data name="DocumentProperty_RelatedDocuments" xml:space="preserve">
+    <value>Related Documents</value>
+  </data>
+  <data name="InformationAbout" xml:space="preserve">
+    <value>Information about</value>
+  </data>
+  <data name="OpenFileLocation" xml:space="preserve">
+    <value>Open File Location</value>
+  </data>
+  <data name="ColumnWidthTitle" xml:space="preserve">
+    <value>Column Width</value>
+  </data>
+  <data name="RowHeightTitle" xml:space="preserve">
+    <value>Row Height</value>
+  </data>
+  <data name="UnHideSheetDescription" xml:space="preserve">
+    <value>Unhide Sheet:</value>
+  </data>
+  <data name="EnterLength" xml:space="preserve">
+    <value>You must enter a Length.</value>
+  </data>
+  <data name="Length" xml:space="preserve">
+    <value>Length:</value>
+  </data>
+  <data name="NewName" xml:space="preserve">
+    <value>New...</value>
+  </data>
+  <data name="EnterEndDate" xml:space="preserve">
+    <value>You must enter a End Date.</value>
+  </data>
+  <data name="EnterEndTime" xml:space="preserve">
+    <value>You must enter a End Time.</value>
+  </data>
+  <data name="EnterMaximum" xml:space="preserve">
+    <value>You must enter a Maximum</value>
+  </data>
+  <data name="ValidationMessage_SaveChanges" xml:space="preserve">
+    <value>Do you want to save changes that you made to this file?</value>
+  </data>
+  <data name="FontSizeError" xml:space="preserve">
+    <value>Font size must be between 1 and 409 points</value>
+  </data>
+  <data name="DefaultWidth" xml:space="preserve">
+    <value>Default Width...  </value>
+  </data>
+  <data name="EnterMinimum" xml:space="preserve">
+    <value>You must enter a Minimum.</value>
+  </data>
+  <data name="EnterStartDate" xml:space="preserve">
+    <value>You must enter a Start Date.</value>
+  </data>
+  <data name="EnterStartTime" xml:space="preserve">
+    <value>You must enter a Start Time.</value>
+  </data>
+  <data name="HLink_EditWindowName" xml:space="preserve">
+    <value>Edit Hyperlink</value>
+  </data>
+  <data name="HLink_EditLater" xml:space="preserve">
+    <value>Edit the new document later</value>
+  </data>
+  <data name="HLink_EditNow" xml:space="preserve">
+    <value>Edit the new document now</value>
+  </data>
+  <data name="HLink_EmailAddress" xml:space="preserve">
+    <value>E-mail address:</value>
+  </data>
+  <data name="HLink_Exist" xml:space="preserve">
+    <value>Existing File or Web Page</value>
+  </data>
+  <data name="HLink_File" xml:space="preserve">
+    <value>File</value>
+  </data>
+  <data name="HLink_FullPath" xml:space="preserve">
+    <value>Full path:</value>
+  </data>
+  <data name="HLink_HyperlinkAddress" xml:space="preserve">
+    <value>Address:</value>
+  </data>
+  <data name="ValidationMessage_FileExist1" xml:space="preserve">
+    <value>You already have a file named</value>
+  </data>
+  <data name="ValidationMessage_FileExist2" xml:space="preserve">
+    <value>Do you want to replace it with this one</value>
+  </data>
+  <data name="ValidationMessage_InavalidFile" xml:space="preserve">
+    <value>Invalid file name</value>
+  </data>
+  <data name="ValidationMessage_CreateFiles" xml:space="preserve">
+    <value>No procedure for creating files of this type is registered with the shell.Do you want to create an empty file</value>
+  </data>
+  <data name="Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="HLink_InsertWindowName" xml:space="preserve">
+    <value>Insert Hyperlink</value>
+  </data>
+  <data name="ValidationMessage_InvalidRerence" xml:space="preserve">
+    <value>Reference is not valid</value>
+  </data>
+  <data name="HLink_LinkTo" xml:space="preserve">
+    <value>Link to:</value>
+  </data>
+  <data name="HLink_Mail" xml:space="preserve">
+    <value>E-mail Address</value>
+  </data>
+  <data name="HLink_MailTo" xml:space="preserve">
+    <value>mailto</value>
+  </data>
+  <data name="HLink_Nameofnewdocument" xml:space="preserve">
+    <value>Name of new document:</value>
+  </data>
+  <data name="HLink_Reference" xml:space="preserve">
+    <value>Place in This Document</value>
+  </data>
+  <data name="HLink_RemoveLink" xml:space="preserve">
+    <value>Remove Link</value>
+  </data>
+  <data name="HLink_ScreenTip" xml:space="preserve">
+    <value>ScreenTip:</value>
+  </data>
+  <data name="HLink_SelectInDocument" xml:space="preserve">
+    <value>&lt;&lt;Selection in Document&gt;&gt;</value>
+  </data>
+  <data name="HLink_Subject" xml:space="preserve">
+    <value>Subject:</value>
+  </data>
+  <data name="HLink_TexttoDisplay" xml:space="preserve">
+    <value>Text to display:</value>
+  </data>
+  <data name="HLink_ToolTip" xml:space="preserve">
+    <value>Click once to follow </value>
+  </data>
+  <data name="HLink_Typethecellreference" xml:space="preserve">
+    <value>Type the cell reference:</value>
+  </data>
+  <data name="HLink_Whentoedit" xml:space="preserve">
+    <value>When to edit:</value>
+  </data>
+  <data name="ValidationMessage_ClipboardPaste" xml:space="preserve">
+    <value>The data you're pasting isn't the same size as your selection, Do you want to paste anyway?</value>
+  </data>
+  <data name="ValidationMessage_MergeCells" xml:space="preserve">
+    <value>We can't do that to a merged cell</value>
+  </data>
+  <data name="ValidationMessage_MergeCutCells" xml:space="preserve">
+    <value>This operation will cause some merged cells to unmerge, Do you wish to continue?</value>
+  </data>
+  <data name="ValidationMessage_MultipleSelections" xml:space="preserve">
+    <value>That command cannot be used on multiple selections</value>
+  </data>
+  <data name="ValidationMessage_NotEnoughSpaceToPaste" xml:space="preserve">
+    <value>We can't paste because the Copy area and paste area aren't the same size</value>
+  </data>
+  <data name="ValidationMessage_ReadOnlyCells" xml:space="preserve">
+    <value>The cell you are trying to change is on a protected sheet. Therefore, read only.</value>
+  </data>
+  <data name="FreezeFirstColumnDescription" xml:space="preserve">
+    <value>Keep the first column visible while scrolling through the rest of the worksheet.</value>
+  </data>
+  <data name="FreezePanesDescription" xml:space="preserve">
+    <value>Keep rows and columns visible while the rest of the worksheet scrolls(based on current selection).</value>
+  </data>
+  <data name="FreezeTopRowDescription" xml:space="preserve">
+    <value>Keep the top row visible while scrolling through the rest of the worksheet.</value>
+  </data>
+  <data name="StandardWidth" xml:space="preserve">
+    <value>Standard Width</value>
+  </data>
+  <data name="StandardWidthError" xml:space="preserve">
+    <value>Your entry cannot be used. An integer or decimal number may be required.</value>
+  </data>
+  <data name="StandardWidthText" xml:space="preserve">
+    <value>Standard column width:</value>
+  </data>
+  <data name="EssentialXlsio" xml:space="preserve">
+    <value>EssentialXlsio</value>
+  </data>
+  <data name="DefaultValidationError" xml:space="preserve">
+    <value>The value you entered is not valid.                                                                   A user has restricted values that can be entered into this cell.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit...</value>
+  </data>
+  <data name="ShowFewerProperties" xml:space="preserve">
+    <value>Show Fewer Properties</value>
+  </data>
+  <data name="PasswordTitle" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="Direction" xml:space="preserve">
+    <value>Direction</value>
+  </data>
+  <data name="IsSummaryColumnAtRight" xml:space="preserve">
+    <value>Summary columns to right of detail</value>
+  </data>
+  <data name="IsSummaryRowBelow" xml:space="preserve">
+    <value>Summary rows below detail</value>
+  </data>
+  <data name="MultipleSelectionsError" xml:space="preserve">
+    <value>The command you chose cannot be performed with multiple selections. Select a single range and click the command again.</value>
+  </data>
+  <data name="UngroupError" xml:space="preserve">
+    <value>Cannot ungroup. To start an outline, select the detail rows or columns and group them.</value>
+  </data>
+  <data name="Warning_GroupingWholeTable" xml:space="preserve">
+    <value>Cannot Group the Whole Table. To start an outline, select the detail rows or columns and group them.</value>
+  </data>
+  <data name="TableFormatDark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="TableFormatLight" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="TableFormatMedium" xml:space="preserve">
+    <value>Medium</value>
+  </data>
+  <data name="TableFormatTextBlockText" xml:space="preserve">
+    <value>Where is the data for your table?</value>
+  </data>
+  <data name="ValidationMessage_MergedTableFormat" xml:space="preserve">
+    <value>This operation was not allowed. Merging over the table format cells was restricted.</value>
+  </data>
+  <data name="ValidationMessage_TableFormatInvalidFormula" xml:space="preserve">
+    <value>We found problem with this formula. We couldn't find a range reference or a defined name.</value>
+  </data>
+  <data name="ValidationMessage_TableFormatInvalidRange" xml:space="preserve">
+    <value>This operation is not allowed. The operation is attempting to shift cells in a table on your worksheet.</value>
+  </data>
+  <data name="Window" xml:space="preserve">
+    <value>Window</value>
+  </data>
+  <data name="TableFormat_CheckBoxContent" xml:space="preserve">
+    <value>My table has headers</value>
+  </data>
+  <data name="NameAlreadyExist" xml:space="preserve">
+    <value>The name entered already exists. Enter a unique name.</value>
+  </data>
+  <data name="ValidationMessage_CutTablePartially" xml:space="preserve">
+    <value>This operation is not allowed.The operation is attempting to shift cells in a table on your worksheet</value>
+  </data>
+  <data name="UnfreezePanesDescription" xml:space="preserve">
+    <value>Unlock all rows and columns to scroll through the entire worksheet.</value>
+  </data>
+  <data name="ValidationMessage_InvalidFileVersion" xml:space="preserve">
+    <value>File version is not supported</value>
+  </data>
+  <data name="ValidationMessage_ContainsMutidatavalidation1" xml:space="preserve">
+    <value>The selection contains more than one type of validation.</value>
+  </data>
+  <data name="ValidationMessage_ContainsMutidatavalidation2" xml:space="preserve">
+    <value>Erase current settings and continue</value>
+  </data>
+  <data name="ValidationMessage_ContainsValidationWithNormalCell" xml:space="preserve">
+    <value>The selection contains some cells without Data Validation settings. Do you want to extend Data Validation to these results?</value>
+  </data>
+  <data name="UnhideSheet_Title" xml:space="preserve">
+    <value>Unhide</value>
+  </data>
+  <data name="DefaultValidationMessage" xml:space="preserve">
+    <value>The value you entered is not valid.
+A user has restricted value that can be entered into this cell.</value>
+  </data>
+  <data name="Retry" xml:space="preserve">
+    <value>Retry</value>
+  </data>
+  <data name="Context_ClearContents" xml:space="preserve">
+    <value>Clear Contents</value>
+  </data>
+  <data name="Context_DefineName" xml:space="preserve">
+    <value>Define Name...</value>
+  </data>
+  <data name="Context_Delete" xml:space="preserve">
+    <value>Delete...</value>
+  </data>
+  <data name="Context_DeleteComment" xml:space="preserve">
+    <value>Delete Comment</value>
+  </data>
+  <data name="Context_EditComment" xml:space="preserve">
+    <value>Edit Comment</value>
+  </data>
+  <data name="Context_EditHyperlink" xml:space="preserve">
+    <value>Edit Hyperlink...</value>
+  </data>
+  <data name="Context_Hyperlink" xml:space="preserve">
+    <value>Hyperlink...</value>
+  </data>
+  <data name="Context_Insert" xml:space="preserve">
+    <value>Insert...</value>
+  </data>
+  <data name="Context_InsertComment" xml:space="preserve">
+    <value>Insert Comment</value>
+  </data>
+  <data name="Context_OpenHyperlink" xml:space="preserve">
+    <value>Open Hyperlink</value>
+  </data>
+  <data name="Context_RemoveHyperlink" xml:space="preserve">
+    <value>Remove Hyperlink</value>
+  </data>
+  <data name="PasteOptions" xml:space="preserve">
+    <value>Paste Options:</value>
+  </data>
+  <data name="String1" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Context_PasteAll" xml:space="preserve">
+    <value>Paste</value>
+  </data>
+  <data name="Context_PasteFormat" xml:space="preserve">
+    <value>Formatting</value>
+  </data>
+  <data name="Context_PasteFormulas" xml:space="preserve">
+    <value>Formulas</value>
+  </data>
+  <data name="Context_PasteValues" xml:space="preserve">
+    <value>Values</value>
+  </data>
+  <data name="Context_KeepTextOnly" xml:space="preserve">
+    <value>Keep Text Only</value>
+  </data>
+  <data name="Context_ValuesAndFormatting" xml:space="preserve">
+    <value>Values &amp; Formatting</value>
+  </data>
+  <data name="ColorScales" xml:space="preserve">
+    <value>Color Scales</value>
+  </data>
+  <data name="DataBars" xml:space="preserve">
+    <value>Data Bars</value>
+  </data>
+  <data name="IconSets" xml:space="preserve">
+    <value>Icon Sets</value>
+  </data>
+  <data name="GradientFill" xml:space="preserve">
+    <value>Gradient Fill</value>
+  </data>
+  <data name="SolidFill" xml:space="preserve">
+    <value>Solid Fill</value>
+  </data>
+  <data name="CF_IconSets_Directional" xml:space="preserve">
+    <value>Directional</value>
+  </data>
+  <data name="CF_IconSets_Indicators" xml:space="preserve">
+    <value>Indicators</value>
+  </data>
+  <data name="CF_IconSets_Ratings" xml:space="preserve">
+    <value>Ratings</value>
+  </data>
+  <data name="CF_IconSets_Shapes" xml:space="preserve">
+    <value>Shapes</value>
+  </data>
+  <data name="ProtectSheetLabel" xml:space="preserve">
+    <value>Allow all users of this worksheet to:</value>
+  </data>
+  <data name="DelCols" xml:space="preserve">
+    <value>Delete columns</value>
+  </data>
+  <data name="DelRows" xml:space="preserve">
+    <value>Delete rows</value>
+  </data>
+  <data name="EditObjs" xml:space="preserve">
+    <value>Edit objects</value>
+  </data>
+  <data name="Formatcells" xml:space="preserve">
+    <value>Format cells</value>
+  </data>
+  <data name="FormatCols" xml:space="preserve">
+    <value>Format columns</value>
+  </data>
+  <data name="FormatRows" xml:space="preserve">
+    <value>Format rows</value>
+  </data>
+  <data name="InsCols" xml:space="preserve">
+    <value>Insert columns</value>
+  </data>
+  <data name="InsHyper" xml:space="preserve">
+    <value>Insert hyperlinks</value>
+  </data>
+  <data name="InsRows" xml:space="preserve">
+    <value>Insert rows</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>Select locked cells</value>
+  </data>
+  <data name="Unlocked" xml:space="preserve">
+    <value>Select unlocked cells</value>
+  </data>
+  <data name="ProtectOptions_Deletecolumns" xml:space="preserve">
+    <value>Delete columns</value>
+  </data>
+  <data name="ProtectOptions_Deleterows" xml:space="preserve">
+    <value>Delete rows</value>
+  </data>
+  <data name="ProtectOptions_EditObjects" xml:space="preserve">
+    <value>Edit objects</value>
+  </data>
+  <data name="ProtectOptions_Formatcells" xml:space="preserve">
+    <value>Format cells</value>
+  </data>
+  <data name="ProtectOptions_Formatcolumns" xml:space="preserve">
+    <value>Format columns</value>
+  </data>
+  <data name="ProtectOptions_Formatrows" xml:space="preserve">
+    <value>Format rows</value>
+  </data>
+  <data name="ProtectOptions_Insertcolumns" xml:space="preserve">
+    <value>Insert columns</value>
+  </data>
+  <data name="ProtectOptions_InsertHyperlink" xml:space="preserve">
+    <value>Insert hyperlinks</value>
+  </data>
+  <data name="ProtectOptions_Insertrows" xml:space="preserve">
+    <value>Insert rows</value>
+  </data>
+  <data name="ProtectOptions_Locked" xml:space="preserve">
+    <value>Select locked cells</value>
+  </data>
+  <data name="ProtectOptions_Unlocked" xml:space="preserve">
+    <value>Select unlocked cells</value>
+  </data>
+  <data name="LockCell" xml:space="preserve">
+    <value>Lock Cell</value>
+  </data>
+  <data name="Formulas" xml:space="preserve">
+    <value>Formulas</value>
+  </data>
+  <data name="Context_PasteOptions" xml:space="preserve">
+    <value>Paste Options:</value>
+  </data>
+  <data name="Context_FormatCells" xml:space="preserve">
+    <value>Format Cells...</value>
+  </data>
+  <data name="FormatCells_Accounting_Instruction" xml:space="preserve">
+    <value>Accounting formats line up the currency symbols and decimal points in a column.</value>
+  </data>
+  <data name="FormatCells_BackgroundColor" xml:space="preserve">
+    <value>Background Color:</value>
+  </data>
+  <data name="FormatCells_Bold" xml:space="preserve">
+    <value>Bold</value>
+  </data>
+  <data name="FormatCells_BoldItalic" xml:space="preserve">
+    <value>BoldItalic</value>
+  </data>
+  <data name="FormatCells_Border_FooterText" xml:space="preserve">
+    <value>The selected border style can be applied by clicking the presets, preview diagram or the buttons above.</value>
+  </data>
+  <data name="FormatCells_Bottom" xml:space="preserve">
+    <value>Bottom</value>
+  </data>
+  <data name="FormatCells_Category" xml:space="preserve">
+    <value>Category:</value>
+  </data>
+  <data name="FormatCells_Center" xml:space="preserve">
+    <value>Center</value>
+  </data>
+  <data name="FormatCells_Color" xml:space="preserve">
+    <value>Color:</value>
+  </data>
+  <data name="FormatCells_Currency_Instruction" xml:space="preserve">
+    <value>Currency formats are used for general monetary values. Use Accounting formats to align decimal points in a column.</value>
+  </data>
+  <data name="FormatCells_Custom_Instruction" xml:space="preserve">
+    <value>Type the number format code, using one of the existing codes as a starting point.</value>
+  </data>
+  <data name="FormatCells_Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="FormatCells_Datelist1" xml:space="preserve">
+    <value>* wednesday,March 14,2012</value>
+  </data>
+  <data name="FormatCells_Datelist2" xml:space="preserve">
+    <value>14-Mar</value>
+  </data>
+  <data name="FormatCells_Datelist3" xml:space="preserve">
+    <value>14-Mar-12</value>
+  </data>
+  <data name="FormatCells_Datelist4" xml:space="preserve">
+    <value>Mar-12</value>
+  </data>
+  <data name="FormatCells_Datelist5" xml:space="preserve">
+    <value>March-12</value>
+  </data>
+  <data name="FormatCells_Datelist6" xml:space="preserve">
+    <value>March 14,2012</value>
+  </data>
+  <data name="FormatCells_Datelist7" xml:space="preserve">
+    <value>14-Mar-2012</value>
+  </data>
+  <data name="FormatCells_Date_Instruction" xml:space="preserve">
+    <value>Date formats display date and time serial numbers as date values. Date formats that begin with an asterisk(*) respond to changes in regional date and time settings that are specified for the operating system. Formats without an asterisk are not affected by operating system settings.</value>
+  </data>
+  <data name="FormatCells_DecimalPlaces" xml:space="preserve">
+    <value>Decimal places:</value>
+  </data>
+  <data name="FormatCells_Fill" xml:space="preserve">
+    <value>Fill</value>
+  </data>
+  <data name="FormatCells_Font" xml:space="preserve">
+    <value>Font:</value>
+  </data>
+  <data name="FormatCells_FontSize" xml:space="preserve">
+    <value>Size:</value>
+  </data>
+  <data name="FormatCells_FontStyle" xml:space="preserve">
+    <value>Font Style:</value>
+  </data>
+  <data name="FormatCells_Font_FooterText" xml:space="preserve">
+    <value>This is a true type font. The same font will be used on both your printer and your screen.</value>
+  </data>
+  <data name="FormatCells_FractionType1" xml:space="preserve">
+    <value>Up to one digit(1/4)</value>
+  </data>
+  <data name="FormatCells_FractionType2" xml:space="preserve">
+    <value>Up to two digits(21/25)</value>
+  </data>
+  <data name="FormatCells_FractionType3" xml:space="preserve">
+    <value>Up to three digits(312/943)</value>
+  </data>
+  <data name="FormatCells_FractionType4" xml:space="preserve">
+    <value>As halves(1/2)</value>
+  </data>
+  <data name="FormatCells_FractionType5" xml:space="preserve">
+    <value>As quarters(2/4)</value>
+  </data>
+  <data name="FormatCells_FractionType6" xml:space="preserve">
+    <value>As eighths(4/8)</value>
+  </data>
+  <data name="FormatCells_FractionType7" xml:space="preserve">
+    <value>As sixteenths(8/16)</value>
+  </data>
+  <data name="FormatCells_FractionType8" xml:space="preserve">
+    <value>As tenths(3/10)</value>
+  </data>
+  <data name="FormatCells_FractionType9" xml:space="preserve">
+    <value>As hundredths(30/100)</value>
+  </data>
+  <data name="FormatCells_General_Instruction" xml:space="preserve">
+    <value>General format cells have no specific number format</value>
+  </data>
+  <data name="FormatCells_HeaderFont" xml:space="preserve">
+    <value>Font</value>
+  </data>
+  <data name="FormatCells_Hidden" xml:space="preserve">
+    <value>Hidden</value>
+  </data>
+  <data name="FormatCells_Indent" xml:space="preserve">
+    <value>Indent:</value>
+  </data>
+  <data name="FormatCells_Inside" xml:space="preserve">
+    <value>Inside</value>
+  </data>
+  <data name="FormatCells_Italic" xml:space="preserve">
+    <value>Italic</value>
+  </data>
+  <data name="FormatCells_LeftIndent" xml:space="preserve">
+    <value>Left(Indent)</value>
+  </data>
+  <data name="FormatCells_Line" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="FormatCells_Locked" xml:space="preserve">
+    <value>Locked</value>
+  </data>
+  <data name="FormatCells_NegativeNumber" xml:space="preserve">
+    <value>Negative number:</value>
+  </data>
+  <data name="FormatCells_NoColor" xml:space="preserve">
+    <value>No Color</value>
+  </data>
+  <data name="FormatCells_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="FormatCells_NormalFont" xml:space="preserve">
+    <value>Normal Font</value>
+  </data>
+  <data name="FormatCells_Number_Instruction" xml:space="preserve">
+    <value>Number is used for general display of numbers. Currency And Accounting offer specialized formatting for monetary value.</value>
+  </data>
+  <data name="FormatCells_Outline" xml:space="preserve">
+    <value>Outline</value>
+  </data>
+  <data name="FormatCells_Percentage_Instruction" xml:space="preserve">
+    <value>Percentage formats multiply the cell value by 100 and display the result with a percent symbol.</value>
+  </data>
+  <data name="FormatCells_Presets" xml:space="preserve">
+    <value>Presets</value>
+  </data>
+  <data name="FormatCells_Preview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="FormatCells_Protection" xml:space="preserve">
+    <value>Protection</value>
+  </data>
+  <data name="FormatCells_Protection_FooterText" xml:space="preserve">
+    <value>Locking cells or hiding formulas has no effect until you protect the worksheet(View tab,Protect sheet button).</value>
+  </data>
+  <data name="FormatCells_Regular" xml:space="preserve">
+    <value>Regular</value>
+  </data>
+  <data name="FormatCells_RightIndent" xml:space="preserve">
+    <value>Right(Indent)</value>
+  </data>
+  <data name="FormatCells_Sample" xml:space="preserve">
+    <value>Sample</value>
+  </data>
+  <data name="FormatCells_Single" xml:space="preserve">
+    <value>Single</value>
+  </data>
+  <data name="FormatCells_Special1" xml:space="preserve">
+    <value>Zip Code</value>
+  </data>
+  <data name="FormatCells_Special2" xml:space="preserve">
+    <value>Zip Code +4</value>
+  </data>
+  <data name="FormatCells_Special3" xml:space="preserve">
+    <value>Phone Number</value>
+  </data>
+  <data name="FormatCells_Special4" xml:space="preserve">
+    <value>Social Security Number</value>
+  </data>
+  <data name="FormatCells_Special_Instruction" xml:space="preserve">
+    <value>Special formats are useful for tracking list and database values.</value>
+  </data>
+  <data name="FormatCells_Style" xml:space="preserve">
+    <value>Style:</value>
+  </data>
+  <data name="FormatCells_Symbol" xml:space="preserve">
+    <value>Symbol:</value>
+  </data>
+  <data name="FormatCells_TextControl" xml:space="preserve">
+    <value>Text Control</value>
+  </data>
+  <data name="FormatCells_Time_Instruction" xml:space="preserve">
+    <value>Time formats display date and time serial numbers as date values. Date formats that begin with an asterisk(*) respond to changes in regional date and time settings that are specified for the operating system. Formats without an asterisk are not affected by operating system settings.</value>
+  </data>
+  <data name="FormatCells_Title" xml:space="preserve">
+    <value>Format Cells</value>
+  </data>
+  <data name="FormatCells_Top" xml:space="preserve">
+    <value>Top</value>
+  </data>
+  <data name="FormatCells_Type" xml:space="preserve">
+    <value>Type:</value>
+  </data>
+  <data name="FormatCells_Underline" xml:space="preserve">
+    <value>Underline:</value>
+  </data>
+  <data name="FormatCells_Vertical" xml:space="preserve">
+    <value>Vertical:</value>
+  </data>
+  <data name="Fraction" xml:space="preserve">
+    <value>Fraction</value>
+  </data>
+  <data name="Scientific" xml:space="preserve">
+    <value>Scientific</value>
+  </data>
+  <data name="Special" xml:space="preserve">
+    <value>Special</value>
+  </data>
+  <data name="FormatCells_TextAlignment" xml:space="preserve">
+    <value>Text Alignment</value>
+  </data>
+  <data name="FormatCells_DoubleUnderline" xml:space="preserve">
+    <value>Double</value>
+  </data>
+  <data name="FormatCells_Effects" xml:space="preserve">
+    <value>Effects</value>
+  </data>
+  <data name="FormatCells_Strikethrough" xml:space="preserve">
+    <value>Strikethrough</value>
+  </data>
+  <data name="FormatCells_Horizontal" xml:space="preserve">
+    <value>Horizontal:</value>
+  </data>
+  <data name="FormatCells_SeparatorText" xml:space="preserve">
+    <value>Use 1000 Separator (,)</value>
+  </data>
+  <data name="MoreBorders" xml:space="preserve">
+    <value>More Borders...</value>
+  </data>
+  <data name="FormatCells_Left" xml:space="preserve">
+    <value>Left</value>
+  </data>
+  <data name="FormatCells_Right" xml:space="preserve">
+    <value>Right</value>
+  </data>
+  <data name="FormatCells_Degrees" xml:space="preserve">
+    <value>Degrees</value>
+  </data>
+  <data name="Spreadsheet" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ValidationMessage_MergeAndCenter" xml:space="preserve">
+    <value>Merging cells only keeps the upper-left cell value, and discards the other values.</value>
+  </data>
+  <data name="ValidationMessage_Fill_MergeError" xml:space="preserve">
+    <value>To do this, all the merged cells need to be the same size.</value>
+  </data>
+  <data name="Find_Find" xml:space="preserve">
+    <value>Find</value>
+  </data>
+  <data name="Find_FindAll" xml:space="preserve">
+    <value>Find All</value>
+  </data>
+  <data name="Find_FindNext" xml:space="preserve">
+    <value>Find Next</value>
+  </data>
+  <data name="Find_FindWhat" xml:space="preserve">
+    <value>Find what:</value>
+  </data>
+  <data name="Find_Lookin" xml:space="preserve">
+    <value>Look in:</value>
+  </data>
+  <data name="Find_MatchCase" xml:space="preserve">
+    <value>Match case</value>
+  </data>
+  <data name="Find_MatchEntireCellContents" xml:space="preserve">
+    <value>Match entire cell contents</value>
+  </data>
+  <data name="Find_Replace" xml:space="preserve">
+    <value>Replace</value>
+  </data>
+  <data name="Find_ReplaceAll" xml:space="preserve">
+    <value>Replace All</value>
+  </data>
+  <data name="Find_ReplaceWith" xml:space="preserve">
+    <value>Replace with:</value>
+  </data>
+  <data name="Find_Search" xml:space="preserve">
+    <value>Search:</value>
+  </data>
+  <data name="Find_Within" xml:space="preserve">
+    <value>Within:</value>
+  </data>
+  <data name="Find_RibbonComments" xml:space="preserve">
+    <value>Comments</value>
+  </data>
+  <data name="Find_RibbonConstants" xml:space="preserve">
+    <value>Constants</value>
+  </data>
+  <data name="Find_RibbonFormulas" xml:space="preserve">
+    <value>Formulas</value>
+  </data>
+  <data name="Find_RibbonGoTo" xml:space="preserve">
+    <value>Go To...</value>
+  </data>
+  <data name="Editing" xml:space="preserve">
+    <value>Editing</value>
+  </data>
+  <data name="Find_FindAndReplace" xml:space="preserve">
+    <value>Find and Replace</value>
+  </data>
+  <data name="Find_RibbonFind" xml:space="preserve">
+    <value>Find...</value>
+  </data>
+  <data name="Find_RibbonReplace" xml:space="preserve">
+    <value>Replace...</value>
+  </data>
+  <data name="Find_OptionsExpand" xml:space="preserve">
+    <value>Options &gt;&gt;</value>
+  </data>
+  <data name="Find_ByColumns" xml:space="preserve">
+    <value>By Columns</value>
+  </data>
+  <data name="Find_ByRows" xml:space="preserve">
+    <value>By Rows</value>
+  </data>
+  <data name="Find_RibbonFindAndSelect" xml:space="preserve">
+    <value>Find &amp; Select</value>
+  </data>
+  <data name="Find_Workbook" xml:space="preserve">
+    <value>Workbook</value>
+  </data>
+  <data name="Find_OptionsCollapse" xml:space="preserve">
+    <value>Options &lt;&lt;</value>
+  </data>
+  <data name="Find_Book" xml:space="preserve">
+    <value>Book</value>
+  </data>
+  <data name="Find_Cell" xml:space="preserve">
+    <value>Cell</value>
+  </data>
+  <data name="Find_Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Find_Value" xml:space="preserve">
+    <value>Value</value>
+  </data>
+  <data name="FindError" xml:space="preserve">
+    <value>We could not find what you were looking for. Click options for more ways to search.</value>
+  </data>
+  <data name="ReplaceError" xml:space="preserve">
+    <value>Cannot find a match.</value>
+  </data>
+  <data name="Find_CellsFoundDetail" xml:space="preserve">
+    <value>cell(s) found</value>
+  </data>
+  <data name="Find_GoTo" xml:space="preserve">
+    <value>Go to:</value>
+  </data>
+  <data name="Find_GoToTitle" xml:space="preserve">
+    <value>Go To</value>
+  </data>
+  <data name="Find_Reference" xml:space="preserve">
+    <value>Reference:</value>
+  </data>
+  <data name="Find_GoToCellReferenceWarning" xml:space="preserve">
+    <value>This formula is missing a range reference or a defined name.</value>
+  </data>
+  <data name="Find_GoToSheetReferenceWarning" xml:space="preserve">
+    <value>Reference isn't valid.</value>
+  </data>
+  <data name="Find_RibbonItemsWarning" xml:space="preserve">
+    <value>No cells were found.</value>
+  </data>
+  <data name="ReplaceAllWarning" xml:space="preserve">
+    <value>We couldn't find anything to replace. Click options for more ways to search.
+
+FYI: It's possible the data you're trying to replace is in a protected sheet. Can't replace data in protected sheets.</value>
+  </data>
+  <data name="ReplaceAllEndMessage" xml:space="preserve">
+    <value>replacements.</value>
+  </data>
+  <data name="ReplaceAllStartMessage" xml:space="preserve">
+    <value>All done. We made </value>
+  </data>
+  <data name="ReplaceProtectedSheetWarning" xml:space="preserve">
+    <value>You cannot use this command on a protected sheet, you must first unprotect the sheet (View tab, Unprotect the sheet button). You may prompted for a password.</value>
+  </data>
+  <data name="ValidationMessage_InsertRowsColumns" xml:space="preserve">
+    <value>Spreadsheet can’t insert new cells because it would push non-empty cells off the end of the worksheet. These cells might appear empty but have blank values, some formatting, or a formula. Delete enough rows or columns to make room for what you want to insert and then try again.</value>
+  </data>
+  <data name="ArrayFormula_Error" xml:space="preserve">
+    <value>You can't change part of an array.</value>
+  </data>
+  <data name="Context_FormulaFormatting" xml:space="preserve">
+    <value>Formula and SourceFormatting</value>
+  </data>
+  <data name="Context_ValueFormatting" xml:space="preserve">
+    <value>Values and SourceFormatting</value>
+  </data>
+  <data name="File_InfoNever" xml:space="preserve">
+    <value>Never</value>
+  </data>
+  <data name="NameRange_RefersTo" xml:space="preserve">
+    <value>RefersTo</value>
+  </data>
+  <data name="NameRange_Scope" xml:space="preserve">
+    <value>Scope</value>
+  </data>
+  <data name="ThemeColorsText" xml:space="preserve">
+    <value />
+  </data>
+  <data name="CellStyles_Accent" xml:space="preserve">
+    <value>Accent</value>
+  </data>
+  <data name="CellStyles_Bad" xml:space="preserve">
+    <value>Bad</value>
+  </data>
+  <data name="CellStyles_Comma" xml:space="preserve">
+    <value>Comma</value>
+  </data>
+  <data name="CellStyles_Good" xml:space="preserve">
+    <value>Good</value>
+  </data>
+  <data name="CellStyles_Heading1" xml:space="preserve">
+    <value>Heading 1</value>
+  </data>
+  <data name="CellStyles_Neutral" xml:space="preserve">
+    <value>Neutral</value>
+  </data>
+  <data name="CellStyles_Normal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="CellStyles_Percent" xml:space="preserve">
+    <value>Percent</value>
+  </data>
+  <data name="CellStyles_Total" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="CellStyles_Heading4" xml:space="preserve">
+    <value>Heading 4</value>
+  </data>
+  <data name="CellStyles_Heading3" xml:space="preserve">
+    <value>Heading 3</value>
+  </data>
+  <data name="CellStyles_Heading2" xml:space="preserve">
+    <value>Heading 2</value>
+  </data>
+  <data name="CellStyles_Title" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="CellStyles_Accent1_40" xml:space="preserve">
+    <value>40% - Accent1</value>
+  </data>
+  <data name="CellStyles_Accent1_60" xml:space="preserve">
+    <value>60% - Accent1</value>
+  </data>
+  <data name="CellStyles_Accent5" xml:space="preserve">
+    <value>Accent5</value>
+  </data>
+  <data name="CellStyles_Accent4" xml:space="preserve">
+    <value>Accent4</value>
+  </data>
+  <data name="CellStyles_Accent6_40" xml:space="preserve">
+    <value>40% - Accent6</value>
+  </data>
+  <data name="CellStyles_Accent6_60" xml:space="preserve">
+    <value>60% - Accent6</value>
+  </data>
+  <data name="CellStyles_Accent3_40" xml:space="preserve">
+    <value>40% - Accent3</value>
+  </data>
+  <data name="CellStyles_Accent3_60" xml:space="preserve">
+    <value>60% - Accent3</value>
+  </data>
+  <data name="CellStyles_Accent1" xml:space="preserve">
+    <value>Accent1</value>
+  </data>
+  <data name="CellStyles_Accent2_40" xml:space="preserve">
+    <value>40% - Accent2</value>
+  </data>
+  <data name="CellStyles_Accent2_60" xml:space="preserve">
+    <value>60% - Accent2</value>
+  </data>
+  <data name="CellStyles_Accent5_40" xml:space="preserve">
+    <value>40% - Accent5</value>
+  </data>
+  <data name="CellStyles_Accent5_60" xml:space="preserve">
+    <value>60% - Accent5</value>
+  </data>
+  <data name="CellStyles_Accent6" xml:space="preserve">
+    <value>Accent6</value>
+  </data>
+  <data name="CellStyles_Accent3" xml:space="preserve">
+    <value>Accent3</value>
+  </data>
+  <data name="CellStyles_Accent2" xml:space="preserve">
+    <value>Accent2</value>
+  </data>
+  <data name="CellStyles_Accent4_40" xml:space="preserve">
+    <value>40% - Accent4</value>
+  </data>
+  <data name="CellStyles_Accent4_60" xml:space="preserve">
+    <value>60% - Accent4</value>
+  </data>
+  <data name="CellStyles_CommaZero" xml:space="preserve">
+    <value>Comma [0]</value>
+  </data>
+  <data name="CellStyles_Currency" xml:space="preserve">
+    <value>Currency</value>
+  </data>
+  <data name="CellStyles_CurrencyZero" xml:space="preserve">
+    <value>Currency [0]</value>
+  </data>
+  <data name="CellStyles_Accent1_20" xml:space="preserve">
+    <value>20% - Accent1</value>
+  </data>
+  <data name="CellStyles_Accent6_20" xml:space="preserve">
+    <value>20% - Accent6</value>
+  </data>
+  <data name="CellStyles_Accent3_20" xml:space="preserve">
+    <value>20% - Accent3</value>
+  </data>
+  <data name="CellStyles_Accent2_20" xml:space="preserve">
+    <value>20% - Accent2</value>
+  </data>
+  <data name="CellStyles_Accent5_20" xml:space="preserve">
+    <value>20% - Accent5</value>
+  </data>
+  <data name="CellStyles_Accent4_20" xml:space="preserve">
+    <value>20% - Accent4</value>
+  </data>
+  <data name="CellStyles_97to2003Warning" xml:space="preserve">
+    <value>Built-in cell styles are not supported in Excel 97-2003 file format.</value>
+  </data>
+  <data name="NumberFormat" xml:space="preserve">
+    <value>Number Format</value>
+  </data>
+	<data name="NumberSettingsToolTip" xml:space="preserve">
+    <value>See the number formatting options.</value>
+  </data>
+  <data name="Text" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="FormatCells_Text_Instruction" xml:space="preserve">
+    <value>Text format cells are treated as text even when a number is in the cell. The cell is displayed exactly as entered.</value>
+  </data>
+  <data name="NewCommentToolTip" xml:space="preserve">
+    <value>Add the comments to the cells.</value>
+  </data>
+  <data name="DeleteCommentToolTip" xml:space="preserve">
+    <value>Remove the comment from the selected cell.</value>
+  </data>
+  <data name="EditCommentToolTip" xml:space="preserve">
+    <value>Edit the comment on selected cell.</value>
+  </data>
+	<data name="GridlinesToolTip" xml:space="preserve">
+    <value>Show the lines in the sheet between rows and columns to make the sheet easier to read.</value>
+  </data>
+	<data name="FormulaBarToolTip" xml:space="preserve">
+    <value>Show the Formula bar to see the formulas in the cells.</value>
+  </data>
+	<data name="ShowHeadingsToolTip" xml:space="preserve">
+    <value>Show column headers and row numbers.</value>
+  </data>
+	<data name="FreezePanesToolTip" xml:space="preserve">
+    <value>Freeze a portion of the sheet to keep it visible while scrolling through the rest of the sheet. </value>
+  </data>
+    <data name="ProtectWorksheetToolTip" xml:space="preserve">
+    <value>All cells are locked while you protect a sheet, except those that you have specifically unlocked.&#x0a;For Example you are preventing the user from changing values in cells and making other changes to the worksheet.</value>
+  </data>
+    <data name="ProtectWorkBookToolTip" xml:space="preserve">
+    <value>Protect the structure of workbook by prevent a user from adding or deleting worksheets or from displaying hidden worksheets.</value>
+  </data>
+   <data name="HyperLinksToolTip" xml:space="preserve">
+    <value>Create a link in your document for quick access to webpages and files.</value>
+  </data>
+  <data name="GroupToolTip" xml:space="preserve">
+    <value>Group row or column, or automatically outline a worksheet.</value>
+  </data>
+  <data name="UngroupToolTip" xml:space="preserve">
+    <value>Ungroup row or column, or remove an outline.</value>
+  </data>
+  <data name="DataValidationToolTip" xml:space="preserve">
+    <value>Pick from a list of rules to limit the type of data that can be entered in a cell.</value>
+  </data>
+  <data name="NameManagerToolTip" xml:space="preserve">
+    <value>Create, edit, delete, and find other names in workbook.&#x0a;Names can be used as substitutes for cell references in formulas.&#x0a;For example, =SUM(Sales) instead of =SUM (C20:C30).</value>
+  </data>
+  <data name="FilterToolTip" xml:space="preserve">
+    <value>Enable filtering for the selected cells.&#x0a;Then, click the arrow in the column header to narrow down the data.</value>
+  </data>
+	<data name="OutlineToolTip" xml:space="preserve">
+    <value>Checkout advanced options to create outlines.</value>
+  </data>
+	<data name="PasteToolTipHeader" xml:space="preserve">
+    <value>Paste (Ctrl+V)</value>
+  </data>
+	<data name="CopyToolTipHeader" xml:space="preserve">
+    <value>Copy (Ctrl+C)</value>
+  </data>
+	<data name="CutToolTipHeader" xml:space="preserve">
+    <value>Cut (Ctrl+X)</value>
+  </data>
+	<data name="BoldToolTipHeader" xml:space="preserve">
+    <value>Bold</value>
+  </data>
+	<data name="ItalicToolTipHeader" xml:space="preserve">
+    <value>Italic</value>
+  </data>
+	<data name="UnderLineToolTipHeader" xml:space="preserve">
+    <value>UnderLine</value>
+  </data>
+	<data name="BottomBorderToolTipHeader" xml:space="preserve">
+    <value>Bottom Border</value>
+  </data>
+	<data name="FontToolTipHeader" xml:space="preserve">
+    <value>Font</value>
+  </data>
+	<data name="FontSizeToolTipHeader" xml:space="preserve">
+    <value>Font Size</value>
+  </data>
+	<data name="IncreaseFontSizeToolTipHeader" xml:space="preserve">
+    <value>Increase Font Size</value>
+  </data>
+	<data name="DecreaseFontSizeToolTipHeader" xml:space="preserve">
+    <value>Decrease Font Size</value>
+  </data>
+	<data name="FillColorToolTipHeader" xml:space="preserve">
+    <value>Fill Color</value>
+  </data>
+	<data name="FontColorToolTipHeader" xml:space="preserve">
+    <value>Font Color</value>
+  </data>
+	<data name="AlignmentSettingsToolTipHeader" xml:space="preserve">
+    <value>Alignment Settings</value>
+  </data>
+	<data name="TopAlignToolTipHeader" xml:space="preserve">
+    <value>Top Align</value>
+  </data>
+	<data name="BottomAlignToolTipHeader" xml:space="preserve">
+    <value>Bottom Align</value>
+  </data>
+	<data name="MiddleAlignToolTipHeader" xml:space="preserve">
+    <value>Middle Align</value>
+  </data>
+	<data name="LeftAlignToolTipHeader" xml:space="preserve">
+    <value>Left Align</value>
+  </data>
+	<data name="RightAlignToolTipHeader" xml:space="preserve">
+    <value>Right Align</value>
+  </data>
+	<data name="CenterAlignToolTipHeader" xml:space="preserve">
+    <value>Center Align</value>
+  </data>
+	<data name="OrientationToolTipHeader" xml:space="preserve">
+    <value>Orientation</value>
+  </data>
+	<data name="FontSettingsToolTipHeader" xml:space="preserve">
+    <value>Font Settings</value>
+  </data>
+	<data name="DecreaseIndentToolTipHeader" xml:space="preserve">
+    <value>Decrease Indent</value>
+  </data>
+	<data name="IncreaseIndentToolTipHeader" xml:space="preserve">
+    <value>Increase Indent</value>
+  </data>
+	<data name="NumberFormatToolTipHeader" xml:space="preserve">
+    <value>Number Format</value>
+  </data>
+	<data name="AccountingNumberFormatToolTipHeader" xml:space="preserve">
+    <value>Accounting Number Format</value>
+  </data>
+	<data name="PercentageFormatToolTipHeader" xml:space="preserve">
+    <value>Percentage Format</value>
+  </data>
+	<data name="CommaStyleToolTipHeader" xml:space="preserve">
+    <value>Comma Style</value>
+  </data>
+	<data name="IncreaseDecimalToolTipHeader" xml:space="preserve">
+    <value>Increase Decimal</value>
+  </data>
+	<data name="DecreaseDecimalToolTipHeader" xml:space="preserve">
+    <value>Decrease Decimal</value>
+  </data>
+  <data name="PasteToolTip" xml:space="preserve">
+    <value>Paste the contents on the Clipboard to document.</value>
+  </data>
+  <data name="CutToolTip" xml:space="preserve">
+    <value>Remove the selection from document and put it on the clipboard.</value>
+  </data>
+  <data name="CopyToolTip" xml:space="preserve">
+    <value>Copy the selection and put it on the Clipboard.</value>
+  </data>
+  <data name="BoldToolTip" xml:space="preserve">
+    <value>Make the selected text bold.</value>
+  </data>
+	<data name="ItalicToolTip" xml:space="preserve">
+    <value>Italicize the selected text.</value>
+  </data>
+  <data name="UnderLineToolTip" xml:space="preserve">
+    <value>Underline the selected text.</value>
+  </data>
+	<data name="BottomBorderToolTip" xml:space="preserve">
+    <value>Apply borders to the selected cells.</value>
+  </data>
+	<data name="FontToolTip" xml:space="preserve">
+    <value>Choose a new font for text.</value>
+  </data>
+	<data name="FontSizeToolTip" xml:space="preserve">
+    <value>Change the size of text.</value>
+  </data>
+	<data name="IncreaseFontSizeToolTip" xml:space="preserve">
+    <value>Increase the text size.</value>
+  </data>
+	<data name="DecreaseFontSizeToolTip" xml:space="preserve">
+    <value>Decrease the text size.</value>
+  </data>
+	<data name="FillColorToolTip" xml:space="preserve">
+    <value>Change the color of the background of the selected cells.</value>
+  </data>
+	<data name="FontColorToolTip" xml:space="preserve">
+    <value>Change the color of text.</value>
+  </data>
+	<data name="FontSettingsToolTip" xml:space="preserve">
+    <value>Customize the text so that it looks exactly what you want.</value>
+  </data>
+	<data name="TopAlignToolTip" xml:space="preserve">
+    <value>Align text to the top of the cell.</value>
+  </data>
+	<data name="BottomAlignToolTip" xml:space="preserve">
+    <value>Align text to the bottom of the cell.</value>
+  </data>
+	<data name="MiddleAlignToolTip" xml:space="preserve">
+    <value>Align the text to be centered between the top and bottom of the cell.</value>
+  </data>
+	<data name="LeftAlignToolTip" xml:space="preserve">
+    <value>Align the contents to the left.</value>
+  </data>
+	<data name="RightAlignToolTip" xml:space="preserve">
+    <value>Align the contents to the right.</value>
+  </data>
+	<data name="CenterAlignToolTip" xml:space="preserve">
+    <value>Center content.</value>
+  </data>
+	<data name="OrientationToolTip" xml:space="preserve">
+    <value>Rotate the text diagonally and vertically.</value>
+  </data>
+	<data name="DecreaseIndentToolTip" xml:space="preserve">
+    <value>Decrease the margin between the border and the text in the cell.</value>
+  </data>
+	<data name="IncreaseIndentToolTip" xml:space="preserve">
+    <value>Increase the margin between the border and the text in the cell.</value>
+  </data>
+	<data name="WrapTextToolTip" xml:space="preserve">
+    <value>Make the long text visible by wrapping it into multiple lines.</value>
+  </data>
+	<data name="MergeAndCenterToolTip" xml:space="preserve">
+    <value>Merge two or more cells or split the merged cells into individual cells.</value>
+  </data>
+	<data name="NumberFormatToolTip" xml:space="preserve">
+    <value>Choose the cell format, such as percentage, currency, date or time.</value>
+  </data>
+	<data name="AccountingNumberFormatToolTip" xml:space="preserve">
+    <value>Set the currency format for the selected cell.</value>
+  </data>
+	<data name="PercentageStyleToolTip" xml:space="preserve">
+    <value>Set the percentage format for the selected cell.</value>
+  </data>
+	<data name="CommaStyleToolTip" xml:space="preserve">
+    <value>Shows the text with a thousands separator.</value>
+  </data>
+	<data name="IncreaseDecimalToolTip" xml:space="preserve">
+    <value>Shows more decimal places for a more precise value.</value>
+  </data>
+	<data name="DecreaseDecimalToolTip" xml:space="preserve">
+    <value>Shows fewer decimal places.</value>
+  </data>
+	<data name="ConditionalFormattingToolTip" xml:space="preserve">
+    <value>Highlight the cells and visualize the data using bars, colors and icons based on criteria.</value>
+  </data>
+	<data name="FormatAsTableToolTip" xml:space="preserve">
+    <value>Quickly convert a range of cells to a table of its own style.</value>
+  </data>
+	<data name="CellStylesToolTip" xml:space="preserve">
+    <value>Quickly format the cells by choosing from predefined styles.</value>
+  </data>
+	<data name="InsertCellsToolTip" xml:space="preserve">
+    <value>Insert cells, rows, or columns into the sheet or table, or add a sheet to the workbook.</value>
+  </data>
+	<data name="DeleteCellsToolTip" xml:space="preserve">
+    <value>Delete cells, rows, or columns from the sheet or table, or remove a sheet from the workbook.</value>
+  </data>
+	<data name="FormatCellsToolTip" xml:space="preserve">
+    <value>Change the row height or column width, organize sheets, or protect or hide cells.</value>
+  </data>
+	<data name="FindAndSelectToolTip" xml:space="preserve">
+    <value>Click to see the options for finding text in  document.&#x0a;&#x0a;You can also replace the existing text with a new text or format.</value>
+  </data>
+	<data name="FindToolTip" xml:space="preserve">
+    <value>Find and select the specific text.</value>
+  </data>
+	<data name="FillToolTip" xml:space="preserve">
+    <value>Fills your data or formula into adjacent cells.</value>
+  </data>
+	<data name="ReplaceToolTip" xml:space="preserve">
+    <value>Find and select the specific text, and replace it new text or formatting.</value>
+  </data>
+	<data name="GoToToolTip" xml:space="preserve">
+    <value>Go To lets you jump right to a specific cell range in your document.</value>
+  </data>
+	<data name="GoToFormulasToolTip" xml:space="preserve">
+    <value>Go To Formulas</value>
+  </data>
+  <data name="GoToConditionalFormattingToolTip" xml:space="preserve">
+    <value>Go To Conditional Formatting</value>
+  </data>
+	<data name="GoToConstantsToolTip" xml:space="preserve">
+    <value>Go To Constants</value>
+  </data>
+	<data name="GoToDataValidationToolTip" xml:space="preserve">
+    <value>Go To Data Validation</value>
+  </data>
+	<data name="LockCellToolTip" xml:space="preserve">
+    <value>Lock the selected cells to keep people from making changes to them.&#x0a;&#x0a;You must turn on Protect Sheet in order for this feature to work.</value>
+  </data>
+	<data name="CellsToolTip" xml:space="preserve">
+    <value>Insert or delete the cells, rows or columns or table and organize the sheets.</value>
+  </data>
+  <data name="AlignmentSettingsToolTip" xml:space="preserve">
+    <value>See the cell alignment options.</value>
+  </data>
+<data name="ValidationMessage_IntersectCells" xml:space="preserve">
+    <value>This selection isn't valid. Make sure the copy and paste areas don't overlap unless they are the same size and shape.</value>
+  </data>
+<data name="InsertCutCells" xml:space="preserve">
+    <value>Insert Cut Cells</value>
+  </data>
+<data name="InsertCopiedCells" xml:space="preserve">
+    <value>Insert Copied Cells</value>
+  </data>
+<data name="ShiftCellsRight" xml:space="preserve">
+    <value>Shift Cells Right</value>
+  </data>
+<data name="ShiftCellsDown" xml:space="preserve">
+    <value>Shift Cells Down</value>
+  </data>
+<data name="ShiftCellsLeft" xml:space="preserve">
+    <value>Shift Cells Left</value>
+  </data>
+<data name="ShiftCellsUp" xml:space="preserve">
+    <value>Shift Cells Up</value>
+  </data>
+  <data name="Formula_ABS" xml:space="preserve">
+    <value>Returns the absolute value of a number, a number without its sign.</value>
+  </data>
+  <data name="Formula_ACCRINT" xml:space="preserve">
+    <value>Returns the accrued interest for a security that pays periodic interest.</value>
+  </data>
+  <data name="Formula_ACCRINTM" xml:space="preserve">
+    <value>Returns the accrued interest for a security that pays interest at maturity.</value>
+  </data>
+  <data name="Formula_ACOS" xml:space="preserve">
+    <value>Returns the arccosine of a number, in radians in the range 0 to Pi. The arccosine is the angle whose cosine is Number.</value>
+  </data>
+  <data name="Formula_ACOSH" xml:space="preserve">
+    <value>Returns the inverse hyperbolic cosine of a number.</value>
+  </data>
+  <data name="Formula_ACOT" xml:space="preserve">
+    <value>Returns the arccotangent of a number, in radians in the range 0 to Pi.</value>
+  </data>
+  <data name="Formula_ACOTH" xml:space="preserve">
+    <value>Returns the inverse hyperbolic cotangent of a number.</value>
+  </data>
+  <data name="Formula_ACSCH" xml:space="preserve">
+    <value>Returns the inverse hyperbolic cosecant of a number.</value>
+  </data>
+  <data name="Formula_ADDRESS" xml:space="preserve">
+    <value>Creates a cell reference as text, given specified row and column numbers.</value>
+  </data>
+  <data name="Formula_AMORDEGRC" xml:space="preserve">
+    <value>Returns the prorated linear depreciation of an asset for each accounting period.</value>
+  </data>
+  <data name="Formula_AMORLINC" xml:space="preserve">
+    <value>Returns the prorated linear depreciation of an asset for each accounting period.</value>
+  </data>
+  <data name="Formula_AND" xml:space="preserve">
+    <value>Checks whether all arguments are TRUE, and returns TRUE if all arguments are TRUE.</value>
+  </data>
+  <data name="Formula_ARABIC" xml:space="preserve">
+    <value>Converts a Roman numeral to an Arabic numeral.</value>
+  </data>
+  <data name="Formula_AREAS" xml:space="preserve">
+    <value>Returns the number of areas in a reference. An area is a range of contiguous cells or a single cell.</value>
+  </data>
+  <data name="Formula_ARRAYTOTEXT" xml:space="preserve">
+    <value>Returns an array of text values from any specified range.</value>
+  </data>
+  <data name="Formula_ASC" xml:space="preserve">
+    <value>Changes full-width (double-byte) characters to half-width (single-byte) characters. Use with double-byte character sets (DBCS).</value>
+  </data>
+  <data name="Formula_ASECH" xml:space="preserve">
+    <value>Returns the inverse hyperbolic secant of a number.</value>
+  </data>
+  <data name="Formula_ASIN" xml:space="preserve">
+    <value>Returns the arcsine of a number in radians, in the range -Pi/2 to Pi/2.</value>
+  </data>
+  <data name="Formula_ASINH" xml:space="preserve">
+    <value>Returns the inverse hyperbolic sine of a number.</value>
+  </data>
+  <data name="Formula_ATAN" xml:space="preserve">
+    <value>Returns the arctangent of a number in radians, in the range -Pi/2 to Pi/2.</value>
+  </data>
+  <data name="Formula_ATAN2" xml:space="preserve">
+    <value>Returns the arctangent of the specified x- and y- coordinates, in radians between -Pi and Pi, excluding -Pi.</value>
+  </data>
+  <data name="Formula_ATANH" xml:space="preserve">
+    <value>Returns the inverse hyperbolic tangent of a number.</value>
+  </data>
+  <data name="Formula_AVEDEV" xml:space="preserve">
+    <value>Returns the average of the absolute deviations of data points from their mean. Arguments can be numbers or names, arrays, or references that contain numbers.</value>
+  </data>
+  <data name="Formula_AVERAGE" xml:space="preserve">
+    <value>Returns the average (arithmetic mean) of its arguments, which can be numbers or names, arrays, or references that contain numbers.</value>
+  </data>
+  <data name="Formula_AVERAGEA" xml:space="preserve">
+    <value>Returns the average (arithmetic mean) of its arguments, evaluating text and FALSE in arguments as 0; TRUE evaluates as 1. Arguments can be numbers, names, arrays, or references.</value>
+  </data>
+  <data name="Formula_AVERAGEIF" xml:space="preserve">
+    <value>Finds average (arithmetic mean) for the cells specified by a given condition or criteria.</value>
+  </data>
+  <data name="Formula_AVERAGEIFS" xml:space="preserve">
+    <value>Finds average (arithmetic mean) for the cells specified by a given set of conditions or criteria.</value>
+  </data>
+  <data name="Formula_AVG" xml:space="preserve">
+    <value>Returns the average of its arguments. This is an alias of AVERAGE.</value>
+  </data>
+  <data name="Formula_BAHTTEXT" xml:space="preserve">
+    <value>Converts a number to Thai text and adds a suffix of Baht.</value>
+  </data>
+  <data name="Formula_BASE" xml:space="preserve">
+    <value>Converts a number into a text representation with the given radix (base).</value>
+  </data>
+  <data name="Formula_BESSELI" xml:space="preserve">
+    <value>Returns the modified Bessel function In(x).</value>
+  </data>
+  <data name="Formula_BESSELJ" xml:space="preserve">
+    <value>Returns the Bessel function Jn(x).</value>
+  </data>
+  <data name="Formula_BESSELK" xml:space="preserve">
+    <value>Returns the modified Bessel function Kn(x).</value>
+  </data>
+  <data name="Formula_BESSELY" xml:space="preserve">
+    <value>Returns the Bessel function Yn(x).</value>
+  </data>
+  <data name="Formula_BETA_DIST" xml:space="preserve">
+    <value>Returns the beta probability distribution function.</value>
+  </data>
+  <data name="Formula_BETA_INV" xml:space="preserve">
+    <value>Returns the inverse of the cumulative beta probability density function (BETA.DIST).</value>
+  </data>
+  <data name="Formula_BETADIST" xml:space="preserve">
+    <value>Returns the cumulative beta probability density function.</value>
+  </data>
+  <data name="Formula_BETAINV" xml:space="preserve">
+    <value>Returns the inverse of the cumulative beta probability density function (BETADIST).</value>
+  </data>
+  <data name="Formula_BIGMUL" xml:space="preserve">
+    <value>Returns the full product of two 32-bit numbers as a 64-bit value.</value>
+  </data>
+  <data name="Formula_BIN2DEC" xml:space="preserve">
+    <value>Converts a binary number to decimal.</value>
+  </data>
+  <data name="Formula_BIN2HEX" xml:space="preserve">
+    <value>Converts a binary number to hexadecimal.</value>
+  </data>
+  <data name="Formula_BIN2OCT" xml:space="preserve">
+    <value>Converts a binary number to octal.</value>
+  </data>
+  <data name="Formula_BINOM_DIST" xml:space="preserve">
+    <value>Returns the individual term binomial distribution probability.</value>
+  </data>
+  <data name="Formula_BINOM_DIST_RANGE" xml:space="preserve">
+    <value>Returns the probability of a trial result using a binomial distribution.</value>
+  </data>
+  <data name="Formula_BINOM_INV" xml:space="preserve">
+    <value>Returns the smallest value for which the cumulative binomial distribution is greater than or equal to a criterion value.</value>
+  </data>
+  <data name="Formula_BINOMDIST" xml:space="preserve">
+    <value>Returns the individual term binomial distribution probability.</value>
+  </data>
+  <data name="Formula_BITAND" xml:space="preserve">
+    <value>Returns a bitwise AND of two numbers.</value>
+  </data>
+  <data name="Formula_BITLSHIFT" xml:space="preserve">
+    <value>Returns a number shifted left by the specified number of bits.</value>
+  </data>
+  <data name="Formula_BITOR" xml:space="preserve">
+    <value>Returns a bitwise OR of two numbers.</value>
+  </data>
+  <data name="Formula_BITRSHIFT" xml:space="preserve">
+    <value>Returns a number shifted right by the specified number of bits.</value>
+  </data>
+  <data name="Formula_BITXOR" xml:space="preserve">
+    <value>Returns a bitwise XOR of two numbers.</value>
+  </data>
+  <data name="Formula_CEILING" xml:space="preserve">
+    <value>Rounds a number up, to the nearest multiple of significance.</value>
+  </data>
+  <data name="Formula_CEILING_MATH" xml:space="preserve">
+    <value>Rounds a number up, to the nearest integer or to the nearest multiple of significance.</value>
+  </data>
+  <data name="Formula_CEILING_PRECISE" xml:space="preserve">
+    <value>Rounds a number up, to the nearest integer or to the nearest multiple of significance. Regardless of the sign of the number, the number is rounded up.</value>
+  </data>
+  <data name="Formula_CELL" xml:space="preserve">
+    <value>Returns information about the formatting, location, or contents of the first cell, according to the sheet reading order, in a reference.</value>
+  </data>
+  <data name="Formula_CHAR" xml:space="preserve">
+    <value>Returns the character specified by the code number from the character set for your computer.</value>
+  </data>
+  <data name="Formula_CHIDIST" xml:space="preserve">
+    <value>Returns the right-tailed probability of the chi-squared distribution.</value>
+  </data>
+  <data name="Formula_CHIINV" xml:space="preserve">
+    <value>Returns the inverse of the right-tailed probability of the chi-squared distribution.</value>
+  </data>
+  <data name="Formula_CHISQ_DIST" xml:space="preserve">
+    <value>Returns the chi-squared distribution.</value>
+  </data>
+  <data name="Formula_CHISQ_DIST_RT" xml:space="preserve">
+    <value>Returns the right-tailed probability of the chi-squared distribution.</value>
+  </data>
+  <data name="Formula_CHISQ_INV" xml:space="preserve">
+    <value>Returns the inverse of the left-tailed probability of the chi-squared distribution.</value>
+  </data>
+  <data name="Formula_CHISQ_INV_RT" xml:space="preserve">
+    <value>Returns the inverse of the right-tailed probability of the chi-squared distribution.</value>
+  </data>
+  <data name="Formula_CHISQ_TEST" xml:space="preserve">
+    <value>Returns the test for independence: the value from the chi-squared distribution for the statistic and the appropriate degrees of freedom.</value>
+  </data>
+  <data name="Formula_CHITEST" xml:space="preserve">
+    <value>Returns the test for independence: the value from the chi-squared distribution for the statistic and the appropriate degrees of freedom.</value>
+  </data>
+  <data name="Formula_CHOOSE" xml:space="preserve">
+    <value>Chooses a value or action to perform from a list of values, based on an index number.</value>
+  </data>
+  <data name="Formula_CHOOSECOLS" xml:space="preserve">
+    <value>Returns the specified columns from an array.</value>
+  </data>
+  <data name="Formula_CHOOSEROWS" xml:space="preserve">
+    <value>Returns the specified rows from an array.</value>
+  </data>
+  <data name="Formula_CLEAN" xml:space="preserve">
+    <value>Removes all nonprintable characters from text.</value>
+  </data>
+  <data name="Formula_CODE" xml:space="preserve">
+    <value>Returns a numeric code for the first character in a text string, in the character set used by your computer.</value>
+  </data>
+  <data name="Formula_COLUMN" xml:space="preserve">
+    <value>Returns the column number of the given cell reference.</value>
+  </data>
+  <data name="Formula_COLUMNS" xml:space="preserve">
+    <value>Returns the number of columns in an array or reference.</value>
+  </data>
+  <data name="Formula_COMBIN" xml:space="preserve">
+    <value>Returns the number of combinations for a given number of items.</value>
+  </data>
+  <data name="Formula_COMBINA" xml:space="preserve">
+    <value>Returns the number of combinations (with repetitions) for a given number of items.</value>
+  </data>
+  <data name="Formula_COMPLEX" xml:space="preserve">
+    <value>Converts real and imaginary coefficients into a complex number.</value>
+  </data>
+  <data name="Formula_CONCAT" xml:space="preserve">
+    <value>Combines the text from multiple ranges and/or strings, but it does not provide delimiter or IgnoreEmpty arguments.</value>
+  </data>
+  <data name="Formula_CONCATENATE" xml:space="preserve">
+    <value>Joins several text strings into one text string.</value>
+  </data>
+  <data name="Formula_CONFIDENCE" xml:space="preserve">
+    <value>Returns the confidence interval for a population mean, using a normal distribution.</value>
+  </data>
+  <data name="Formula_CONFIDENCE_NORM" xml:space="preserve">
+    <value>Returns the confidence interval for a population mean, using a normal distribution.</value>
+  </data>
+  <data name="Formula_CONFIDENCE_T" xml:space="preserve">
+    <value>Returns the confidence interval for a population mean, using a Student t distribution.</value>
+  </data>
+  <data name="Formula_CONVERT" xml:space="preserve">
+    <value>Converts a number from one measurement system to another.</value>
+  </data>
+  <data name="Formula_CORREL" xml:space="preserve">
+    <value>Returns the correlation coefficient between two data sets.</value>
+  </data>
+  <data name="Formula_COS" xml:space="preserve">
+    <value>Returns the cosine of an angle.</value>
+  </data>
+  <data name="Formula_COSH" xml:space="preserve">
+    <value>Returns the hyperbolic cosine of a number.</value>
+  </data>
+  <data name="Formula_COT" xml:space="preserve">
+    <value>Returns the cotangent of an angle.</value>
+  </data>
+  <data name="Formula_COTH" xml:space="preserve">
+    <value>Returns the hyperbolic cotangent of a number.</value>
+  </data>
+  <data name="Formula_COUNT" xml:space="preserve">
+    <value>Counts the number of cells in a range that contain numbers.</value>
+  </data>
+  <data name="Formula_COUNTA" xml:space="preserve">
+    <value>Counts the number of cells in a range that are not empty.</value>
+  </data>
+  <data name="Formula_COUNTBLANK" xml:space="preserve">
+    <value>Counts the number of empty cells in a specified range of cells.</value>
+  </data>
+  <data name="Formula_COUNTIF" xml:space="preserve">
+    <value>Counts the number of cells within a range that meet the given condition.</value>
+  </data>
+  <data name="Formula_COUNTIFS" xml:space="preserve">
+    <value>Counts the number of cells specified by a given set of conditions or criteria.</value>
+  </data>
+  <data name="Formula_COUPDAYBS" xml:space="preserve">
+    <value>Returns the number of days from the beginning of the coupon period to the settlement date.</value>
+  </data>
+  <data name="Formula_COUPDAYS" xml:space="preserve">
+    <value>Returns the number of days in the coupon period that contains the settlement date.</value>
+  </data>
+  <data name="Formula_COUPDAYSNC" xml:space="preserve">
+    <value>Returns the number of days from the settlement date to the next coupon date.</value>
+  </data>
+  <data name="Formula_COUPNCD" xml:space="preserve">
+    <value>Returns the next coupon date after the settlement date.</value>
+  </data>
+  <data name="Formula_COUPNUM" xml:space="preserve">
+    <value>Returns the number of coupons payable between the settlement date and maturity date, rounded up to the nearest whole coupon.</value>
+  </data>
+  <data name="Formula_COUPPCD" xml:space="preserve">
+    <value>Returns the previous coupon date before the settlement date.</value>
+  </data>
+  <data name="Formula_COVAR" xml:space="preserve">
+    <value>Returns covariance, the average of the products of deviations for each data point pair in two data sets.</value>
+  </data>
+  <data name="Formula_COVARIANCE_P" xml:space="preserve">
+    <value>Returns population covariance, the average of the products of deviations for each data point pair in two data sets.</value>
+  </data>
+  <data name="Formula_COVARIANCE_S" xml:space="preserve">
+    <value>Returns the sample covariance, the average of the products of deviations for each data point pair in two data sets.</value>
+  </data>
+  <data name="Formula_CRITBINOM" xml:space="preserve">
+    <value>Returns the smallest value for which the cumulative binomial distribution is greater than or equal to a criterion value.</value>
+  </data>
+  <data name="Formula_CSC" xml:space="preserve">
+    <value>Returns the cosecant of an angle.</value>
+  </data>
+  <data name="Formula_CSCH" xml:space="preserve">
+    <value>Returns the hyperbolic cosecant of an angle.</value>
+  </data>
+  <data name="Formula_CUMIPMT" xml:space="preserve">
+    <value>Returns the cumulative interest paid between two periods.</value>
+  </data>
+  <data name="Formula_CUMPRINC" xml:space="preserve">
+    <value>Returns the cumulative principal paid on a loan between two periods.</value>
+  </data>
+  <data name="Formula_DATE" xml:space="preserve">
+    <value>Returns the number that represents the date in Spreadsheet date-time code.</value>
+  </data>
+  <data name="Formula_DATEDIF" xml:space="preserve">
+    <value>Calculates the number of days, months, or years between two dates.</value>
+  </data>
+  <data name="Formula_DATEVALUE" xml:space="preserve">
+    <value>Converts a date in the form of text to a number that represents the date in Spreadsheet date-time code.</value>
+  </data>
+  <data name="Formula_DAVERAGE" xml:space="preserve">
+    <value>Averages the values in a column in a list or database that match conditions you specify.</value>
+  </data>
+  <data name="Formula_DAY" xml:space="preserve">
+    <value>Returns the day of the month, a number from 1 to 31.</value>
+  </data>
+  <data name="Formula_DAYS" xml:space="preserve">
+    <value>Returns the number of days between two dates.</value>
+  </data>
+  <data name="Formula_DAYS360" xml:space="preserve">
+    <value>Returns the number of days between two dates based on a 360-day year (twelve 30-day months).</value>
+  </data>
+  <data name="Formula_DB" xml:space="preserve">
+    <value>Returns the depreciation of an asset for a specified period using the fixed-declining balance method.</value>
+  </data>
+  <data name="Formula_DBCS" xml:space="preserve">
+    <value>Changes half-width (single-byte) characters within a character string to full-width (double-byte) characters.</value>
+  </data>
+  <data name="Formula_DCOUNT" xml:space="preserve">
+    <value>Counts the cells containing numbers in the field (column) of records in the database that match the conditions you specify.</value>
+  </data>
+  <data name="Formula_DCOUNTA" xml:space="preserve">
+    <value>Counts nonblank cells in the field (column) of records in the database that match the conditions you specify.</value>
+  </data>
+  <data name="Formula_DDB" xml:space="preserve">
+    <value>Returns the depreciation of an asset for a specified period using the double-declining balance method or some other method you specify.</value>
+  </data>
+  <data name="Formula_DEC2BIN" xml:space="preserve">
+    <value>Converts a decimal number to binary.</value>
+  </data>
+  <data name="Formula_DEC2HEX" xml:space="preserve">
+    <value>Converts a decimal number to hexadecimal.</value>
+  </data>
+  <data name="Formula_DEC2OCT" xml:space="preserve">
+    <value>Converts a decimal number to octal.</value>
+  </data>
+  <data name="Formula_DECIMAL" xml:space="preserve">
+    <value>Converts a text representation of a number in a given base into a decimal number.</value>
+  </data>
+  <data name="Formula_DEGREES" xml:space="preserve">
+    <value>Converts radians to degrees.</value>
+  </data>
+  <data name="Formula_DELTA" xml:space="preserve">
+    <value>Tests whether two numbers are equal.</value>
+  </data>
+  <data name="Formula_DEVSQ" xml:space="preserve">
+    <value>Returns the sum of squares of deviations of data points from their sample mean.</value>
+  </data>
+  <data name="Formula_DGET" xml:space="preserve">
+    <value>Extracts from a database a single record that matches the conditions you specify.</value>
+  </data>
+  <data name="Formula_DISC" xml:space="preserve">
+    <value>Returns the discount rate for a security.</value>
+  </data>
+  <data name="Formula_DIVREM" xml:space="preserve">
+    <value>Computes the quotient of two numbers and also returns the remainder as an output parameter.</value>
+  </data>
+  <data name="Formula_DMAX" xml:space="preserve">
+    <value>Returns the largest number in the field (column) of records in the database that match the conditions you specify.</value>
+  </data>
+  <data name="Formula_DMIN" xml:space="preserve">
+    <value>Returns the smallest number in the field (column) of records in the database that match the conditions you specify.</value>
+  </data>
+  <data name="Formula_DOLLAR" xml:space="preserve">
+    <value>Converts a number to text, using currency format.</value>
+  </data>
+  <data name="Formula_DOLLARDE" xml:space="preserve">
+    <value>Converts a dollar price, expressed as a fraction, into a dollar price, expressed as a decimal number.</value>
+  </data>
+  <data name="Formula_DOLLARFR" xml:space="preserve">
+    <value>Converts a dollar price, expressed as a decimal number, into a dollar price, expressed as a fraction.</value>
+  </data>
+  <data name="Formula_DPRODUCT" xml:space="preserve">
+    <value>Multiplies the values in the field (column) of records in the database that match the conditions you specify.</value>
+  </data>
+  <data name="Formula_DROP" xml:space="preserve">
+    <value>Excludes a specified number of rows or columns from the start or end of an array.</value>
+  </data>
+  <data name="Formula_DSTDEV" xml:space="preserve">
+    <value>Estimates the standard deviation based on a sample from selected database entries.</value>
+  </data>
+  <data name="Formula_DSTDEVP" xml:space="preserve">
+    <value>Calculates the standard deviation based on the entire population of selected database entries.</value>
+  </data>
+  <data name="Formula_DSUM" xml:space="preserve">
+    <value>Adds the numbers in the field (column) of records in the database that match the conditions you specify.</value>
+  </data>
+  <data name="Formula_DURATION" xml:space="preserve">
+    <value>Returns the Macauley duration for an assumed par value of 100.</value>
+  </data>
+  <data name="Formula_DVAR" xml:space="preserve">
+    <value>Estimates the variance based on a sample from selected database entries.</value>
+  </data>
+  <data name="Formula_DVARP" xml:space="preserve">
+    <value>Calculates the variance based on the entire population of selected database entries.</value>
+  </data>
+  <data name="Formula_EDATE" xml:space="preserve">
+    <value>Returns the serial number of the date that is the indicated number of months before or after the start date.</value>
+  </data>
+  <data name="Formula_EFFECT" xml:space="preserve">
+    <value>Returns the effective annual interest rate, given the nominal annual interest rate and the number of compounding periods per year.</value>
+  </data>
+  <data name="Formula_ENCODEURL" xml:space="preserve">
+    <value>Returns a URL-encoded string.</value>
+  </data>
+  <data name="Formula_EOMONTH" xml:space="preserve">
+    <value>Returns the serial number of the last day of the month before or after a specified number of months.</value>
+  </data>
+  <data name="Formula_ERF" xml:space="preserve">
+    <value>Returns the error function.</value>
+  </data>
+  <data name="Formula_ERF_PRECISE" xml:space="preserve">
+    <value>Returns the error function.</value>
+  </data>
+  <data name="Formula_ERFC" xml:space="preserve">
+    <value>Returns the complementary error function.</value>
+  </data>
+  <data name="Formula_ERFC_PRECISE" xml:space="preserve">
+    <value>Returns the complementary error function integrated between x and infinity.</value>
+  </data>
+  <data name="Formula_ERROR_TYPE" xml:space="preserve">
+    <value>Returns a number matching an error value.</value>
+  </data>
+  <data name="Formula_EUROCONVERT" xml:space="preserve">
+    <value>Converts a number to euros, converts a number from euros to a euro member currency, or converts a number from one euro member currency to another by using the euro as an intermediary (triangulation).</value>
+  </data>
+  <data name="Formula_EVEN" xml:space="preserve">
+    <value>Rounds a positive number up and negative number down to the nearest even integer.</value>
+  </data>
+  <data name="Formula_EXACT" xml:space="preserve">
+    <value>Checks whether two text strings are exactly the same, and returns TRUE or FALSE. EXACT is case-sensitive.</value>
+  </data>
+  <data name="Formula_EXP" xml:space="preserve">
+    <value>Returns e raised to the power of a given number.</value>
+  </data>
+  <data name="Formula_EXPAND" xml:space="preserve">
+    <value>Expands or pads an array to specified row and column dimensions.</value>
+  </data>
+  <data name="Formula_EXPON_DIST" xml:space="preserve">
+    <value>Returns the exponential distribution.</value>
+  </data>
+  <data name="Formula_EXPONDIST" xml:space="preserve">
+    <value>Returns the exponential distribution.</value>
+  </data>
+  <data name="Formula_F_DIST" xml:space="preserve">
+    <value>Returns the (left-tailed) F probability distribution (degree of diversity) for two data sets.</value>
+  </data>
+  <data name="Formula_F_DIST_RT" xml:space="preserve">
+    <value>Returns the (right-tailed) F probability distribution (degree of diversity) for two data sets.</value>
+  </data>
+  <data name="Formula_F_INV" xml:space="preserve">
+    <value>Returns the inverse of the (left-tailed) F probability distribution: if p = F.DIST(x,...), then F.INV(p,...) = x.</value>
+  </data>
+  <data name="Formula_F_INV_RT" xml:space="preserve">
+    <value>Returns the inverse of the (right-tailed) F probability distribution: if p = F.DIST.RT(x,...), then F.INV.RT(p,...) = x.</value>
+  </data>
+  <data name="Formula_F_TEST" xml:space="preserve">
+    <value>Returns the result of an F-test, the two-tailed probability that the variances in Array1 and Array2 are not significantly different.</value>
+  </data>
+  <data name="Formula_FACT" xml:space="preserve">
+    <value>Returns the factorial of a number, equal to 1*2*3*...* Number.</value>
+  </data>
+  <data name="Formula_FACTDOUBLE" xml:space="preserve">
+    <value>Returns the double factorial of a number.</value>
+  </data>
+  <data name="Formula_FALSE" xml:space="preserve">
+    <value>Returns the logical value FALSE.</value>
+  </data>
+  <data name="Formula_FDIST" xml:space="preserve">
+    <value>Returns the (right-tailed) F probability distribution (degree of diversity) for two data sets.</value>
+  </data>
+  <data name="Formula_FILTER" xml:space="preserve">
+    <value>Filters a range of data based on criteria you define.</value>
+  </data>
+  <data name="Formula_FILTERXML" xml:space="preserve">
+    <value>Returns specific data from the XML content by using the specified XPath.</value>
+  </data>
+  <data name="Formula_FIND" xml:space="preserve">
+    <value>Returns the starting position of one text string within another text string. FIND is case-sensitive.</value>
+  </data>
+  <data name="Formula_FINDB" xml:space="preserve">
+    <value>Finds the starting position of one text string within another text string. FINDB is case-sensitive. Use with double-byte character sets (DBCS).</value>
+  </data>
+  <data name="Formula_FINV" xml:space="preserve">
+    <value>Returns the inverse of the (right-tailed) F probability distribution: if p = FDIST(x,...), then FINV(p,...) = x.</value>
+  </data>
+  <data name="Formula_FISHER" xml:space="preserve">
+    <value>Returns the Fisher transformation.</value>
+  </data>
+  <data name="Formula_FISHERINV" xml:space="preserve">
+    <value>Returns the inverse of the Fisher transformation: if y = FISHER(x), then FISHERINV(y) = x.</value>
+  </data>
+  <data name="Formula_FIXED" xml:space="preserve">
+    <value>Rounds a number to the specified number of decimals and returns the result as text with or without commas.</value>
+  </data>
+  <data name="Formula_FLOOR" xml:space="preserve">
+    <value>Rounds a number down, toward zero, to the nearest multiple of significance.</value>
+  </data>
+  <data name="Formula_FLOOR_MATH" xml:space="preserve">
+    <value>Rounds a number down, to the nearest integer or to the nearest multiple of significance.</value>
+  </data>
+  <data name="Formula_FLOOR_PRECISE" xml:space="preserve">
+    <value>Rounds a number down to the nearest integer or to the nearest multiple of significance. Regardless of the sign of the number, the number is rounded down.</value>
+  </data>
+  <data name="Formula_FORECAST" xml:space="preserve">
+    <value>Calculates, or predicts, a future value along a linear trend by using existing values.</value>
+  </data>
+  <data name="Formula_FORECAST_LINEAR" xml:space="preserve">
+    <value>Calculates, or predicts, a future value along a linear trend by using existing values.</value>
+  </data>
+  <data name="Formula_FORMULATEXT" xml:space="preserve">
+    <value>Returns a formula as a string.</value>
+  </data>
+  <data name="Formula_FREQUENCY" xml:space="preserve">
+    <value>Calculates how often values occur within a range of values and then returns a vertical array of numbers that has one more element than Bins_array.</value>
+  </data>
+  <data name="Formula_FTEST" xml:space="preserve">
+    <value>Returns the result of an F-test, the two-tailed probability that the variances in Array1 and Array2 are not significantly different.</value>
+  </data>
+  <data name="Formula_FV" xml:space="preserve">
+    <value>Returns the future value of an investment based on periodic, constant payments and a constant interest rate.</value>
+  </data>
+  <data name="Formula_FVSCHEDULE" xml:space="preserve">
+    <value>Returns the future value of an initial principal after applying a series of compound interest rates.</value>
+  </data>
+  <data name="Formula_GAMMA" xml:space="preserve">
+    <value>Returns the Gamma function value.</value>
+  </data>
+  <data name="Formula_GAMMA_DIST" xml:space="preserve">
+    <value>Returns the gamma distribution.</value>
+  </data>
+  <data name="Formula_GAMMA_INV" xml:space="preserve">
+    <value>Returns the inverse of the gamma cumulative distribution: if p = GAMMA.DIST(x,...), then GAMMA.INV(p,...) = x.</value>
+  </data>
+  <data name="Formula_GAMMADIST" xml:space="preserve">
+    <value>Returns the gamma distribution.</value>
+  </data>
+  <data name="Formula_GAMMAINV" xml:space="preserve">
+    <value>Returns the inverse of the gamma cumulative distribution: if p = GAMMADIST(x,...), then GAMMAINV(p,...) = x.</value>
+  </data>
+  <data name="Formula_GAMMALN" xml:space="preserve">
+    <value>Returns the natural logarithm of the gamma function.</value>
+  </data>
+  <data name="Formula_GAMMALN_PRECISE" xml:space="preserve">
+    <value>Returns the natural logarithm of the gamma function.</value>
+  </data>
+  <data name="Formula_GAUSS" xml:space="preserve">
+    <value>Returns 0.5 less than the standard normal cumulative distribution.</value>
+  </data>
+  <data name="Formula_GCD" xml:space="preserve">
+    <value>Returns the greatest common divisor.</value>
+  </data>
+  <data name="Formula_GEOMEAN" xml:space="preserve">
+    <value>Returns the geometric mean of an array or range of positive numeric data.</value>
+  </data>
+  <data name="Formula_GESTEP" xml:space="preserve">
+    <value>Tests whether a number is greater than a threshold value.</value>
+  </data>
+  <data name="Formula_GROUPBY" xml:space="preserve">
+    <value>Groups rows of data and aggregates the values by the specified fields.</value>
+  </data>
+  <data name="Formula_GROWTH" xml:space="preserve">
+    <value>Returns numbers in an exponential growth trend matching known data points.</value>
+  </data>
+  <data name="Formula_HARMEAN" xml:space="preserve">
+    <value>Returns the harmonic mean of a data set of positive numbers: the reciprocal of the arithmetic mean of reciprocals.</value>
+  </data>
+  <data name="Formula_HEX2BIN" xml:space="preserve">
+    <value>Converts a hexadecimal number to binary.</value>
+  </data>
+  <data name="Formula_HEX2DEC" xml:space="preserve">
+    <value>Converts a hexadecimal number to decimal.</value>
+  </data>
+  <data name="Formula_HEX2OCT" xml:space="preserve">
+    <value>Converts a hexadecimal number to octal.</value>
+  </data>
+  <data name="Formula_HLOOKUP" xml:space="preserve">
+    <value>Looks for a value in the top row of a table or array of values and returns the value in the same column from a row you specify.</value>
+  </data>
+  <data name="Formula_HOUR" xml:space="preserve">
+    <value>Returns the hour as a number from 0 (12:00 A.M.) to 23 (11:00 P.M.).</value>
+  </data>
+  <data name="Formula_HSTACK" xml:space="preserve">
+    <value>Appends arrays horizontally and in sequence to return a larger array.</value>
+  </data>
+  <data name="Formula_HYPERLINK" xml:space="preserve">
+    <value>Creates a shortcut or jump that opens a document stored on your hard drive, a network server, or on the Internet.</value>
+  </data>
+  <data name="Formula_HYPGEOM_DIST" xml:space="preserve">
+    <value>Returns the hypergeometric distribution.</value>
+  </data>
+  <data name="Formula_HYPGEOMDIST" xml:space="preserve">
+    <value>Returns the hypergeometric distribution.</value>
+  </data>
+  <data name="Formula_IEEEREMAINDER" xml:space="preserve">
+    <value>Returns the remainder resulting from the division of a specified number by another specified number.</value>
+  </data>
+  <data name="Formula_IF" xml:space="preserve">
+    <value>Checks whether a condition is met, and returns one value if TRUE, and another value if FALSE.</value>
+  </data>
+  <data name="Formula_IFERROR" xml:space="preserve">
+    <value>Returns value_if_error if expression is an error and the value of the expression itself otherwise.</value>
+  </data>
+  <data name="Formula_IFNA" xml:space="preserve">
+    <value>Returns the value you specify if the expression resolves to #N/A, otherwise returns the result of the expression.</value>
+  </data>
+  <data name="Formula_IFS" xml:space="preserve">
+    <value>Checks whether one or more conditions are met and returns a value corresponding to the first TRUE condition.</value>
+  </data>
+  <data name="Formula_IHDIST" xml:space="preserve">
+    <value>Returns the probability density or cumulative distribution for the inverse hyperbolic distribution.</value>
+  </data>
+  <data name="Formula_IMABS" xml:space="preserve">
+    <value>Returns the absolute value (modulus) of a complex number.</value>
+  </data>
+  <data name="Formula_IMAGINARY" xml:space="preserve">
+    <value>Returns the imaginary coefficient of a complex number.</value>
+  </data>
+  <data name="Formula_IMAGINARYDIFFERENCE" xml:space="preserve">
+    <value>Returns the difference of the imaginary coefficients of two complex numbers.</value>
+  </data>
+  <data name="Formula_IMARGUMENT" xml:space="preserve">
+    <value>Returns the argument q, an angle expressed in radians.</value>
+  </data>
+  <data name="Formula_IMCONJUGATE" xml:space="preserve">
+    <value>Returns the complex conjugate of a complex number.</value>
+  </data>
+  <data name="Formula_IMCOS" xml:space="preserve">
+    <value>Returns the cosine of a complex number.</value>
+  </data>
+  <data name="Formula_IMCOSH" xml:space="preserve">
+    <value>Returns the hyperbolic cosine of a complex number.</value>
+  </data>
+  <data name="Formula_IMCOT" xml:space="preserve">
+    <value>Returns the cotangent of a complex number.</value>
+  </data>
+  <data name="Formula_IMCOTH" xml:space="preserve">
+    <value>Returns the hyperbolic cotangent of a complex number.</value>
+  </data>
+  <data name="Formula_IMCSC" xml:space="preserve">
+    <value>Returns the cosecant of a complex number.</value>
+  </data>
+  <data name="Formula_IMCSCH" xml:space="preserve">
+    <value>Returns the hyperbolic cosecant of a complex number.</value>
+  </data>
+  <data name="Formula_IMDIV" xml:space="preserve">
+    <value>Returns the quotient of two complex numbers.</value>
+  </data>
+  <data name="Formula_IMEXP" xml:space="preserve">
+    <value>Returns the exponential of a complex number.</value>
+  </data>
+  <data name="Formula_IMLN" xml:space="preserve">
+    <value>Returns the natural logarithm of a complex number.</value>
+  </data>
+  <data name="Formula_IMLOG10" xml:space="preserve">
+    <value>Returns the base-10 logarithm of a complex number.</value>
+  </data>
+  <data name="Formula_IMLOG2" xml:space="preserve">
+    <value>Returns the base-2 logarithm of a complex number.</value>
+  </data>
+  <data name="Formula_IMPOWER" xml:space="preserve">
+    <value>Returns a complex number raised to an integer power.</value>
+  </data>
+  <data name="Formula_IMPRODUCT" xml:space="preserve">
+    <value>Returns the product of 1 to 255 complex numbers.</value>
+  </data>
+  <data name="Formula_IMREAL" xml:space="preserve">
+    <value>Returns the real coefficient of a complex number.</value>
+  </data>
+  <data name="Formula_IMSEC" xml:space="preserve">
+    <value>Returns the secant of a complex number.</value>
+  </data>
+  <data name="Formula_IMSECH" xml:space="preserve">
+    <value>Returns the hyperbolic secant of a complex number.</value>
+  </data>
+  <data name="Formula_IMSIN" xml:space="preserve">
+    <value>Returns the sine of a complex number.</value>
+  </data>
+  <data name="Formula_IMSINH" xml:space="preserve">
+    <value>Returns the hyperbolic sine of a complex number.</value>
+  </data>
+  <data name="Formula_IMSQRT" xml:space="preserve">
+    <value>Returns the square root of a complex number.</value>
+  </data>
+  <data name="Formula_IMSUB" xml:space="preserve">
+    <value>Returns the difference of two complex numbers.</value>
+  </data>
+  <data name="Formula_IMSUM" xml:space="preserve">
+    <value>Returns the sum of complex numbers.</value>
+  </data>
+  <data name="Formula_IMTAN" xml:space="preserve">
+    <value>Returns the tangent of a complex number.</value>
+  </data>
+  <data name="Formula_IMTANH" xml:space="preserve">
+    <value>Returns the hyperbolic tangent of a complex number.</value>
+  </data>
+  <data name="Formula_INDEX" xml:space="preserve">
+    <value>Returns a value or reference of the cell at the intersection of a particular row and column, in a given range.</value>
+  </data>
+  <data name="Formula_INDIRECT" xml:space="preserve">
+    <value>Returns the reference specified by a text string.</value>
+  </data>
+  <data name="Formula_INFO" xml:space="preserve">
+    <value>Returns information about the current operating environment.</value>
+  </data>
+  <data name="Formula_INT" xml:space="preserve">
+    <value>Rounds a number down to the nearest integer.</value>
+  </data>
+  <data name="Formula_INTERCEPT" xml:space="preserve">
+    <value>Calculates the point at which a line will intersect the y-axis by using a best-fit regression line plotted through the known x-values and y-values.</value>
+  </data>
+  <data name="Formula_INTRATE" xml:space="preserve">
+    <value>Returns the interest rate for a fully invested security.</value>
+  </data>
+  <data name="Formula_IPMT" xml:space="preserve">
+    <value>Returns the interest payment for a given period for an investment, based on periodic, constant payments and a constant interest rate.</value>
+  </data>
+  <data name="Formula_IRR" xml:space="preserve">
+    <value>Returns the internal rate of return for a series of cash flows.</value>
+  </data>
+  <data name="Formula_ISBLANK" xml:space="preserve">
+    <value>Checks whether a reference is to an empty cell, and returns TRUE or FALSE.</value>
+  </data>
+  <data name="Formula_ISERR" xml:space="preserve">
+    <value>Checks whether a value is an error (#VALUE!, #REF!, #DIV/0!, #NUM!, #NAME?, or #NULL!) excluding #N/A, and returns TRUE or FALSE.</value>
+  </data>
+  <data name="Formula_ISERROR" xml:space="preserve">
+    <value>Checks whether a value is an error (#N/A, #VALUE!, #REF!, #DIV/0!, #NUM!, #NAME?, or #NULL!), and returns TRUE or FALSE.</value>
+  </data>
+  <data name="Formula_ISEVEN" xml:space="preserve">
+    <value>Returns TRUE if the number is even.</value>
+  </data>
+  <data name="Formula_ISFORMULA" xml:space="preserve">
+    <value>Checks whether a reference is to a cell containing a formula, and returns TRUE or FALSE.</value>
+  </data>
+  <data name="Formula_ISLOGICAL" xml:space="preserve">
+    <value>Checks whether a value is a logical value (TRUE or FALSE), and returns TRUE or FALSE.</value>
+  </data>
+  <data name="Formula_ISNA" xml:space="preserve">
+    <value>Checks whether a value is #N/A, and returns TRUE or FALSE.</value>
+  </data>
+  <data name="Formula_ISNONTEXT" xml:space="preserve">
+    <value>Checks whether a value is not text (blank cells are not text), and returns TRUE or FALSE.</value>
+  </data>
+  <data name="Formula_ISNUMBER" xml:space="preserve">
+    <value>Checks whether a value is a number, and returns TRUE or FALSE.</value>
+  </data>
+  <data name="Formula_ISO_CEILING" xml:space="preserve">
+    <value>Rounds a number up, to the nearest integer or to the nearest multiple of significance.</value>
+  </data>
+  <data name="Formula_ISODD" xml:space="preserve">
+    <value>Returns TRUE if the number is odd.</value>
+  </data>
+  <data name="Formula_ISOWEEKNUM" xml:space="preserve">
+    <value>Returns the number of the ISO week number of the year for a given date.</value>
+  </data>
+  <data name="Formula_ISPMT" xml:space="preserve">
+    <value>Returns the interest paid during a specific period of an investment.</value>
+  </data>
+  <data name="Formula_ISREF" xml:space="preserve">
+    <value>Checks whether a value is a reference, and returns TRUE or FALSE.</value>
+  </data>
+  <data name="Formula_ISTEXT" xml:space="preserve">
+    <value>Checks whether a value is text, and returns TRUE or FALSE.</value>
+  </data>
+  <data name="Formula_JIS" xml:space="preserve">
+    <value>Changes half-width (single-byte) characters within a string to full-width (double-byte) characters.</value>
+  </data>
+  <data name="Formula_KURT" xml:space="preserve">
+    <value>Returns the kurtosis of a data set.</value>
+  </data>
+  <data name="Formula_LARGE" xml:space="preserve">
+    <value>Returns the k-th largest value in a data set. For example, the fifth largest number.</value>
+  </data>
+  <data name="Formula_LCM" xml:space="preserve">
+    <value>Returns the least common multiple.</value>
+  </data>
+  <data name="Formula_LEFT" xml:space="preserve">
+    <value>Returns the specified number of characters from the start of a text string.</value>
+  </data>
+  <data name="Formula_LEFTB" xml:space="preserve">
+    <value>Returns the specified number of characters from the start of a text string. Use with double-byte character sets (DBCS).</value>
+  </data>
+  <data name="Formula_LEN" xml:space="preserve">
+    <value>Returns the number of characters in a text string.</value>
+  </data>
+  <data name="Formula_LENB" xml:space="preserve">
+    <value>Returns the number of characters in a text string. Use with double-byte character sets (DBCS).</value>
+  </data>
+  <data name="Formula_LET" xml:space="preserve">
+    <value>Assigns names to calculation results to allow storing intermediate calculations, values, or defining names inside a formula.</value>
+  </data>
+  <data name="Formula_LINEST" xml:space="preserve">
+    <value>Returns statistics that describe a linear trend matching known data points, by fitting a straight line using the least squares method.</value>
+  </data>
+  <data name="Formula_LN" xml:space="preserve">
+    <value>Returns the natural logarithm of a number.</value>
+  </data>
+  <data name="Formula_LOG" xml:space="preserve">
+    <value>Returns the logarithm of a number to the base you specify.</value>
+  </data>
+  <data name="Formula_LOG10" xml:space="preserve">
+    <value>Returns the base-10 logarithm of a number.</value>
+  </data>
+  <data name="Formula_LOGEST" xml:space="preserve">
+    <value>Returns statistics that describe an exponential curve matching known data points.</value>
+  </data>
+  <data name="Formula_LOGESTB" xml:space="preserve">
+    <value>Returns the constant base of the exponential curve matching known data points.</value>
+  </data>
+  <data name="Formula_LOGINV" xml:space="preserve">
+    <value>Returns the inverse of the lognormal cumulative distribution function of x, where LN(x) is normally distributed with parameters Mean and Standard_dev.</value>
+  </data>
+  <data name="Formula_LOGNORM_DIST" xml:space="preserve">
+    <value>Returns the lognormal distribution of x, where ln(x) is normally distributed with parameters Mean and Standard_dev.</value>
+  </data>
+  <data name="Formula_LOGNORM_INV" xml:space="preserve">
+    <value>Returns the inverse of the lognormal cumulative distribution function of x, where LN(x) is normally distributed with parameters Mean and Standard_dev.</value>
+  </data>
+  <data name="Formula_LOGNORMDIST" xml:space="preserve">
+    <value>Returns the lognormal distribution of x, where ln(x) is normally distributed with parameters Mean and Standard_dev.</value>
+  </data>
+  <data name="Formula_LOOKUP" xml:space="preserve">
+    <value>Looks up a value either from a one-row or one-column range or from an array. Provided for backward compatibility.</value>
+  </data>
+  <data name="Formula_LOWER" xml:space="preserve">
+    <value>Converts all letters in a text string to lowercase.</value>
+  </data>
+  <data name="Formula_MATCH" xml:space="preserve">
+    <value>Returns the relative position of an item in an array that matches a specified value in a specified order.</value>
+  </data>
+  <data name="Formula_MAX" xml:space="preserve">
+    <value>Returns the largest value in a set of values. Ignores logical values and text.</value>
+  </data>
+  <data name="Formula_MAXA" xml:space="preserve">
+    <value>Returns the largest value in a set of values. Does not ignore logical values and text.</value>
+  </data>
+  <data name="Formula_MAXIFS" xml:space="preserve">
+    <value>Returns the maximum value among cells specified by a given set of conditions or criteria.</value>
+  </data>
+  <data name="Formula_MDETERM" xml:space="preserve">
+    <value>Returns the matrix determinant of an array.</value>
+  </data>
+  <data name="Formula_MDURATION" xml:space="preserve">
+    <value>Returns the modified Macauley duration for a security with an assumed par value of 100.</value>
+  </data>
+  <data name="Formula_MEDIAN" xml:space="preserve">
+    <value>Returns the median, or the number in the middle of the set of given numbers.</value>
+  </data>
+  <data name="Formula_MID" xml:space="preserve">
+    <value>Returns the characters from the middle of a text string, given a starting position and length.</value>
+  </data>
+  <data name="Formula_MIDB" xml:space="preserve">
+    <value>Returns characters from the middle of a text string, given a starting position and length. Use with double-byte character sets (DBCS).</value>
+  </data>
+  <data name="Formula_MIN" xml:space="preserve">
+    <value>Returns the smallest number in a set of values. Ignores logical values and text.</value>
+  </data>
+  <data name="Formula_MINA" xml:space="preserve">
+    <value>Returns the smallest value in a set of values. Does not ignore logical values and text.</value>
+  </data>
+  <data name="Formula_MINIFS" xml:space="preserve">
+    <value>Returns the minimum value among cells specified by a given set of conditions or criteria.</value>
+  </data>
+  <data name="Formula_MINUTE" xml:space="preserve">
+    <value>Returns the minute, a number from 0 to 59.</value>
+  </data>
+  <data name="Formula_MINVERSE" xml:space="preserve">
+    <value>Returns the inverse matrix for the matrix stored in an array.</value>
+  </data>
+  <data name="Formula_MIRR" xml:space="preserve">
+    <value>Returns the internal rate of return for a series of periodic cash flows, considering both cost of investment and interest on reinvestment of cash.</value>
+  </data>
+  <data name="Formula_MMULT" xml:space="preserve">
+    <value>Returns the matrix product of two arrays, an array with the same number of rows as Array1 and columns as Array2.</value>
+  </data>
+  <data name="Formula_MOD" xml:space="preserve">
+    <value>Returns the remainder after a number is divided by a divisor.</value>
+  </data>
+  <data name="Formula_MODE" xml:space="preserve">
+    <value>Returns the most frequently occurring, or repetitive, value in an array or range of data.</value>
+  </data>
+  <data name="Formula_MODE_MULT" xml:space="preserve">
+    <value>Returns a vertical array of the most frequently occurring, or repetitive, values in an array or range of data.</value>
+  </data>
+  <data name="Formula_MODE_SNGL" xml:space="preserve">
+    <value>Returns the most frequently occurring, or repetitive, value in an array or range of data.</value>
+  </data>
+  <data name="Formula_MONTH" xml:space="preserve">
+    <value>Returns the month, a number from 1 (January) to 12 (December).</value>
+  </data>
+  <data name="Formula_MROUND" xml:space="preserve">
+    <value>Returns a number rounded to the desired multiple.</value>
+  </data>
+  <data name="Formula_MULTINOMIAL" xml:space="preserve">
+    <value>Returns the multinomial of a set of numbers.</value>
+  </data>
+  <data name="Formula_MUNIT" xml:space="preserve">
+    <value>Returns the unit matrix for the specified dimension.</value>
+  </data>
+  <data name="Formula_N" xml:space="preserve">
+    <value>Converts non-number value to a number, dates to serial numbers, TRUE to 1, anything else to 0 (zero).</value>
+  </data>
+  <data name="Formula_NA" xml:space="preserve">
+    <value>Returns the error value #N/A (value not available).</value>
+  </data>
+  <data name="Formula_NEGBINOM_DIST" xml:space="preserve">
+    <value>Returns the negative binomial distribution, the probability that there will be Number_f failures before the Number_s-th success, with Probability_s probability of a success.</value>
+  </data>
+  <data name="Formula_NEGBINOMDIST" xml:space="preserve">
+    <value>Returns the negative binomial distribution, the probability that there will be Number_f failures before the Number_s-th success, with Probability_s probability of a success.</value>
+  </data>
+  <data name="Formula_NETWORKDAYS" xml:space="preserve">
+    <value>Returns the number of whole workdays between two dates.</value>
+  </data>
+  <data name="Formula_NETWORKDAYS_INTL" xml:space="preserve">
+    <value>Returns the number of whole workdays between two dates with custom weekend parameters.</value>
+  </data>
+  <data name="Formula_NOMINAL" xml:space="preserve">
+    <value>Returns the nominal annual interest rate, given the effective rate and the number of compounding periods per year.</value>
+  </data>
+  <data name="Formula_NORM_DIST" xml:space="preserve">
+    <value>Returns the normal distribution for the specified mean and standard deviation.</value>
+  </data>
+  <data name="Formula_NORM_INV" xml:space="preserve">
+    <value>Returns the inverse of the normal cumulative distribution for the specified mean and standard deviation.</value>
+  </data>
+  <data name="Formula_NORM_S_DIST" xml:space="preserve">
+    <value>Returns the standard normal distribution (has a mean of zero and a standard deviation of one).</value>
+  </data>
+  <data name="Formula_NORM_S_INV" xml:space="preserve">
+    <value>Returns the inverse of the standard normal cumulative distribution (has a mean of zero and a standard deviation of one).</value>
+  </data>
+  <data name="Formula_NORMDIST" xml:space="preserve">
+    <value>Returns the normal cumulative distribution for the specified mean and standard deviation.</value>
+  </data>
+  <data name="Formula_NORMINV" xml:space="preserve">
+    <value>Returns the inverse of the normal cumulative distribution for the specified mean and standard deviation.</value>
+  </data>
+  <data name="Formula_NORMSDIST" xml:space="preserve">
+    <value>Returns the standard normal cumulative distribution (has a mean of zero and a standard deviation of one).</value>
+  </data>
+  <data name="Formula_NORMSINV" xml:space="preserve">
+    <value>Returns the inverse of the standard normal cumulative distribution (has a mean of zero and a standard deviation of one).</value>
+  </data>
+  <data name="Formula_NOT" xml:space="preserve">
+    <value>Changes FALSE to TRUE, or TRUE to FALSE.</value>
+  </data>
+  <data name="Formula_NOW" xml:space="preserve">
+    <value>Returns the current date and time formatted as a date and time.</value>
+  </data>
+  <data name="Formula_NPER" xml:space="preserve">
+    <value>Returns the number of periods for an investment based on periodic, constant payments and a constant interest rate.</value>
+  </data>
+  <data name="Formula_NPV" xml:space="preserve">
+    <value>Returns the net present value of an investment based on a discount rate and a series of future payments (negative values) and income (positive values).</value>
+  </data>
+  <data name="Formula_NUMBERVALUE" xml:space="preserve">
+    <value>Converts text to a number, in a locale-independent way.</value>
+  </data>
+  <data name="Formula_OCT2BIN" xml:space="preserve">
+    <value>Converts an octal number to binary.</value>
+  </data>
+  <data name="Formula_OCT2DEC" xml:space="preserve">
+    <value>Converts an octal number to decimal.</value>
+  </data>
+  <data name="Formula_OCT2HEX" xml:space="preserve">
+    <value>Converts an octal number to hexadecimal.</value>
+  </data>
+  <data name="Formula_ODD" xml:space="preserve">
+    <value>Rounds a positive number up and negative number down to the nearest odd integer.</value>
+  </data>
+  <data name="Formula_ODDFPRICE" xml:space="preserve">
+    <value>Returns the price per 100 face value of a security with an odd first period.</value>
+  </data>
+  <data name="Formula_ODDFYIELD" xml:space="preserve">
+    <value>Returns the yield of a security with an odd first period.</value>
+  </data>
+  <data name="Formula_ODDLPRICE" xml:space="preserve">
+    <value>Returns the price per 100 face value of a security with an odd last period.</value>
+  </data>
+  <data name="Formula_ODDLYIELD" xml:space="preserve">
+    <value>Returns the yield of a security with an odd last period.</value>
+  </data>
+  <data name="Formula_OFFSET" xml:space="preserve">
+    <value>Returns a reference to a range that is a given number of rows and columns from a given reference.</value>
+  </data>
+  <data name="Formula_OR" xml:space="preserve">
+    <value>Checks whether any of the arguments are TRUE, and returns TRUE or FALSE. Returns FALSE only if all arguments are FALSE.</value>
+  </data>
+  <data name="Formula_PDURATION" xml:space="preserve">
+    <value>Returns the number of periods required by an investment to reach a specified value.</value>
+  </data>
+  <data name="Formula_PEARSON" xml:space="preserve">
+    <value>Returns the Pearson product moment correlation coefficient, r.</value>
+  </data>
+  <data name="Formula_PERCENTILE" xml:space="preserve">
+    <value>Returns the k-th percentile of values in a range.</value>
+  </data>
+  <data name="Formula_PERCENTILE_EXC" xml:space="preserve">
+    <value>Returns the k-th percentile of values in a range, where k is in the range 0..1, exclusive.</value>
+  </data>
+  <data name="Formula_PERCENTILE_INC" xml:space="preserve">
+    <value>Returns the k-th percentile of values in a range, where k is in the range 0..1, inclusive.</value>
+  </data>
+  <data name="Formula_PERCENTRANK" xml:space="preserve">
+    <value>Returns the rank of a value in a data set as a percentage of the data set.</value>
+  </data>
+  <data name="Formula_PERCENTRANK_EXC" xml:space="preserve">
+    <value>Returns the rank of a value in a data set as a percentage (0..1, exclusive) of the data set.</value>
+  </data>
+  <data name="Formula_PERCENTRANK_INC" xml:space="preserve">
+    <value>Returns the rank of a value in a data set as a percentage (0..1, inclusive) of the data set.</value>
+  </data>
+  <data name="Formula_PERMUT" xml:space="preserve">
+    <value>Returns the number of permutations for a given number of objects that can be selected from the total objects.</value>
+  </data>
+  <data name="Formula_PERMUTATIONA" xml:space="preserve">
+    <value>Returns the number of permutations for a given number of objects (with repetitions) that can be selected from the total objects.</value>
+  </data>
+  <data name="Formula_PHI" xml:space="preserve">
+    <value>Returns the value of the density function for a standard normal distribution.</value>
+  </data>
+  <data name="Formula_PI" xml:space="preserve">
+    <value>Returns the value of Pi, 3.14159265358979, accurate to 15 digits.</value>
+  </data>
+  <data name="Formula_PMT" xml:space="preserve">
+    <value>Calculates the payment for a loan based on constant payments and a constant interest rate.</value>
+  </data>
+  <data name="Formula_POISSON" xml:space="preserve">
+    <value>Returns the Poisson distribution.</value>
+  </data>
+  <data name="Formula_POISSON_DIST" xml:space="preserve">
+    <value>Returns the Poisson distribution.</value>
+  </data>
+  <data name="Formula_POW" xml:space="preserve">
+    <value>Returns the result of a number raised to a power. This is an alias of POWER.</value>
+  </data>
+  <data name="Formula_POWER" xml:space="preserve">
+    <value>Returns the result of a number raised to a power.</value>
+  </data>
+  <data name="Formula_PPMT" xml:space="preserve">
+    <value>Returns the payment on the principal for a given investment based on periodic, constant payments and a constant interest rate.</value>
+  </data>
+  <data name="Formula_PRICE" xml:space="preserve">
+    <value>Returns the price per 100 face value of a security that pays periodic interest.</value>
+  </data>
+  <data name="Formula_PRICEDISC" xml:space="preserve">
+    <value>Returns the price per 100 face value of a discounted security.</value>
+  </data>
+  <data name="Formula_PRICEMAT" xml:space="preserve">
+    <value>Returns the price per 100 face value of a security that pays interest at maturity.</value>
+  </data>
+  <data name="Formula_PROB" xml:space="preserve">
+    <value>Returns the probability that values in a range are between two limits or equal to a lower limit.</value>
+  </data>
+  <data name="Formula_PRODUCT" xml:space="preserve">
+    <value>Multiplies all the numbers given as arguments.</value>
+  </data>
+  <data name="Formula_PROPER" xml:space="preserve">
+    <value>Converts a text string to proper case; the first letter in each word in uppercase, and all other letters to lowercase.</value>
+  </data>
+  <data name="Formula_PV" xml:space="preserve">
+    <value>Returns the present value of an investment: the total amount that a series of future payments is worth now.</value>
+  </data>
+  <data name="Formula_QUARTILE" xml:space="preserve">
+    <value>Returns the quartile of a data set.</value>
+  </data>
+  <data name="Formula_QUARTILE_EXC" xml:space="preserve">
+    <value>Returns the quartile of a data set, based on percentile values from 0..1, exclusive.</value>
+  </data>
+  <data name="Formula_QUARTILE_INC" xml:space="preserve">
+    <value>Returns the quartile of a data set, based on percentile values from 0..1, inclusive.</value>
+  </data>
+  <data name="Formula_QUOTIENT" xml:space="preserve">
+    <value>Returns the integer portion of a division.</value>
+  </data>
+  <data name="Formula_RADIANS" xml:space="preserve">
+    <value>Converts degrees to radians.</value>
+  </data>
+  <data name="Formula_RAND" xml:space="preserve">
+    <value>Returns a random number greater than or equal to 0 and less than 1, evenly distributed (changes on recalculation).</value>
+  </data>
+  <data name="Formula_RANDBETWEEN" xml:space="preserve">
+    <value>Returns a random number between the numbers you specify.</value>
+  </data>
+  <data name="Formula_RANK" xml:space="preserve">
+    <value>Returns the rank of a number in a list of numbers: its size relative to other values in the list.</value>
+  </data>
+  <data name="Formula_RANK_AVG" xml:space="preserve">
+    <value>Returns the rank of a number in a list of numbers: its size relative to other values in the list; if more than one value has the same rank, the average rank is returned.</value>
+  </data>
+  <data name="Formula_RANK_EQ" xml:space="preserve">
+    <value>Returns the rank of a number in a list of numbers: its size relative to other values in the list; if more than one value has the same rank, the top rank of that set of values is returned.</value>
+  </data>
+  <data name="Formula_RATE" xml:space="preserve">
+    <value>Returns the interest rate per period of a loan or an investment. For example, use 6%/4 for quarterly payments at 6% APR.</value>
+  </data>
+  <data name="Formula_RECEIVED" xml:space="preserve">
+    <value>Returns the amount received at maturity for a fully invested security.</value>
+  </data>
+  <data name="Formula_REPLACE" xml:space="preserve">
+    <value>Replaces part of a text string with a different text string.</value>
+  </data>
+  <data name="Formula_REPLACEB" xml:space="preserve">
+    <value>Replaces part of a text string with a different text string. Use with double-byte character sets (DBCS).</value>
+  </data>
+  <data name="Formula_REPT" xml:space="preserve">
+    <value>Repeats text a given number of times. Use REPT to fill a cell with a number of instances of a text string.</value>
+  </data>
+  <data name="Formula_RIGHT" xml:space="preserve">
+    <value>Returns the specified number of characters from the end of a text string.</value>
+  </data>
+  <data name="Formula_RIGHTB" xml:space="preserve">
+    <value>Returns the specified number of characters from the end of a text string. Use with double-byte character sets (DBCS).</value>
+  </data>
+  <data name="Formula_ROMAN" xml:space="preserve">
+    <value>Converts an Arabic numeral to Roman, as text.</value>
+  </data>
+  <data name="Formula_ROUND" xml:space="preserve">
+    <value>Rounds a number to a specified number of digits.</value>
+  </data>
+  <data name="Formula_ROUNDDOWN" xml:space="preserve">
+    <value>Rounds a number down, toward zero.</value>
+  </data>
+  <data name="Formula_ROUNDUP" xml:space="preserve">
+    <value>Rounds a number up, away from zero.</value>
+  </data>
+  <data name="Formula_ROW" xml:space="preserve">
+    <value>Returns the row number of a reference.</value>
+  </data>
+  <data name="Formula_ROWS" xml:space="preserve">
+    <value>Returns the number of rows in a reference or array.</value>
+  </data>
+  <data name="Formula_RRI" xml:space="preserve">
+    <value>Returns an equivalent interest rate for the growth of an investment.</value>
+  </data>
+  <data name="Formula_RSQ" xml:space="preserve">
+    <value>Returns the square of the Pearson product moment correlation coefficient through the given data points.</value>
+  </data>
+  <data name="Formula_SEARCH" xml:space="preserve">
+    <value>Returns the number of the character at which a specific character or text string is first found, reading left to right (not case-sensitive).</value>
+  </data>
+  <data name="Formula_SEARCHB" xml:space="preserve">
+    <value>Returns the number of the character at which a specific character or text string is first found, reading left to right (not case-sensitive). Use with double-byte character sets (DBCS).</value>
+  </data>
+  <data name="Formula_SEC" xml:space="preserve">
+    <value>Returns the secant of an angle.</value>
+  </data>
+  <data name="Formula_SECH" xml:space="preserve">
+    <value>Returns the hyperbolic secant of an angle.</value>
+  </data>
+  <data name="Formula_SECOND" xml:space="preserve">
+    <value>Returns the second, a number from 0 to 59.</value>
+  </data>
+  <data name="Formula_SEQUENCE" xml:space="preserve">
+    <value>Generates a list of sequential numbers in an array, such as 1, 2, 3, 4.</value>
+  </data>
+  <data name="Formula_SERIESSUM" xml:space="preserve">
+    <value>Returns the sum of a power series based on the formula.</value>
+  </data>
+  <data name="Formula_SHEET" xml:space="preserve">
+    <value>Returns the sheet number of the referenced sheet.</value>
+  </data>
+  <data name="Formula_SHEETS" xml:space="preserve">
+    <value>Returns the number of sheets in a reference.</value>
+  </data>
+  <data name="Formula_SIGN" xml:space="preserve">
+    <value>Returns the sign of a number: 1 if the number is positive, zero if the number is zero, or -1 if the number is negative.</value>
+  </data>
+  <data name="Formula_SIN" xml:space="preserve">
+    <value>Returns the sine of an angle.</value>
+  </data>
+  <data name="Formula_SINH" xml:space="preserve">
+    <value>Returns the hyperbolic sine of a number.</value>
+  </data>
+  <data name="Formula_SKEW" xml:space="preserve">
+    <value>Returns the skewness of a distribution: a characterization of the degree of asymmetry of a distribution around its mean.</value>
+  </data>
+  <data name="Formula_SKEW_P" xml:space="preserve">
+    <value>Returns the skewness of a distribution based on a population: a characterization of the degree of asymmetry of a distribution around its mean.</value>
+  </data>
+  <data name="Formula_SLN" xml:space="preserve">
+    <value>Returns the straight-line depreciation of an asset for one period.</value>
+  </data>
+  <data name="Formula_SLOPE" xml:space="preserve">
+    <value>Returns the slope of the linear regression line through the given data points.</value>
+  </data>
+  <data name="Formula_SMALL" xml:space="preserve">
+    <value>Returns the k-th smallest value in a data set. For example, the fifth smallest number.</value>
+  </data>
+  <data name="Formula_SORT" xml:space="preserve">
+    <value>Sorts the contents of a range or array.</value>
+  </data>
+  <data name="Formula_SORTBY" xml:space="preserve">
+    <value>Sorts the contents of a range or array based on the values in a corresponding range or array.</value>
+  </data>
+  <data name="Formula_SQRT" xml:space="preserve">
+    <value>Returns the square root of a number.</value>
+  </data>
+  <data name="Formula_SQRTPI" xml:space="preserve">
+    <value>Returns the square root of (number * Pi).</value>
+  </data>
+  <data name="Formula_STANDARDIZE" xml:space="preserve">
+    <value>Returns a normalized value from a distribution characterized by a mean and standard deviation.</value>
+  </data>
+  <data name="Formula_STDEV" xml:space="preserve">
+    <value>Estimates standard deviation based on a sample (ignores logical values and text in the sample).</value>
+  </data>
+  <data name="Formula_STDEV_P" xml:space="preserve">
+    <value>Calculates standard deviation based on the entire population given as arguments (ignores logical values and text).</value>
+  </data>
+  <data name="Formula_STDEV_S" xml:space="preserve">
+    <value>Estimates standard deviation based on a sample (ignores logical values and text in the sample).</value>
+  </data>
+  <data name="Formula_STDEVA" xml:space="preserve">
+    <value>Estimates standard deviation based on a sample, including logical values and text. Text and the logical value FALSE have the value 0; the logical value TRUE has the value 1.</value>
+  </data>
+  <data name="Formula_STDEVP" xml:space="preserve">
+    <value>Calculates standard deviation based on the entire population given as arguments (ignores logical values and text).</value>
+  </data>
+  <data name="Formula_STDEVPA" xml:space="preserve">
+    <value>Calculates standard deviation based on an entire population, including logical values and text. Text and the logical value FALSE have the value 0; the logical value TRUE has the value 1.</value>
+  </data>
+  <data name="Formula_STEYX" xml:space="preserve">
+    <value>Returns the standard error of the predicted y-value for each x in a regression.</value>
+  </data>
+  <data name="Formula_SUBSTITUTE" xml:space="preserve">
+    <value>Replaces existing text with new text in a text string.</value>
+  </data>
+  <data name="Formula_SUBTOTAL" xml:space="preserve">
+    <value>Returns a subtotal in a list or database.</value>
+  </data>
+  <data name="Formula_SUM" xml:space="preserve">
+    <value>Adds all the numbers in a range of cells.</value>
+  </data>
+  <data name="Formula_SUMIF" xml:space="preserve">
+    <value>Adds the cells specified by a given condition or criteria.</value>
+  </data>
+  <data name="Formula_SUMIFS" xml:space="preserve">
+    <value>Adds the cells specified by a given set of conditions or criteria.</value>
+  </data>
+  <data name="Formula_SUMPRODUCT" xml:space="preserve">
+    <value>Returns the sum of the products of corresponding ranges or arrays.</value>
+  </data>
+  <data name="Formula_SUMSQ" xml:space="preserve">
+    <value>Returns the sum of the squares of the arguments. The arguments can be numbers, arrays, names, or references to cells that contain numbers.</value>
+  </data>
+  <data name="Formula_SUMX2MY2" xml:space="preserve">
+    <value>Sums the differences between the squares of two corresponding ranges or arrays.</value>
+  </data>
+  <data name="Formula_SUMX2PY2" xml:space="preserve">
+    <value>Returns the sum total of the sums of squares of numbers in two corresponding ranges or arrays.</value>
+  </data>
+  <data name="Formula_SUMXMY2" xml:space="preserve">
+    <value>Sums the squares of the differences in two corresponding ranges or arrays.</value>
+  </data>
+  <data name="Formula_SWITCH" xml:space="preserve">
+    <value>Evaluates an expression against a list of values and returns the result corresponding to the first matching value. If there is no match, an optional default value may be returned.</value>
+  </data>
+  <data name="Formula_SYD" xml:space="preserve">
+    <value>Returns the sum-of-years digits depreciation of an asset for a specified period.</value>
+  </data>
+  <data name="Formula_T" xml:space="preserve">
+    <value>Checks whether a value is text, and returns the text if it is, or returns double quotes (empty text) if it is not.</value>
+  </data>
+  <data name="Formula_T_DIST" xml:space="preserve">
+    <value>Returns the left-tailed Student t-distribution.</value>
+  </data>
+  <data name="Formula_T_DIST_2T" xml:space="preserve">
+    <value>Returns the two-tailed Student t-distribution.</value>
+  </data>
+  <data name="Formula_T_DIST_RT" xml:space="preserve">
+    <value>Returns the right-tailed Student t-distribution.</value>
+  </data>
+  <data name="Formula_T_INV" xml:space="preserve">
+    <value>Returns the left-tailed inverse of the Student t-distribution.</value>
+  </data>
+  <data name="Formula_T_INV_2T" xml:space="preserve">
+    <value>Returns the two-tailed inverse of the Student t-distribution.</value>
+  </data>
+  <data name="Formula_T_TEST" xml:space="preserve">
+    <value>Returns the probability associated with a Student t-Test.</value>
+  </data>
+  <data name="Formula_TAKE" xml:space="preserve">
+    <value>Returns a specified number of contiguous rows or columns from the start or end of an array.</value>
+  </data>
+  <data name="Formula_TAN" xml:space="preserve">
+    <value>Returns the tangent of an angle.</value>
+  </data>
+  <data name="Formula_TANH" xml:space="preserve">
+    <value>Returns the hyperbolic tangent of a number.</value>
+  </data>
+  <data name="Formula_TBILLEQ" xml:space="preserve">
+    <value>Returns the bond-equivalent yield for a Treasury bill.</value>
+  </data>
+  <data name="Formula_TBILLPRICE" xml:space="preserve">
+    <value>Returns the price per 100 face value for a Treasury bill.</value>
+  </data>
+  <data name="Formula_TBILLYIELD" xml:space="preserve">
+    <value>Returns the yield for a Treasury bill.</value>
+  </data>
+  <data name="Formula_TDIST" xml:space="preserve">
+    <value>Returns the Student t-distribution.</value>
+  </data>
+  <data name="Formula_TEXT" xml:space="preserve">
+    <value>Converts a value to text in a specific number format.</value>
+  </data>
+  <data name="Formula_TEXTAFTER" xml:space="preserve">
+    <value>Returns text that occurs after a given character or string.</value>
+  </data>
+  <data name="Formula_TEXTBEFORE" xml:space="preserve">
+    <value>Returns text that occurs before a given character or string.</value>
+  </data>
+  <data name="Formula_TEXTJOIN" xml:space="preserve">
+    <value>Combines the text from multiple ranges and/or strings, and includes a delimiter you specify between each text value that will be combined. If the delimiter is an empty text string, this function will effectively concatenate the ranges.</value>
+  </data>
+  <data name="Formula_TEXTSPLIT" xml:space="preserve">
+    <value>Splits text strings by using column and row delimiters.</value>
+  </data>
+  <data name="Formula_TIME" xml:space="preserve">
+    <value>Converts hours, minutes, and seconds given as numbers to a Spreadsheet serial number, formatted with a time format.</value>
+  </data>
+  <data name="Formula_TIMEVALUE" xml:space="preserve">
+    <value>Converts a text time to a Spreadsheet serial number for a time, a number from 0 (12:00:00 AM) to 0.999988426 (11:59:59 PM). Format the number with a time format after entering the formula.</value>
+  </data>
+  <data name="Formula_TINV" xml:space="preserve">
+    <value>Returns the two-tailed inverse of the Student t-distribution.</value>
+  </data>
+  <data name="Formula_TOCOL" xml:space="preserve">
+    <value>Returns the array in a single column.</value>
+  </data>
+  <data name="Formula_TODAY" xml:space="preserve">
+    <value>Returns the current date formatted as a date.</value>
+  </data>
+  <data name="Formula_TOROW" xml:space="preserve">
+    <value>Returns the array in a single row.</value>
+  </data>
+  <data name="Formula_TRANSPOSE" xml:space="preserve">
+    <value>Converts a vertical range of cells to horizontal, or vice versa.</value>
+  </data>
+  <data name="Formula_TREND" xml:space="preserve">
+    <value>Returns numbers in a linear trend matching known data points, using the least squares method.</value>
+  </data>
+  <data name="Formula_TRIM" xml:space="preserve">
+    <value>Removes all spaces from a text string except for single spaces between words.</value>
+  </data>
+  <data name="Formula_TRIMMEAN" xml:space="preserve">
+    <value>Returns the mean of the interior portion of a set of data values.</value>
+  </data>
+  <data name="Formula_TRUE" xml:space="preserve">
+    <value>Returns the logical value TRUE.</value>
+  </data>
+  <data name="Formula_TRUNC" xml:space="preserve">
+    <value>Truncates a number to an integer by removing the decimal, or fractional, part of the number.</value>
+  </data>
+  <data name="Formula_TRUNCATE" xml:space="preserve">
+    <value>Truncates a number to an integer by removing the decimal, or fractional, part of the number. This is an alias of TRUNC.</value>
+  </data>
+  <data name="Formula_TTEST" xml:space="preserve">
+    <value>Returns the probability associated with a Student t-Test.</value>
+  </data>
+  <data name="Formula_TYPE" xml:space="preserve">
+    <value>Returns an integer representing the type of data of a value: number = 1; text = 2; logical value = 4; error value = 16; array = 64.</value>
+  </data>
+  <data name="Formula_UNICHAR" xml:space="preserve">
+    <value>Returns the Unicode character referenced by the given numeric value.</value>
+  </data>
+  <data name="Formula_UNICODE" xml:space="preserve">
+    <value>Returns the number (code point) corresponding to the first character of the text.</value>
+  </data>
+  <data name="Formula_UNIDIST" xml:space="preserve">
+    <value>Returns the probability density or cumulative distribution for the uniform distribution.</value>
+  </data>
+  <data name="Formula_UNIQUE" xml:space="preserve">
+    <value>Returns the unique values from a range or array.</value>
+  </data>
+  <data name="Formula_UPPER" xml:space="preserve">
+    <value>Converts a text string to all uppercase letters.</value>
+  </data>
+  <data name="Formula_VALUE" xml:space="preserve">
+    <value>Converts a text string that represents a number to a number.</value>
+  </data>
+  <data name="Formula_VALUETOTEXT" xml:space="preserve">
+    <value>Returns text from any specified value.</value>
+  </data>
+  <data name="Formula_VAR" xml:space="preserve">
+    <value>Estimates variance based on a sample (ignores logical values and text in the sample).</value>
+  </data>
+  <data name="Formula_VAR_S" xml:space="preserve">
+    <value>Estimates variance based on a sample (ignores logical values and text in the sample).</value>
+  </data>
+  <data name="Formula_VARA" xml:space="preserve">
+    <value>Estimates variance based on a sample, including logical values and text. Text and the logical value FALSE have the value 0; the logical value TRUE has the value 1.</value>
+  </data>
+  <data name="Formula_VARP" xml:space="preserve">
+    <value>Calculates variance based on the entire population (ignores logical values and text in the population).</value>
+  </data>
+  <data name="Formula_VARPA" xml:space="preserve">
+    <value>Calculates variance based on the entire population, including logical values and text. Text and the logical value FALSE have the value 0; the logical value TRUE has the value 1.</value>
+  </data>
+  <data name="Formula_VDB" xml:space="preserve">
+    <value>Returns the depreciation of an asset for any period you specify, including partial periods, using the double-declining balance method or some other method you specify.</value>
+  </data>
+  <data name="Formula_VLOOKUP" xml:space="preserve">
+    <value>Looks for a value in the leftmost column of a table, and then returns a value in the same row from a column you specify. By default, the table must be sorted in an ascending order.</value>
+  </data>
+  <data name="Formula_VSTACK" xml:space="preserve">
+    <value>Appends arrays vertically and in sequence to return a larger array.</value>
+  </data>
+  <data name="Formula_WEBSERVICE" xml:space="preserve">
+    <value>Returns data from a web service.</value>
+  </data>
+  <data name="Formula_WEEKDAY" xml:space="preserve">
+    <value>Returns a number from 1 to 7 identifying the day of the week of a date.</value>
+  </data>
+  <data name="Formula_WEEKNUM" xml:space="preserve">
+    <value>Returns the week number in the year.</value>
+  </data>
+  <data name="Formula_WEIBULL" xml:space="preserve">
+    <value>Returns the Weibull distribution.</value>
+  </data>
+  <data name="Formula_WEIBULL_DIST" xml:space="preserve">
+    <value>Returns the Weibull distribution.</value>
+  </data>
+  <data name="Formula_WORKDAY" xml:space="preserve">
+    <value>Returns the serial number of the date before or after a specified number of workdays.</value>
+  </data>
+  <data name="Formula_WORKDAY_INTL" xml:space="preserve">
+    <value>Returns the serial number of the date before or after a specified number of workdays with custom weekend parameters.</value>
+  </data>
+  <data name="Formula_WRAPCOLS" xml:space="preserve">
+    <value>Wraps a row or column of values into a two-dimensional array by columns after a specified number of elements.</value>
+  </data>
+  <data name="Formula_WRAPROWS" xml:space="preserve">
+    <value>Wraps a row or column of values into a two-dimensional array by rows after a specified number of elements.</value>
+  </data>
+  <data name="Formula_XIRR" xml:space="preserve">
+    <value>Returns the internal rate of return for a schedule of cash flows.</value>
+  </data>
+  <data name="Formula_XLOOKUP" xml:space="preserve">
+    <value>Searches a range or an array for a match and returns the corresponding item from a second range or array. By default, an exact match is used.</value>
+  </data>
+  <data name="Formula_XMATCH" xml:space="preserve">
+    <value>Returns the relative position of an item in an array. By default, an exact match is required.</value>
+  </data>
+  <data name="Formula_XNPV" xml:space="preserve">
+    <value>Returns the net present value for a schedule of cash flows.</value>
+  </data>
+  <data name="Formula_XOR" xml:space="preserve">
+    <value>Returns a logical Exclusive Or of all arguments.</value>
+  </data>
+  <data name="Formula_YEAR" xml:space="preserve">
+    <value>Returns the year of a date, an integer in the range 1900 - 9999.</value>
+  </data>
+  <data name="Formula_YEARFRAC" xml:space="preserve">
+    <value>Returns the year fraction representing the number of whole days between start_date and end_date.</value>
+  </data>
+  <data name="Formula_YIELD" xml:space="preserve">
+    <value>Returns the yield on a security that pays periodic interest.</value>
+  </data>
+  <data name="Formula_YIELDDISC" xml:space="preserve">
+    <value>Returns the annual yield for a discounted security. For example, a Treasury bill.</value>
+  </data>
+  <data name="Formula_YIELDMAT" xml:space="preserve">
+    <value>Returns the annual yield of a security that pays interest at maturity.</value>
+  </data>
+  <data name="Formula_Z_TEST" xml:space="preserve">
+    <value>Returns the one-tailed P-value of a z-test.</value>
+  </data>
+  <data name="Formula_ZTEST" xml:space="preserve">
+    <value>Returns the one-tailed P-value of a z-test.</value>
+  </data>
+</root>

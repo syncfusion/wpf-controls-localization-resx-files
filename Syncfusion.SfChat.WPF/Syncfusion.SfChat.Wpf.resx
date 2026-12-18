@@ -1,0 +1,799 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Canceling" xml:space="preserve">
+    <value>Canceling</value>
+    <comment>Cancels the ongoing AI response</comment>
+  </data>
+  <data name="Copy" xml:space="preserve">
+    <value>Copy</value>
+    <comment>Copies the chat response</comment>
+  </data>
+  <data name="Dislike" xml:space="preserve">
+    <value>Dislike</value>
+    <comment>Dislikes the chat response</comment>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Like</value>
+    <comment>Likes the chat response</comment>
+  </data>
+  <data name="Regenerate" xml:space="preserve">
+    <value>Regenerate</value>
+    <comment>Regenerates the chat response</comment>
+  </data>
+  <data name="Attach file" xml:space="preserve">
+    <value>Attach file</value>
+    <comment>Opens the file attachment action in the message composer</comment>
+  </data>
+  <data name="Send" xml:space="preserve">
+    <value>Send</value>
+    <comment>Sends the message typed in the composer</comment>
+  </data>
+  <data name="Default Empty View Title" xml:space="preserve">
+    <value>Hi, how can I help you?</value>
+    <comment>Greeting shown in an empty conversation when no empty view is supplied</comment>
+  </data>
+  <data name="Assistant Disclaimer" xml:space="preserve">
+    <value>Assistant can make mistakes. Check important info.</value>
+    <comment>Notice shown below the message composer</comment>
+  </data>
+  <data name="Stop Responding" xml:space="preserve">
+    <value>Stop Responding</value>
+    <comment>Stops an ongoing AI response</comment>
+  </data>
+  <data name="HistoryGroupPinned" xml:space="preserve">
+    <value>Pinned</value>
+    <comment>Heading of the pinned conversations group</comment>
+  </data>
+  <data name="HistoryGroupToday" xml:space="preserve">
+    <value>Today</value>
+    <comment>Heading of the group of conversations active today</comment>
+  </data>
+  <data name="HistoryGroupYesterday" xml:space="preserve">
+    <value>Yesterday</value>
+    <comment>Heading of the group of conversations active yesterday</comment>
+  </data>
+  <data name="HistoryGroupPrevious7Days" xml:space="preserve">
+    <value>Previous 7 days</value>
+    <comment>Heading of the group of conversations active in the previous 7 days</comment>
+  </data>
+  <data name="HistoryGroupPrevious30Days" xml:space="preserve">
+    <value>Previous 30 days</value>
+    <comment>Heading of the group of conversations active in the previous 30 days</comment>
+  </data>
+  <data name="HistoryArchived" xml:space="preserve">
+    <value>Archived</value>
+    <comment>Heading of the archived conversations section</comment>
+  </data>
+  <data name="HistoryAgents" xml:space="preserve">
+    <value>Agents</value>
+    <comment>Heading of the agents section</comment>
+  </data>
+  <data name="HistoryNewThread" xml:space="preserve">
+    <value>New chat</value>
+    <comment>Starts a new conversation</comment>
+  </data>
+  <data name="HistorySearchPlaceholder" xml:space="preserve">
+    <value>Search chats…</value>
+    <comment>Placeholder of the conversation search box</comment>
+  </data>
+  <data name="HistorySearchLabel" xml:space="preserve">
+    <value>Search conversations</value>
+    <comment>Accessible name of the conversation search box</comment>
+  </data>
+  <data name="HistorySearchClear" xml:space="preserve">
+    <value>Clear search</value>
+    <comment>Accessible name of the button that clears the search</comment>
+  </data>
+  <data name="HistoryNavigationLabel" xml:space="preserve">
+    <value>Conversation history</value>
+    <comment>Accessible name of the conversation history landmark</comment>
+  </data>
+  <data name="HistoryNoResults" xml:space="preserve">
+    <value>No results for "{0}"</value>
+    <comment>Shown when a search finds nothing. {0} is the query</comment>
+  </data>
+  <data name="HistoryNoResultsAnnouncement" xml:space="preserve">
+    <value>No results</value>
+    <comment>Announced when a search finds nothing</comment>
+  </data>
+  <data name="HistoryResultsAnnouncement" xml:space="preserve">
+    <value>{0} results</value>
+    <comment>Announced when a search finds conversations. {0} is the count</comment>
+  </data>
+  <data name="HistorySearchTitlesOnly" xml:space="preserve">
+    <value>Only conversation titles are searched.</value>
+    <comment>Explains that message content is not searched</comment>
+  </data>
+  <data name="HistoryEmpty" xml:space="preserve">
+    <value>No chats yet.</value>
+    <comment>Shown when there are no conversations</comment>
+  </data>
+  <data name="HistoryMoreActions" xml:space="preserve">
+    <value>More actions</value>
+    <comment>Accessible name of the conversation menu button</comment>
+  </data>
+  <data name="HistoryRename" xml:space="preserve">
+    <value>Rename</value>
+    <comment>Menu item that renames a conversation</comment>
+  </data>
+  <data name="HistoryRenameLabel" xml:space="preserve">
+    <value>Rename conversation</value>
+    <comment>Accessible name of the rename field</comment>
+  </data>
+  <data name="HistoryRenameRejected" xml:space="preserve">
+    <value>The title cannot be empty. The previous title was kept.</value>
+    <comment>Announced when a rename is rejected</comment>
+  </data>
+  <data name="HistoryPin" xml:space="preserve">
+    <value>Pin</value>
+    <comment>Menu item that pins a conversation</comment>
+  </data>
+  <data name="HistoryUnpin" xml:space="preserve">
+    <value>Unpin</value>
+    <comment>Menu item that unpins a conversation</comment>
+  </data>
+  <data name="HistoryArchive" xml:space="preserve">
+    <value>Archive</value>
+    <comment>Menu item that archives a conversation</comment>
+  </data>
+  <data name="HistoryUnarchive" xml:space="preserve">
+    <value>Unarchive</value>
+    <comment>Menu item that unarchives a conversation</comment>
+  </data>
+  <data name="HistoryDelete" xml:space="preserve">
+    <value>Delete</value>
+    <comment>Menu item that deletes a conversation</comment>
+  </data>
+  <data name="HistoryDeleted" xml:space="preserve">
+    <value>Deleted “{0}”</value>
+    <comment>Shown after a delete. {0} is the title</comment>
+  </data>
+  <data name="HistoryUndo" xml:space="preserve">
+    <value>Undo</value>
+    <comment>Button that restores a deleted conversation</comment>
+  </data>
+  <data name="HistoryConfirmDelete" xml:space="preserve">
+    <value>Delete "{0}"?</value>
+    <comment>Confirmation before a delete. {0} is the title</comment>
+  </data>
+  <data name="HistoryOpened" xml:space="preserve">
+    <value>Opened {0}</value>
+    <comment>Announced when a conversation is opened. {0} is the title</comment>
+  </data>
+  <data name="HistoryActiveRemoved" xml:space="preserve">
+    <value>This conversation was deleted elsewhere. Start a new conversation to continue.</value>
+    <comment>Announced when the open conversation is deleted by the host</comment>
+  </data>
+  <data name="HistoryStatePinned" xml:space="preserve">
+    <value>pinned</value>
+    <comment>Part of the accessible name of a pinned conversation</comment>
+  </data>
+  <data name="HistoryStateGenerating" xml:space="preserve">
+    <value>generating</value>
+    <comment>Part of the accessible name of a conversation that is generating a response</comment>
+  </data>
+  <data name="HistoryStateUnread" xml:space="preserve">
+    <value>unread</value>
+    <comment>Part of the accessible name of a conversation with an unread response</comment>
+  </data>
+  <data name="HistoryStateArchived" xml:space="preserve">
+    <value>archived</value>
+    <comment>Part of the accessible name of an archived conversation</comment>
+  </data>
+  <data name="HistoryGenerating" xml:space="preserve">
+    <value>Generating</value>
+    <comment>Tooltip of the generating indicator</comment>
+  </data>
+  <data name="HistoryUnreadResponse" xml:space="preserve">
+    <value>New response</value>
+    <comment>Tooltip of the unread indicator</comment>
+  </data>
+  <data name="HistoryCollapse" xml:space="preserve">
+    <value>Collapse sidebar</value>
+    <comment>Accessible name of the button that collapses the navigation pane</comment>
+  </data>
+  <data name="ThreadConversation" xml:space="preserve">
+    <value>Conversation</value>
+    <comment>Accessible name of the message thread</comment>
+  </data>
+  <data name="ThreadYou" xml:space="preserve">
+    <value>You</value>
+    <comment>Accessible name of a message written by the current user</comment>
+  </data>
+  <data name="ThreadAssistant" xml:space="preserve">
+    <value>Assistant</value>
+    <comment>Accessible name of a message written by the assistant</comment>
+  </data>
+  <data name="ThreadMessageType" xml:space="preserve">
+    <value>message</value>
+    <comment>Localized control type of a message</comment>
+  </data>
+  <data name="ThreadJumpToLatest" xml:space="preserve">
+    <value>Jump to latest message</value>
+    <comment>Accessible name of the button that scrolls to the newest message</comment>
+  </data>
+  <data name="ThreadNewMessages" xml:space="preserve">
+    <value>New messages</value>
+    <comment>Tooltip of the dot that shows messages arrived while the reader was scrolled away</comment>
+  </data>
+  <data name="ThreadWelcomeTitle" xml:space="preserve">
+    <value>How can I help?</value>
+    <comment>Title of the welcome region shown while the conversation is empty</comment>
+  </data>
+  <data name="ThreadWelcomeDescription" xml:space="preserve">
+    <value>Ask a question or choose a suggestion to get started.</value>
+    <comment>Description of the welcome region</comment>
+  </data>
+  <data name="ThreadStatusQueued" xml:space="preserve">
+    <value>Queued</value>
+    <comment>Status of a message that waits to start</comment>
+  </data>
+  <data name="ThreadStatusPending" xml:space="preserve">
+    <value>Pending</value>
+    <comment>Status of a message that has no content yet</comment>
+  </data>
+  <data name="ThreadStatusStreaming" xml:space="preserve">
+    <value>Streaming</value>
+    <comment>Status of a message that is being written</comment>
+  </data>
+  <data name="ThreadStatusStopped" xml:space="preserve">
+    <value>Stopped</value>
+    <comment>Status of a response that was stopped</comment>
+  </data>
+  <data name="ThreadStatusFailed" xml:space="preserve">
+    <value>Failed</value>
+    <comment>Status of a response that ended with an error</comment>
+  </data>
+  <data name="ThreadStatusFiltered" xml:space="preserve">
+    <value>Filtered</value>
+    <comment>Status of a response withheld by a safety filter</comment>
+  </data>
+  <data name="ThreadStatusIncomplete" xml:space="preserve">
+    <value>Incomplete</value>
+    <comment>Status of a partial response</comment>
+  </data>
+  <data name="HistorySearchChats" xml:space="preserve">
+    <value>Search chats</value>
+    <comment>Opens the dialog that searches the conversations</comment>
+  </data>
+  <data name="HistorySearchClose" xml:space="preserve">
+    <value>Close</value>
+    <comment>Closes the conversation search dialog</comment>
+  </data>
+  <data name="HistorySearchResults" xml:space="preserve">
+    <value>Search results</value>
+    <comment>Accessible name of the list of conversation search results</comment>
+  </data>
+  <data name="HistorySearchDialogLabel" xml:space="preserve">
+    <value>Search chats</value>
+    <comment>Accessible name of the conversation search dialog</comment>
+  </data>
+  <data name="HistoryExpand" xml:space="preserve">
+    <value>Expand sidebar</value>
+    <comment>Tooltip and accessible name of the button that expands the collapsed navigation pane</comment>
+  </data>
+  <data name="Edit message" xml:space="preserve">
+    <value>Edit message</value>
+    <comment>Tooltip of the button that moves a sent message into the composer</comment>
+  </data>
+  <data name="Editing message" xml:space="preserve">
+    <value>Editing message</value>
+    <comment>Label shown above the composer while a sent message is edited</comment>
+  </data>
+  <data name="Cancel editing" xml:space="preserve">
+    <value>Cancel editing</value>
+    <comment>Cancels editing a sent message</comment>
+  </data>
+  <data name="Chat conversation" xml:space="preserve">
+    <value>Chat conversation</value>
+    <comment>Accessible name of the conversation</comment>
+  </data>
+  <data name="You" xml:space="preserve">
+    <value>You</value>
+    <comment>Spoken author of the current user's messages</comment>
+  </data>
+  <data name="Assistant" xml:space="preserve">
+    <value>Assistant</value>
+    <comment>Spoken author of responses</comment>
+  </data>
+  <data name="Generating response" xml:space="preserve">
+    <value>Generating response</value>
+    <comment>Screen reader announcement while a response is generated</comment>
+  </data>
+  <data name="Response complete" xml:space="preserve">
+    <value>Response complete</value>
+    <comment>Screen reader announcement when the response finishes</comment>
+  </data>
+  <data name="Send button available" xml:space="preserve">
+    <value>Send button available</value>
+    <comment>Screen reader announcement when the send button appears</comment>
+  </data>
+  <data name="Attached files" xml:space="preserve">
+    <value>Attached files</value>
+    <comment>Accessible name of the list of files attached to the message being written</comment>
+  </data>
+  <data name="Remove attachment" xml:space="preserve">
+    <value>Remove attachment</value>
+    <comment>Removes a file from the message being written</comment>
+  </data>
+  <data name="Scroll to bottom" xml:space="preserve">
+    <value>Scroll to bottom</value>
+    <comment>Scrolls the conversation to the latest message</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Discards the changes made to a prompt being edited</comment>
+  </data>
+  <data name="Previous prompt" xml:space="preserve">
+    <value>Previous prompt</value>
+    <comment>Shows the previous version of an edited prompt</comment>
+  </data>
+  <data name="Next prompt" xml:space="preserve">
+    <value>Next prompt</value>
+    <comment>Shows the next version of an edited prompt</comment>
+  </data>
+  <data name="ContextUsage_Input" xml:space="preserve">
+    <value>Input</value>
+    <comment>Label for input tokens in the context usage popup</comment>
+  </data>
+  <data name="ContextUsage_Cached" xml:space="preserve">
+    <value>Of which cached</value>
+    <comment>Label for the cached part of input tokens</comment>
+  </data>
+  <data name="ContextUsage_Output" xml:space="preserve">
+    <value>Output</value>
+    <comment>Label for output tokens in the context usage popup</comment>
+  </data>
+  <data name="ContextUsage_PercentFull" xml:space="preserve">
+    <value>{0}% full</value>
+    <comment>Context window fill, {0} is the percentage</comment>
+  </data>
+  <data name="ContextUsage_Compact" xml:space="preserve">
+    <value>{0} / {1}</value>
+    <comment>Used tokens over context window size, for example 5k / 128k</comment>
+  </data>
+  <data name="ContextUsage_ContextSize" xml:space="preserve">
+    <value>{0} context</value>
+    <comment>Context window size, {0} is for example 128k</comment>
+  </data>
+  <data name="ContextUsage_Thousands" xml:space="preserve">
+    <value>{0}k</value>
+    <comment>Compact thousands, {0} is the number</comment>
+  </data>
+  <data name="ContextUsage_Millions" xml:space="preserve">
+    <value>{0}M</value>
+    <comment>Compact millions, {0} is the number</comment>
+  </data>
+  <data name="ContextUsage_Automation" xml:space="preserve">
+    <value>{0}% of context used, {1} of {2} tokens</value>
+    <comment>Screen reader description of the context usage</comment>
+  </data>
+  <data name="ContextUsage_Warning" xml:space="preserve">
+    <value>Context window is nearly full</value>
+    <comment>Shown when usage reaches the warning threshold</comment>
+  </data>
+  <data name="ContextUsage_Critical" xml:space="preserve">
+    <value>Context window is almost full</value>
+    <comment>Shown when usage reaches the critical threshold</comment>
+  </data>
+  <data name="ContextUsage_Estimated" xml:space="preserve">
+    <value>Estimated</value>
+    <comment>Shown when the usage figures are estimates</comment>
+  </data>
+  <data name="Dictate" xml:space="preserve">
+    <value>Dictate</value>
+    <comment>Microphone button in the message composer: starts speech to text (Alt+D)</comment>
+  </data>
+  <data name="Listening" xml:space="preserve">
+    <value>Listening</value>
+    <comment>Status shown while the microphone is recording</comment>
+  </data>
+  <data name="StopDictation" xml:space="preserve">
+    <value>Stop dictation</value>
+    <comment>Closes the listening bar and discards the transcript</comment>
+  </data>
+  <data name="InsertTranscript" xml:space="preserve">
+    <value>Insert transcript</value>
+    <comment>Ends dictation and inserts the recognized text into the composer</comment>
+  </data>
+  <data name="RetryDictation" xml:space="preserve">
+    <value>Try again</value>
+    <comment>Starts dictation again after an error</comment>
+  </data>
+  <data name="ProcessingSpeech" xml:space="preserve">
+    <value>Processing...</value>
+    <comment>Shown while the final speech result is awaited</comment>
+  </data>
+  <data name="MicrophoneNotAvailable" xml:space="preserve">
+    <value>Microphone not detected. Check system settings.</value>
+    <comment>Speech input error</comment>
+  </data>
+  <data name="PermissionDenied" xml:space="preserve">
+    <value>Microphone permission denied. Allow it in Windows Settings &gt; Privacy &amp; security &gt; Microphone.</value>
+    <comment>Speech input error</comment>
+  </data>
+  <data name="NoSpeechDetected" xml:space="preserve">
+    <value>No speech detected. Try again.</value>
+    <comment>Speech input error</comment>
+  </data>
+  <data name="LanguageUnsupported" xml:space="preserve">
+    <value>Language {0} is not supported. Using {1} instead.</value>
+    <comment>Speech input notice; {0} requested language, {1} language used</comment>
+  </data>
+  <data name="LanguageNotSupported" xml:space="preserve">
+    <value>The selected language is not supported by the speech recognizer.</value>
+    <comment>Speech input error</comment>
+  </data>
+  <data name="SpeechNetworkFailed" xml:space="preserve">
+    <value>The speech service could not be reached. Try again.</value>
+    <comment>Speech input error</comment>
+  </data>
+  <data name="SpeechRecognizerUnavailable" xml:space="preserve">
+    <value>No speech recognizer is available on this device.</value>
+    <comment>Speech input error</comment>
+  </data>
+  <data name="SpeechSynthesizerUnavailable" xml:space="preserve">
+    <value>No speech voice is available on this device.</value>
+    <comment>Read aloud error</comment>
+  </data>
+  <data name="SpeechUnknownError" xml:space="preserve">
+    <value>Speech input failed. Try again.</value>
+    <comment>Speech input error</comment>
+  </data>
+  <data name="SpeechOutputFailed" xml:space="preserve">
+    <value>Unable to read aloud. Try again.</value>
+    <comment>Read aloud error</comment>
+  </data>
+  <data name="ReadAloud" xml:space="preserve">
+    <value>Read aloud</value>
+    <comment>Response toolbar speaker button</comment>
+  </data>
+  <data name="StopReading" xml:space="preserve">
+    <value>Stop reading</value>
+    <comment>Response toolbar button while a response is being read</comment>
+  </data>
+  <data name="CodeBlockSkipped" xml:space="preserve">
+    <value>{0} code block, {1} lines, skipped</value>
+    <comment>Spoken in place of a code block; {0} language, {1} line count</comment>
+  </data>
+  <data name="ImageAltText" xml:space="preserve">
+    <value>Image: {0}</value>
+    <comment>Spoken in place of an image; {0} alt text</comment>
+  </data>
+  <data name="SpeechInputStarted" xml:space="preserve">
+    <value>Listening. Speak now.</value>
+    <comment>Screen reader announcement</comment>
+  </data>
+  <data name="SpeechInputInserted" xml:space="preserve">
+    <value>Dictation ended. Text added to the message: {0}</value>
+    <comment>Screen reader announcement; {0} transcript</comment>
+  </data>
+  <data name="SpeechInputCancelled" xml:space="preserve">
+    <value>Dictation cancelled.</value>
+    <comment>Screen reader announcement</comment>
+  </data>
+  <data name="ReadingStarted" xml:space="preserve">
+    <value>Reading response aloud.</value>
+    <comment>Screen reader announcement</comment>
+  </data>
+  <data name="ReadingStopped" xml:space="preserve">
+    <value>Reading stopped.</value>
+    <comment>Screen reader announcement</comment>
+  </data>
+  <data name="ReadingCompleted" xml:space="preserve">
+    <value>Finished reading.</value>
+    <comment>Screen reader announcement</comment>
+  </data>
+  <data name="ModelSelector_Header" xml:space="preserve">
+    <value>Model</value>
+    <comment>Header of the model selector popup</comment>
+  </data>
+  <data name="ModelSelector_Reasoning" xml:space="preserve">
+    <value>Reasoning</value>
+    <comment>Badge shown on models that support reasoning</comment>
+  </data>
+  <data name="ModelSelector_Unavailable" xml:space="preserve">
+    <value>Unavailable</value>
+    <comment>Shown under a model that cannot be chosen when the host gives no reason</comment>
+  </data>
+  <data name="ModelSelector_Automation" xml:space="preserve">
+    <value>Model: {0}</value>
+    <comment>Accessible name of the model selector button; {0} is the selected model</comment>
+  </data>
+  <data name="VoiceMode" xml:space="preserve">
+    <value>Voice mode</value>
+    <comment>Button next to the microphone: opens the hands-free voice conversation (Alt+V)</comment>
+  </data>
+  <data name="VoiceExit" xml:space="preserve">
+    <value>Exit voice mode</value>
+    <comment>Closes voice mode and returns to the message box</comment>
+  </data>
+  <data name="VoiceInterrupt" xml:space="preserve">
+    <value>Interrupt</value>
+    <comment>Stops the assistant's reply, or the wait for it, and listens again</comment>
+  </data>
+  <data name="VoiceMicrophoneOff" xml:space="preserve">
+    <value>Microphone off</value>
+    <comment>State label shown while the microphone is turned off in voice mode</comment>
+  </data>
+  <data name="VoiceMuteMicrophone" xml:space="preserve">
+    <value>Turn microphone off</value>
+    <comment>Tooltip of the microphone button in voice mode while it is listening</comment>
+  </data>
+  <data name="VoiceUnmuteMicrophone" xml:space="preserve">
+    <value>Turn microphone on</value>
+    <comment>Tooltip of the microphone button in voice mode while it is off</comment>
+  </data>
+  <data name="VoiceListeningHint" xml:space="preserve">
+    <value>Talk naturally. Pause to send.</value>
+    <comment>Second line of the voice bar while listening</comment>
+  </data>
+  <data name="VoiceThinking" xml:space="preserve">
+    <value>Thinking</value>
+    <comment>State label while waiting for the assistant's reply in voice mode</comment>
+  </data>
+  <data name="VoiceThinkingHint" xml:space="preserve">
+    <value>Waiting for a reply</value>
+    <comment>Second line of the voice bar while the assistant is generating the reply</comment>
+  </data>
+  <data name="VoiceSpeaking" xml:space="preserve">
+    <value>Speaking</value>
+    <comment>State label while the reply is read aloud in voice mode</comment>
+  </data>
+  <data name="VoiceInterrupted" xml:space="preserve">
+    <value>Interrupted. Listening</value>
+    <comment>Announced when the user interrupts the assistant in voice mode</comment>
+  </data>
+  <data name="VoiceModeStarted" xml:space="preserve">
+    <value>Voice mode started</value>
+    <comment>Announced when voice mode opens</comment>
+  </data>
+  <data name="VoiceModeEnded" xml:space="preserve">
+    <value>Voice mode ended</value>
+    <comment>Announced when voice mode closes</comment>
+  </data>
+  <data name="VoiceNoResponse" xml:space="preserve">
+    <value>No reply received. Listening again.</value>
+    <comment>Announced when the assistant did not answer in time in voice mode</comment>
+  </data>
+  <data name="ResponseDetails" xml:space="preserve">
+    <value>Response details</value>
+    <comment>Popup title and chip accessible name</comment>
+  </data>
+  <data name="ResponseDetailsDuration" xml:space="preserve">
+    <value>Duration</value>
+    <comment>Row label</comment>
+  </data>
+  <data name="ResponseDetailsFirstToken" xml:space="preserve">
+    <value>First token</value>
+    <comment>Row label</comment>
+  </data>
+  <data name="ResponseDetailsSpeed" xml:space="preserve">
+    <value>Speed</value>
+    <comment>Row label</comment>
+  </data>
+  <data name="ResponseDetailsInputTokens" xml:space="preserve">
+    <value>Input tokens</value>
+    <comment>Row label</comment>
+  </data>
+  <data name="ResponseDetailsCachedInput" xml:space="preserve">
+    <value>Cached input</value>
+    <comment>Row label</comment>
+  </data>
+  <data name="ResponseDetailsOutputTokens" xml:space="preserve">
+    <value>Output tokens</value>
+    <comment>Row label</comment>
+  </data>
+  <data name="ResponseDetailsReasoningTokens" xml:space="preserve">
+    <value>Reasoning tokens</value>
+    <comment>Row label</comment>
+  </data>
+  <data name="ResponseDetailsUnitMilliseconds" xml:space="preserve">
+    <value>{0} ms</value>
+    <comment>Duration under 1 second; {0} is the number</comment>
+  </data>
+  <data name="ResponseDetailsUnitSeconds" xml:space="preserve">
+    <value>{0} s</value>
+    <comment>Duration from 1 to under 60 seconds; {0} is the number</comment>
+  </data>
+  <data name="ResponseDetailsUnitMinutesSeconds" xml:space="preserve">
+    <value>{0} m {1} s</value>
+    <comment>Duration of 60 seconds or more; {0} minutes, {1} zero-padded seconds</comment>
+  </data>
+  <data name="ResponseDetailsUnitTokensPerSecond" xml:space="preserve">
+    <value>{0} tok/s</value>
+    <comment>Speed; {0} is the number</comment>
+  </data>
+  <data name="ResponseDetailsSpokenMilliseconds" xml:space="preserve">
+    <value>{0} milliseconds</value>
+    <comment>Accessible duration</comment>
+  </data>
+  <data name="ResponseDetailsSpokenSeconds" xml:space="preserve">
+    <value>{0} seconds</value>
+    <comment>Accessible duration</comment>
+  </data>
+  <data name="ResponseDetailsSpokenMinutesSeconds" xml:space="preserve">
+    <value>{0} minutes {1} seconds</value>
+    <comment>Accessible duration</comment>
+  </data>
+  <data name="ResponseDetailsSpokenTokensPerSecond" xml:space="preserve">
+    <value>{0} tokens per second</value>
+    <comment>Accessible speed</comment>
+  </data>
+  <data name="ResponseDetailsUnavailable" xml:space="preserve">
+    <value>Not available</value>
+    <comment>Accessible value for a missing figure shown as a dash</comment>
+  </data>
+  <data name="ResponseDetailsEstimated" xml:space="preserve">
+    <value>Estimated</value>
+    <comment>Accessible description of figures marked with ~</comment>
+  </data>
+  <data name="ResponseDetailsChipLabel" xml:space="preserve">
+    <value>Response details, {0}</value>
+    <comment>Accessible name of the chip; {0} is the spoken duration</comment>
+  </data>
+  <data name="MessageActions" xml:space="preserve">
+    <value>Message actions</value>
+    <comment>Tooltip and accessible name of the three-dots button on a response</comment>
+  </data>
+  <data name="BranchInNewChat" xml:space="preserve">
+    <value>Branch in new chat</value>
+    <comment>Menu item that creates a new conversation from a response</comment>
+  </data>
+  <data name="BranchTitleFormat" xml:space="preserve">
+    <value>Branch · {0}</value>
+    <comment>Title of a branch conversation; {0} is the title of the conversation it was created from</comment>
+  </data>
+  <data name="BranchLineageFormat" xml:space="preserve">
+    <value>Continued from {0}</value>
+    <comment>Lineage indicator of a branch; {0} is the name of the source conversation, shown as a link</comment>
+  </data>
+  <data name="BranchOpenSource" xml:space="preserve">
+    <value>Open source conversation {0}</value>
+    <comment>Accessible name of the lineage link; {0} is the name of the source conversation</comment>
+  </data>
+  <data name="MentionNoMatches" xml:space="preserve">
+    <value>No matches</value>
+    <comment>Shown in the mention suggestion popup when no item matches the typed text</comment>
+  </data>
+  <data name="MentionSuggestions_Automation" xml:space="preserve">
+    <value>Mention suggestions</value>
+    <comment>Accessible name of the mention suggestion list</comment>
+  </data>
+  <data name="AddPhotosAndFiles" xml:space="preserve">
+    <value>Add photos &amp; files</value>
+    <comment>Item of the attach button menu that opens the file picker</comment>
+  </data>
+  <data name="TemporaryChat" xml:space="preserve">
+    <value>Temporary chat</value>
+    <comment>Tooltip of the header button that starts a chat that is not saved</comment>
+  </data>
+  <data name="TemporaryChatOn" xml:space="preserve">
+    <value>Temporary chat on</value>
+    <comment>Announced when the temporary chat is turned on</comment>
+  </data>
+  <data name="TemporaryChatDiscarded" xml:space="preserve">
+    <value>Temporary chat discarded</value>
+    <comment>Toast shown when the temporary chat is turned off</comment>
+  </data>
+  <data name="TemporaryChatBanner" xml:space="preserve">
+    <value>Temporary chat · not saved to history</value>
+    <comment>Shown in the header while the temporary chat is on</comment>
+  </data>
+</root>

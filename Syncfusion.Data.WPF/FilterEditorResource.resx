@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AND" xml:space="preserve">
+    <value>AND</value>
+    <comment>Label for the AND logical operator radio button.</comment>
+  </data>
+  <data name="OR" xml:space="preserve">
+    <value>OR</value>
+    <comment>Label for the OR logical operator radio button.</comment>
+  </data>
+  <data name="AddGroup" xml:space="preserve">
+    <value>Add Group</value>
+    <comment>Label for the 'Add Group' menu item.</comment>
+  </data>
+  <data name="AddCondition" xml:space="preserve">
+    <value>Add Condition</value>
+    <comment>Label for the 'Add Condition' menu item.</comment>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+    <comment>Label for the Cancel footer button.</comment>
+  </data>
+  <data name="OK" xml:space="preserve">
+    <value>OK</value>
+    <comment>Label for the OK footer button.</comment>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Apply</value>
+    <comment>Label for the Apply footer button.</comment>
+  </data>
+  <data name="SelectField" xml:space="preserve">
+    <value>Select Field</value>
+    <comment>Placeholder text displayed in the field selector when no field is selected.</comment>
+  </data>
+  <data name="Equals" xml:space="preserve">
+    <value>Equals</value>
+    <comment>Display text for the Equals filter operator.</comment>
+  </data>
+  <data name="NotEquals" xml:space="preserve">
+    <value>Does Not Equal</value>
+    <comment>Display text for the Not Equals filter operator.</comment>
+  </data>
+  <data name="LessThan" xml:space="preserve">
+    <value>Less Than</value>
+    <comment>Display text for the Less Than filter operator.</comment>
+  </data>
+  <data name="LessThanOrEqual" xml:space="preserve">
+    <value>Less Than or Equal</value>
+    <comment>Display text for the Less Than or Equal filter operator.</comment>
+  </data>
+  <data name="GreaterThan" xml:space="preserve">
+    <value>Greater Than</value>
+    <comment>Display text for the Greater Than or Equal filter operator.</comment>
+  </data>
+  <data name="GreaterThanOrEqual" xml:space="preserve">
+    <value>Greater Than or Equal</value>
+    <comment>Display text for the Greater Than or Equal filter operator.</comment>
+  </data>
+  <data name="StartsWith" xml:space="preserve">
+    <value>Starts With</value>
+    <comment>Display text for the Starts With filter operator.</comment>
+  </data>
+  <data name="NotStartsWith" xml:space="preserve">
+    <value>Does Not Start With</value>
+    <comment>Display text for the Not Starts With filter operator.</comment>
+  </data>
+  <data name="EndsWith" xml:space="preserve">
+    <value>Ends With</value>
+    <comment>Display text for the Ends With filter operator.</comment>
+  </data>
+  <data name="NotEndsWith" xml:space="preserve">
+    <value>Does Not End With</value>
+    <comment>Display text for the Not Ends With filter operator.</comment>
+  </data>
+  <data name="Contains" xml:space="preserve">
+    <value>Contains</value>
+    <comment>Display text for the Contains filter operator.</comment>
+  </data>
+  <data name="NotContains" xml:space="preserve">
+    <value>Does Not Contain</value>
+    <comment>Display text for the Not Contains filter operator.</comment>
+  </data>
+  <data name="IsNull" xml:space="preserve">
+    <value>Is Null</value>
+    <comment>Display text for the Is Null filter operator.</comment>
+  </data>
+  <data name="IsNotNull" xml:space="preserve">
+    <value>Is Not Null</value>
+    <comment>Display text for the Is Not Null filter operator.</comment>
+  </data>
+  <data name="IsEmpty" xml:space="preserve">
+    <value>Is Empty</value>
+    <comment>Display text for the Is Empty filter operator.</comment>
+  </data>
+  <data name="IsNotEmpty" xml:space="preserve">
+    <value>Is Not Empty</value>
+    <comment>Display text for the Is Not Empty filter operator.</comment>
+  </data>
+  <data name="IsNullOrEmpty" xml:space="preserve">
+    <value>Is Null or Empty</value>
+    <comment>Display text for the Is Null or Empty filter operator.</comment>
+  </data>
+  <data name="IsNotNullOrEmpty" xml:space="preserve">
+    <value>Is Not Null or Empty</value>
+    <comment>Display text for the Is Not Null or Empty filter operator.</comment>
+  </data>
+  <data name="IsTrue" xml:space="preserve">
+    <value>Is True</value>
+    <comment>Display text for the Is True filter operator.</comment>
+  </data>
+  <data name="IsFalse" xml:space="preserve">
+    <value>Is False</value>
+    <comment>Display text for the Is False filter operator.</comment>
+  </data>
+  <data name="Between" xml:space="preserve">
+    <value>Between</value>
+    <comment>Display text for the Between filter operator.</comment>
+  </data>
+  <data name="NotBetween" xml:space="preserve">
+    <value>Not Between</value>
+    <comment>Display text for the Not Between filter operator.</comment>
+  </data>
+  <data name="Like" xml:space="preserve">
+    <value>Is Like</value>
+    <comment>Display text for the Is Like filter operator (wildcard match).</comment>
+  </data>
+  <data name="NotLike" xml:space="preserve">
+    <value>Is Not Like</value>
+    <comment>Display text for the Is Not Like filter operator (wildcard mismatch).</comment>
+  </data>
+  <data name="AnyOf" xml:space="preserve">
+    <value>In</value>
+    <comment>Display text for the In filter operator.</comment>
+  </data>
+  <data name="NoneOf" xml:space="preserve">
+    <value>Not In</value>
+    <comment>Display text for the Not In filter operator.</comment>
+  </data>
+  <data name="NullDisplayText" xml:space="preserve">
+    <value>(Null)</value>
+    <comment>Display text used to represent null filter values in suggestions and the expression panel.</comment>
+  </data>
+  <data name="EmptyDisplayText" xml:space="preserve">
+    <value>(Empty)</value>
+    <comment>Display text used to represent empty-string filter values in the expression panel.</comment>
+  </data>
+  <data name="MultipleValuesSelected" xml:space="preserve">
+    <value>({0} values)</value>
+    <comment>Display text used when multiple values are selected for set operators.</comment>
+  </data>
+  <data name="SortByValue" xml:space="preserve">
+    <value>Sort by Value</value>
+    <comment>Display text for sorting filter values by value.</comment>
+  </data>
+  <data name="SortByQuantity" xml:space="preserve">
+    <value>Sort by Quantity</value>
+    <comment>Display text for sorting filter values by occurrence count.</comment>
+  </data>
+  <data name="MatchCase" xml:space="preserve">
+    <value>Match Case</value>
+    <comment>Tooltip displayed for the case-sensitive filtering button.</comment>
+  </data>
+  <data name="NoMatchesFound" xml:space="preserve">
+    <value>No matches found</value>
+    <comment>Message displayed when no available value matches the entered text.</comment>
+  </data>
+  <data name="SelectDate" xml:space="preserve">
+    <value>Select Date</value>
+    <comment>Tooltip displayed for the DateTime calendar button</comment>
+  </data>
+  <data name="EnterValidFilterValue" xml:space="preserve">
+    <value>Enter a valid value.</value>
+    <comment>Validation message displayed when the entered filter value is invalid.</comment>
+  </data>
+  <data name="EnableFilter" xml:space="preserve">
+    <value>Enable filter</value>
+    <comment>Tooltip for enabling or suspending the current filter.</comment>
+  </data>
+  <data name="ExpandExpression" xml:space="preserve">
+    <value>Expand expression</value>
+    <comment>Tooltip for expanding the applied filter expression.</comment>
+  </data>
+  <data name="CollapseExpression" xml:space="preserve">
+    <value>Collapse expression</value>
+    <comment>Tooltip for collapsing the applied filter expression.</comment>
+  </data>
+  <data name="EditFilter" xml:space="preserve">
+    <value>Edit filter</value>
+    <comment>Tooltip for opening the Filter Editor.</comment>
+  </data>
+  <data name="CloseFilterPanel" xml:space="preserve">
+    <value>Close filter panel</value>
+    <comment>Tooltip for closing the Filter Editor panel.</comment>
+  </data>
+  <data name="CreateFilterPrompt" xml:space="preserve">
+    <value>Click the Edit Filter icon to create a filter.</value>
+    <comment>Displayed in the Filter Editor Panel when no filter is applied.</comment>
+  </data>
+  <data name="CloseFilterEditor" xml:space="preserve">
+    <value>Close Filter Editor</value>
+    <comment>Tooltip and AutomationProperties.Name for the Filter Editor window close button.</comment>
+  </data>
+  <data name="FilterEditor" xml:space="preserve">
+    <value>Filter Editor</value>
+    <comment>Title displayed in the Filter Editor window.</comment>
+  </data>
+  <data name="NoFilterApplied" xml:space="preserve">
+    <value>No filter applied</value>
+    <comment>Displayed in the Filter Editor Panel when no filter is applied and the Filter Editor action is unavailable.</comment>
+  </data>
+  <data name="EnterValue" xml:space="preserve">
+    <value>Enter Value</value>
+    <comment>Placeholder text displayed in the value editor when no value is entered.</comment>
+  </data>
+  <data name="TopBottomItems" xml:space="preserve">
+    <value>Items</value>
+  </data>
+  <data name="SelectTime" xml:space="preserve">
+    <value>Select Time</value>
+  </data>
+  <data name="AddValue" xml:space="preserve">
+    <value>Add value</value>
+  </data>
+  <data name="TopBottomPercentage" xml:space="preserve">
+    <value>Percentage</value>
+  </data>
+  <data name="ClearValues" xml:space="preserve">
+    <value>Clear values</value>
+  </data>
+  <data name="TimeHourFormatLabel" xml:space="preserve">
+    <value>HH</value>
+    <comment>Display label for the hour selector using the standard time format specifier.</comment>
+  </data>
+  <data name="TimeMinuteFormatLabel" xml:space="preserve">
+    <value>MM</value>
+    <comment>Display label for the minute selector using the standard time format specifier.</comment>
+  </data>
+  <data name="TimeSecondFormatLabel" xml:space="preserve">
+    <value>SS</value>
+    <comment>Display label for the second selector using the standard time format specifier.</comment>
+  </data>
+  <data name="TimeAmFormatLabel" xml:space="preserve">
+    <value>AM</value>
+    <comment>Display label for the AM selector in the time picker.</comment>
+  </data>
+  <data name="TimePmFormatLabel" xml:space="preserve">
+    <value>PM</value>
+    <comment>Display label for the PM selector in the time picker.</comment>
+  </data>
+  <data name="After" xml:space="preserve">
+    <value>After</value>
+    <comment>Display text for the After date filter operator.</comment>
+  </data>
+  <data name="AfterOrEqual" xml:space="preserve">
+    <value>After or Equal</value>
+    <comment>Display text for the After or Equal date filter operator.</comment>
+  </data>
+  <data name="Before" xml:space="preserve">
+    <value>Before</value>
+    <comment>Display text for the Before date filter operator.</comment>
+  </data>
+  <data name="BeforeOrEqual" xml:space="preserve">
+    <value>Before or Equal</value>
+    <comment>Display text for the Before Or Equal date filter operator.</comment>
+  </data>
+  <data name="Is" xml:space="preserve">
+    <value>Is</value>
+    <comment>Display text for the Is date filter operator.</comment>
+  </data>
+  <data name="IsNot" xml:space="preserve">
+    <value>Is Not</value>
+    <comment>Display text for the is Not date filter operator.</comment>
+  </data>
+  <data name="StartDate" xml:space="preserve">
+    <value>Start Date</value>
+    <comment>Display text used to represent the start date in Range DateTime Picker</comment>
+  </data>
+  <data name="EndDate" xml:space="preserve">
+    <value>End Date</value>
+    <comment>Display text used to represent the end date in Range DateTime Picker</comment>
+  </data>
+  <data name="SelectDateRange" xml:space="preserve">
+    <value>Select Date Range</value>
+  </data>
+</root>

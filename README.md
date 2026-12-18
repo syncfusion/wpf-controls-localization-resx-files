@@ -1,4 +1,4 @@
-# Localization of Syncfusion® WPF Controls using .resx files 
+﻿# Localization of Syncfusion® WPF Controls using .resx files 
 
 This repository contains the default resource files (.resx) of Syncfusion WPF libraries. You can use this resource files to localize the strings for any selected language. 
  
@@ -49,4 +49,4 @@ You can create .resx files for any language by following below steps,
 
 You can change default string of any control by adding the default .resx files ([from Github](https://github.com/syncfusion/wpf-controls-localization-resx-files)) to `Resources` folder of your application.  Syncfusion WPF controls reads the default string from the .resx files of application if its added.    
 
-<p>Copyright © 2001-2026 Syncfusion®, Inc. Updated on 2026-11-20 at precisely 10:09:12 EST.</p>
+<p>Copyright © 2001-2026 Syncfusion®, Inc. Updated on 2026-12-18 at precisely 09:50:44 EST.</p>
